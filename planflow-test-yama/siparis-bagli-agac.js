@@ -45,15 +45,16 @@ const BILESEN = `, __pfAgacGovde = function(__p) {
             return (0, j.jsx)("span", { className: "pf-zincir " + sinif, style: { "--pf-k": k }, "aria-hidden": "true" }, sinif + k);
         };
         var zincir = function(i, yol, a) {
-            var sv = yol.length, z = [];
+            var sv = yol.length, z = [], acikCocuk = a && agac.cocuklar[i].length > 0;
             for (var k = 0; k < sv; k++) {
-                var p = yol[k], sonraki = k + 1 < sv ? yol[k + 1] : i, ad = items[p] && items[p].part_number;
-                if (k === sv - 1) {
-                    z.push(cizgi(k, sonCocuk(p, i) ? "pf-zincir-yarim" : "pf-zincir-tam", p, ad));
-                    z.push(cizgi(k, "pf-zincir-kavis", null));
-                } else if (!sonCocuk(p, sonraki)) z.push(cizgi(k, "pf-zincir-tam", p, ad));
+                // grubun (yol[k]) son satırı mı: k'dan aşağı her adım son çocuk ve satırın açık alt grubu yok
+                var son = !acikCocuk;
+                for (var m = k; son && m < sv; m++) son = sonCocuk(yol[m], m + 1 < sv ? yol[m + 1] : i);
+                z.push(cizgi(k, son ? "pf-zincir-tam pf-son-satir" : "pf-zincir-tam"));
+                if (son) z.push(cizgi(k, "pf-zincir-son"));
             }
-            if (a && agac.cocuklar[i].length) z.push(cizgi(sv, "pf-zincir-bas", i, items[i] && items[i].part_number));
+            if (sv > 0) z.push(cizgi(sv - 1, "pf-zincir-kavis"));
+            if (acikCocuk) z.push(cizgi(sv, "pf-zincir-bas"));
             return z;
         };
         var yaz = function(i, yol) {
