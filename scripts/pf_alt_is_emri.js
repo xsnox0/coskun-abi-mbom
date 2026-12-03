@@ -7,7 +7,8 @@
 //  - Satın alınan (parça no GE ile başlamayan): Giriş Kalite Kontrol → Mekanik Montaj.
 // Numara: üst no + "-k" ağaç sırasıyla, üstün 1. adımına bağlı. Kalemlerin planned/work_order_quantity artar. down hepsini geri alır.
 const fs = require('fs');
-const [, , yon, dosya, PN] = process.argv;
+const [, , yon, dosya, PN, SECENEK] = process.argv;
+const ANA_OLUSTUR = SECENEK === '--ana-olustur';   // yalnızca kullanıcı açıkça isterse (2026-12-03 GE070101000800: "sen yap")
 if (!['up', 'down'].includes(yon) || !dosya || !PN) { console.error('kullanım: up|down <test-veri.json> <PARÇA_NO>'); process.exit(1); }
 const GERI = `${dosya}.alt-${PN}-geri.json`;
 const SIP = '6a74262c7aa28bc0932ec7b4';
@@ -39,8 +40,10 @@ if (yon === 'down') {
 if (fs.existsSync(GERI)) throw new Error('önceki geri alma dosyası duruyor: ' + GERI);
 const kokKalem = sip.items.filter((i) => i.part_number === PN);
 if (kokKalem.length !== 1) throw new Error(`${PN} siparişte ${kokKalem.length} kez var (tam 1 olmalı)`);
-const anaWo = d.workorder.find((w) => w.order_id === SIP && String(w.order_item_id) === String(kokKalem[0].line_number) && !w.is_deleted && !w.parent_work_order_id);
-if (!anaWo) throw new Error(`${PN} (SAS ${kokKalem[0].line_number}) için ana iş emri yok — önce kullanıcı oluşturmalı`);
+let anaWo = d.workorder.find((w) => w.order_id === SIP && String(w.order_item_id) === String(kokKalem[0].line_number) && !w.is_deleted && !w.parent_work_order_id);
+let anaYeni = null;
+if (!anaWo && !ANA_OLUSTUR) throw new Error(`${PN} (SAS ${kokKalem[0].line_number}) için ana iş emri yok — önce kullanıcı oluşturmalı (ya da kullanıcı isterse --ana-olustur)`);
+if (anaWo && ANA_OLUSTUR) throw new Error(`ana iş emri zaten var: ${anaWo.work_order_no}`);
 if (d.workorder.some((w) => w.parent_work_order_id === anaWo._id)) throw new Error(`${anaWo.work_order_no} altında zaten alt iş emri var`);
 
 const yontem = (k) => ((k.notes || '').match(/Üretim Yöntemi:\s*([^:]*?)(?= Açıklamalar| Tedarikçi|$)/) || [])[1] || '';
@@ -58,6 +61,23 @@ const adimlar = (anahtarlar, q) => anahtarlar.map((k, i) => k === 'ARA'
   : { id: 'step_' + id(), type: 'operation', sequence: i + 1, notes: '', step_quantity: String(q), gauge_required: false, gauges: [], tools_sent_to_contractor: false,
       operation_id: OP[k], operation_type_id: OP[k], duration_minutes: k === 'MM' || k === 'GKK' ? '15' : '30' });
 const cocuk = (k) => sip.items.filter((x) => x.parent_line_number === k.line_number);
+if (!anaWo) {   // ana iş emri: kural gereği ara montaj → Mekanik Montaj → Mekanik Montaj
+  const k = kokKalem[0], q = +k.quantity || 1, yil = new Date().getFullYear();
+  const max = Math.max(0, ...d.workorder.map((w) => +((String(w.work_order_no || '').match(new RegExp(`^WO-${yil}-(\d+)$`)) || [])[1] || 0)));
+  const ref = d.workorder.find((w) => w.order_id === SIP && w.work_order_no && w.hall_id && !w.parent_work_order_id) || {};
+  const _id = id(), steps = adimlar(ROTA.ara, q), z = new Date().toISOString();
+  anaWo = anaYeni = {
+    is_active: true, _id, id: _id, created_at: z, updated_at: z, is_deleted: false, deleted_at: null,
+    work_order_no: `WO-${yil}-${max + 1}`, wo_type: 'MAIN', parent_work_order_id: null, parent_work_order_no: null,
+    order_id: SIP, order_item_id: String(k.line_number), line_number: k.line_number,
+    product_code: k.part_number, part_code: k.part_number, product_name: k.description || '', part_name: k.description || '', revision: k.revision || '',
+    quantity: q, planned_quantity: q, completed_quantity: 0, scrap_quantity: 0, current_step_sequence: 1,
+    priority: 'Normal', status: 'Planlamada', requires_fai: false, hall_id: ref.hall_id || '', hall_name: ref.hall_name || '',
+    start_date: '', due_date: '', attachments: [], steps, route: JSON.parse(JSON.stringify(steps)),
+    notes: 'Ara montaj: ilk ve son adım Mekanik Montaj.', olusturan: 'Claude (kullanıcı açıkça istedi: ana iş emri)',
+  };
+  console.log(`ANA ${anaWo.work_order_no}  ${k.description}  ${q} · Mekanik Montaj → Mekanik Montaj`);
+}
 const geri = { olusan: [], adet: {} }, liste = [], zaman = new Date().toISOString(), say = {};
 
 function olustur(k, ust) {
@@ -89,6 +109,12 @@ function olustur(k, ust) {
   geri.adet[k.line_number] = (geri.adet[k.line_number] || 0) + q;
   console.log(`${w.work_order_no.padEnd(24)} ${(k.oge_no || '').padEnd(9)} ${(k.description || '').slice(0, 26).padEnd(27)} ${String(q).padStart(3)} · ${ROTA[tur].map((x) => AD[x]).join(' → ')}`);
   alt.forEach((c) => olustur(c, w));
+}
+if (anaYeni) {
+  const k = kokKalem[0], q = anaYeni.quantity;
+  geri.olusan.push(anaYeni._id); geri.adet[k.line_number] = q;
+  k.planned_quantity = (+k.planned_quantity || 0) + q; k.work_order_quantity = (+k.work_order_quantity || 0) + q;
+  d.workorder.push(anaYeni);
 }
 cocuk(kokKalem[0]).forEach((c) => olustur(c, anaWo));
 d.workorder.push(...liste);

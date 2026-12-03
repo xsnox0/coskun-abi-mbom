@@ -48,3 +48,11 @@ GE070101 ve GE070102 ayrı sipariş olarak girilmişti (26Y00244KE, 26Y00235KE).
   Lazer parçalar: Sac Kesim/Büküm → Tesviye → Ara Kalite → Mekanik Montaj · torna parçalar: Torna 1 → Torna 2 → Tesviye → Ara Kalite → MM ·
   PULLEY 100: Torna 1 → Talaşlı 3E 1.Op → … · PA COVER: Talaşlı 3E 1.Op → 2.Op → … Gerçek rota değil; iş emri notunda yazıyor.
   Sadece Claude'un oluşturduğu iş emirleri değişti. Yedek: `test-veri.json.yedek-20261203-1612`.
+- 2026-12-03 (kullanıcı: "bütün iş emirlerini aç 19746202630 ... sen yap, kurala dikkat ederek"): `scripts/pf_siparis_is_emirleri.js up|down`.
+  519 yeni iş emri: ANA WO-2026-10344 (GE070101, 447 alt) ve WO-2026-10345 (GE070102, 70 alt). Ürün: Mekanik Montaj → Son Kalite (varsayım);
+  ara montaj MM → MM; imal uç parça örnek imalat → Tesviye → Ara Kalite → MM; satın alma GKK → MM. ARM dalı ve gerçek WO-2026-10097 dalı atlandı.
+  2.1 STRUCTURAL WELD ASSY'nin 10 alt kalemi gerçek veride WO-2026-10097-1..10 ile karşılanıyor ama o iş emirleri kalem 473'e bağlı;
+  bu yüzden o satırlar "Alt İş Emri Ekle" gösteriyor (gerçek iş emirlerine dokunulmadı, kopya da açılmadı).
+- Aynı gün (kullanıcı: "kartlarını rastgele yerlerine koy, sadece üretim olacak olanlara"): `scripts/pf_rastgele_kartlar.js up|down`.
+  302 üretim iş emrine 363 örnek kart (bekliyor 129, devam ediyor 126, hazır 108; sabit tohumlu rastgele). Satın alma ve ürün ana iş emirlerine kart yok.
+  Yedek: `test-veri.json.yedek-20261203-1623`. Geri alma sırası: önce kartlar down, sonra iş emirleri down.
