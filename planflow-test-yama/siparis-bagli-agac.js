@@ -42,14 +42,15 @@ const BILESEN = `, __pfAgacGovde = function(__p) {
         var yaz = function(i) {
             var c = agac.cocuklar[i], sv = agac.seviye[i], a = acik.has(i), e = items[i];
             cikti.push(ciz(e, i, {
-                sinif: "pf-agac-satir" + (sv > 0 ? " pf-agac-alt" : ""),
+                sinif: "pf-agac-satir" + (sv > 0 ? " pf-agac-alt" : "") + (a ? " pf-agac-acik" : ""),
                 stil: { "--pf-sev": sv },
                 no: no[i],
                 alt: sv > 0,
                 altYazi: M.altEkle,
                 alti: (0, j.jsxs)("div", { className: "ovm-rev", children: [M.sas, ": ", e.line_number] }),
                 dugme: c.length ? (0, j.jsxs)("button", { type: "button", className: "pf-agac-bagli", onClick: function() { degis(i) },
-                    children: [a ? "\\u25be " + M.kapat : "\\u25b8 " + M.ac, " (", c.length, ")"] }) : null
+                    children: [(0, j.jsx)(r.default, { name: a ? "chevron-down" : "chevron-right", size: 16, color: "currentColor" }),
+                        (0, j.jsx)("span", { children: a ? M.kapat : M.ac }), (0, j.jsx)("span", { className: "pf-agac-sayi", children: c.length })] }) : null
             }));
             a && c.forEach(yaz);
         };

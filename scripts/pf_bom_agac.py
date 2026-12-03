@@ -18,9 +18,12 @@ METIN = {"sas": "SAS", "ac": "Bağlı siparişleri aç", "kapat": "Bağlı sipar
 JS = r"""
 (function () {
     var css = [
-        ".ovm-table tr.pf-agac-alt td:nth-child(2){padding-left:calc(14px + var(--pf-sev,0) * 20px)}",
-        ".pf-agac-bagli{display:block;margin-top:3px;padding:0;border:0;background:none;font:inherit;font-size:11px;color:#2563EB;cursor:pointer}",
-        ".pf-agac-bagli:hover{text-decoration:underline}",
+        ".ovm-table tr.pf-agac-alt td:nth-child(2),.ovm-table tr.pf-agac-alt td:nth-child(3){padding-left:calc(14px + var(--pf-sev,0) * 32px)}",
+        ".pf-agac-bagli{display:inline-flex;align-items:center;gap:6px;margin:6px 0 2px;padding:4px 10px 4px 6px;border:1px solid #D1D5DB;border-radius:6px;background:#fff;font:inherit;font-size:12px;font-weight:500;color:#374151;cursor:pointer}",
+        ".pf-agac-bagli:hover{border-color:#9CA3AF;background:#F9FAFB}",
+        ".pf-agac-acik .pf-agac-bagli{border-color:#93C5FD;background:#EFF6FF;color:#1D4ED8}",
+        ".pf-agac-sayi{min-width:20px;padding:0 6px;border-radius:10px;background:#F3F4F6;color:#6B7280;font-size:11px;text-align:center}",
+        ".pf-agac-acik .pf-agac-sayi{background:#DBEAFE;color:#1D4ED8}",
         ".ovm-table tr.pf-agac-satir .ovm-action-btn{white-space:nowrap}"
     ].join("\n");
     var st = document.createElement("style"); st.id = "pf-agac-stil"; st.textContent = css;

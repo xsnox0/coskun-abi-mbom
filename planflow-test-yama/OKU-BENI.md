@@ -5,8 +5,8 @@ Tasarım orijinal PlanFlow tablosuyla aynıdır; ek kutu, çubuk, çizgi ya da r
 
 - **# kolonu:** ana kalemler 1, 2, 3 · alt kalemler 1.1, 1.2 · daha alttakiler 1.1.1 (düz yazı).
 - **Parça no altında:** "Rev: B" satırının altında gri "SAS: n" (gerçek kalem no).
-- **Tanımın altında:** montaj kalemlerinde mavi "▸ Bağlı siparişleri aç (n)"; açılınca "▾ Bağlı siparişleri kapat (n)".
-- **Alt kalemler:** parça no hafif girintili; düğme yazısı "Alt İş Emri Ekle". İşlevi normal "İş Emri Ekle" ile aynıdır
+- **Tanımın altında:** montaj kalemlerinde ince çerçeveli düğme "› Bağlı siparişleri aç [n]"; açılınca mavi "⌄ Bağlı siparişleri kapat [n]".
+- **Alt kalemler:** parça no ve tanım her seviyede 32 px içeride; düğme yazısı "Alt İş Emri Ekle". İşlevi normal "İş Emri Ekle" ile aynıdır
   (aynı miktar penceresi, aynı form). Bağlayıcı iş emri aktarımı yoktur.
 - Sipariş ürün ağacıyla eşleşmezse tablo eskisi gibi düz liste kalır. Veri değişmez; yalnızca görüntü.
 
