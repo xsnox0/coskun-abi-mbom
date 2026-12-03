@@ -102,6 +102,14 @@ patchRe(ID, /\}\), e\.notes \?/,(m) => '}), __ek ? __ek.dugme : null, e.notes ?'
 patchRe(ID, /children: ie \? l \? "D\\xfczenle" : "\\u0130\\u015f Emri Ekle" : "Onay Gerekli"/,
   'children: ie ? l ? "D\\xfczenle" : __ek && __ek.alt ? __ek.altYazi : "\\u0130\\u015f Emri Ekle" : "Onay Gerekli"',
   'düğme: Alt İş Emri Ekle');
+// 6) Modül 4221 kalemAnaIsEmirleri: kalemin ana iş emri yoksa o kaleme ait ALT iş emirlerini döndür
+//    (ağaçtaki alt kalemin "1 / 1" linki ve Üretim Takip Panosu boş kalmasın). Ana iş emri varsa davranış aynı.
+patchRe(4221, /let _ = n\.filter\(n => String\(n\?\.order_id \|\| ''\) === String\(u\)\)\.filter\(n => !n\?\.parent_work_order_id\);/,
+  "const __hepsi = n.filter(n => String(n?.order_id || '') === String(u));" + NL + "        let _ = __hepsi.filter(n => !n?.parent_work_order_id);",
+  'kalem iş emirleri: hepsi');
+patchRe(4221, /if \(n\.length > 0\)(\s*)return n;(\s*)if \(_\.some\(n => null != t\(n\)\)\)/,
+  (m, w1, w2) => m.replace('return n;', 'return n;' + w2 + 'const __alt = __hepsi.filter(x => x?.parent_work_order_id && t(x) === c);' + w2 + 'if (__alt.length > 0)' + w1 + 'return __alt;'),
+  'kalem iş emirleri: alt iş emri yedeği');
 
 fs.writeFileSync(file, s);
 console.log('yazıldı.');

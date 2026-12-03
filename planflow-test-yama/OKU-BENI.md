@@ -41,3 +41,6 @@ GE070101 ve GE070102 ayrı sipariş olarak girilmişti (26Y00244KE, 26Y00235KE).
 - 2026-12-03 (kullanıcı isteği): ARM (WO-2026-10343, kullanıcı oluşturdu) altına 21 alt iş emri: `scripts/pf_arm_alt_is_emri.js up|down`.
   Ara montaj: Mekanik Montaj → Mekanik Montaj · imal parça: Mekanik Montaj (önceki imalat adımları boş, eklenmeli) ·
   satın alma: GKK → Mekanik Montaj. Yedek: `test-veri.json.yedek-20261203-1601`.
+- 2026-12-03: Yama 6 (modül 4221 `kalemAnaIsEmirleri`): kalemin ana iş emri yoksa o kaleme ait alt iş emirleri gösterilir.
+  Ağaçtaki alt kalemlerin yeşil "x / x" linki ve Üretim Takip Panosu artık boş gelmez. Ana iş emri olan kalemlerde davranış değişmedi.
+  index.html önbellek: `?v=20261203-agac16`. Yedekler: `*.yedek-20261203-1606`.
