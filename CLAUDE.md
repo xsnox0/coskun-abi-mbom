@@ -37,17 +37,21 @@ python -m venv .venv; .venv\Scripts\pip install -e .[dev]
 1. **mbom modülü** sıfırdan yazıldı: analiz → veri modeli → import → fonksiyonlar → testler (ayrıntı `analysis/ROADMAP.md`).
 2. **PlanFlow-Test (yerel test kopyası) yamaları** (`planflow-test-yama/OKU-BENI.md`):
    - Sipariş Detayı'nda "Sipariş Kalemleri" ürün ağacı olarak (1, 1.1, 1.1.1; aç/kapat oku; Reddit tarzı çizgiler; "Alt İş Emri Ekle").
-   - Akış Tahtası: alt iş emri olan her iş emrinin kartlarında "⧉ N alt kalem k/N" butonu + ilerleme çubukları; tıklayınca alt kalem listesi.
+   - Akış Tahtası: alt iş emri olan her iş emrinin kartlarında "⧉ N alt kalem %X" butonu + ilerleme çubukları; tıklayınca alt kalem listesi. İş emri listesi her açılışta tazelenir.
+   - İlerleme = bütün partiler (adımına göre) + içindeki bütün alt iş emirleri (özyinelemeli, eşit ağırlık). Hesap test sunucusunda (gerçek sunucuda yok).
    - test-sunucu.js: gerçek sunucu gibi iş emri numarası (WO-YYYY-N), hedef adedi kadar ilk kart, `pf_ilerleme`/`pf_genel` ilerleme alanları.
 3. **Test verisi** (yalnızca yerel kopya): 19746202630 siparişi GE070101 + GE070102 kalemleriyle birleştirildi, 519 iş emri açıldı,
    örnek rotalar ve rastgele örnek kartlar eklendi, ara montajlara Son Kontrol adımı eklendi. Hepsi `scripts/pf_*.js down` ile geri alınır.
+   **Şu anki görünüm:** GE070101 altındaki 470 iş emri TAMAMLANDI gösteriliyor (; eski 512 kart geri alma dosyasında,  ile döner).
    UYARI: Gerçek sistemden yeniden "Veri Çek" yapılırsa bu değişiklikler gider.
+
+4. **Günlük rapor (Word):**  (ekran görüntüleri ; üreten betik bu depoda değil, gerekirse yeniden yazılır). Kopyası PlanFlow-Test deposunda .
 
 ## İlgili depolar (hepsi xsnox0, hepsi private)
 | Depo | Yerel yol (iş bilgisayarı) | İçerik |
 |---|---|---|
 | `coskun-abi-mbom` | `Desktop\Coskun Abi` | Bu depo. |
-| `PlanFlow-Test` | `Desktop\pf-test-inceleme\PlanFlow-Test-main` | PlanFlow'un yerel test kopyası (derlenmiş arayüz + sahte Node sunucu). Bugünkü yamalar ve test verisi burada. Kendi `CLAUDE.md`'si var. |
+| `PlanFlow-Test` | `Desktop\pf-test-inceleme\PlanFlow-Test-main` | Yerel klasör artık bu deponun git kopyası (17:30 bağlandı). PlanFlow'un yerel test kopyası (derlenmiş arayüz + sahte Node sunucu). Bugünkü yamalar ve test verisi burada. Kendi `CLAUDE.md`'si var. |
 | `planflow-klon` | `Desktop\Coskun Abi\planflow-klon` (dal `mbom-entegrasyon`), `Desktop\Arastirma\planflow-klon` (dal `kor-sayim`) | PlanFlow'un sıfırdan yazılmış HTML/JS klonu. `mbom-entegrasyon`: Mühendislik menüsü (Ürün Ağaçları, İş Emri Önerisi, MRP, Sevkiyat, ECO, Veri Sorunları) + canlı ERP düzeninde Sipariş Detayı. `kor-sayim`: rol bazlı kör stok sayımı. |
 | `ENG-HAVACILIK-ERP` | `Desktop\Arastirma\ENG-HAVACILIK-ERP` | Tüm PlanFlow sürümlerinin ve ENG-Havacilik / ENG-MES projelerinin geçmişleriyle toplandığı arşiv deposu. |
 
@@ -55,4 +59,6 @@ python -m venv .venv; .venv\Scripts\pip install -e .[dev]
 - `analysis/ROADMAP.md` bölüm 2: mühendislikçe düzeltilmesi gereken veri sorunları (aynı PN'li farklı parçalar vb.).
 - WO-2026-9097, kaldırılan SAS 1 kalemine bağlı kaldı (test verisi).
 - Örnek rotalar ve ürün rotası (Mekanik Montaj → Son Kalite) varsayımdır; gerçek rotalar gelince değiştirilmeli.
-- Yamalar gerçek PlanFlow'a uygulanmadı.
+- Yamalar gerçek PlanFlow'a uygulanmadı (kullanıcı "at" demeden uygulanmaz). İlerleme hesabı ve hedef kartı gerçek sunucuya da eklenmeli.
+- Gerçek WO-2026-10097-1..10 hepsi kalem 473'e bağlı; kendi kalemlerine bağlanması önerildi, onay bekliyor.
+- Geri alma dosyaları () .gitignore yüzünden depoda yok: yalnız iş bilgisayarında. Evde  çalışmaz; evde veri değişecekse önce yedek al.
