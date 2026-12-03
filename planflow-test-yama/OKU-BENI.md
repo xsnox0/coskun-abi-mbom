@@ -20,3 +20,14 @@ Tasarım orijinal PlanFlow tablosuyla aynıdır; ek kutu, çubuk ya da renk yokt
 
 Denendi: yerel test sunucusunda 26Y00244KE (469 kalem): numaralar, aç/kapat, Alt İş Emri Ekle yazısı; konsolda hata yok.
 Gerçek sunucuya uygulanmadı.
+
+## Veri düzeltmesi: 19746202630 (yalnızca yerel test kopyası, 2026-12-03 kullanıcı onayıyla uygulandı)
+GE070101 ve GE070102 ayrı sipariş olarak girilmişti (26Y00244KE, 26Y00235KE). Doğrusu: müşteri siparişi 19746202630'un
+(PlanFlow 26Y00066KE) kalemleri. `scripts/pf_siparis_birlestir.js up|down <test-veri.json>`:
+- 19746202630 kalemleri: 1 GE070101 (altında 469 parça) · 2 GE070102 (altında 81 parça) · 3 BEVEL GEAR BEARING (mevcut, değişmedi).
+- Ağaç yeni alanlarda: `parent_line_number`, `oge_no`, `kaynak_siparis_no`, `kaynak_line_number`. Görünüm ağacı bunlardan kurar.
+- SAS: GE070101 = 2, parçaları 3–471; GE070102 = 472, parçaları 473–553. Ürün kalemi adedi varsayım: 1.
+- Eski iki sipariş `is_deleted: true`, `merged_into` (silinmedi). 11 iş emri + 11 satın alma yeni kaleme taşındı; iş emri adımları değişmedi.
+- Test sunucusu (`test-sunucu.js`) silinmiş kayıtları listelemez (gerçek sunucu gibi).
+- Yedekler: `test-veri.json.yedek-20261203-1540`, `test-sunucu.js.yedek-20261203-1540`. Geri alma: `down`.
+- UYARI: Gerçek sistemden yeniden "Veri Çek" yapılırsa eski hal gelir. Kalıcı düzeltme gerçek PlanFlow'da yapılmalı.
