@@ -42,6 +42,19 @@ JS = r"""
 window.__pfAgacKur = function (siparis) {
     var kalemler = (siparis && siparis.items) || [];
     if (!kalemler.length) return null;
+    // 1) Veride ağaç bilgisi varsa (parent_line_number) doğrudan onu kullan
+    if (kalemler.some(function (x) { return x.parent_line_number != null; })) {
+        var hangi = {}, sv = [], eb = [], co = [], ko = [];
+        kalemler.forEach(function (x, i) { hangi[String(x.line_number)] = i; co.push([]); });
+        kalemler.forEach(function (x, i) {
+            var p = x.parent_line_number == null ? -1 : hangi[String(x.parent_line_number)];
+            if (p == null || p === i) p = -1;
+            eb.push(p); if (p < 0) ko.push(i); else co[p].push(i);
+        });
+        kalemler.forEach(function (x, i) { var s = 0, p = eb[i]; while (p >= 0 && s < 50) { s++; p = eb[p]; } sv.push(s); });
+        return { urun: null, seviye: sv, ebeveyn: eb, cocuklar: co, kokler: ko, esit: kalemler.length };
+    }
+    // 2) Yoksa EBOM ham verisiyle sıra eşleştirmesi (eski düzen)
     var pn = function (x) { return String(x == null || x === "" ? "-" : x).trim().toUpperCase(); };
     for (var u = 0; u < window.__pfBomAgac.length; u++) {
         var veri = window.__pfBomAgac[u], s = veri.satirlar;
