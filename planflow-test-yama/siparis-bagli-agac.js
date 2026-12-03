@@ -63,14 +63,14 @@ const BILESEN = `, __pfAgacGovde = function(__p) {
             cikti.push(ciz(e, i, {
                 sinif: "pf-agac-satir" + (sv > 0 ? " pf-agac-alt" : "") + (a ? " pf-agac-acik" : ""),
                 stil: { "--pf-sev": sv },
-                no: no[i],
-                alt: sv > 0,
-                altYazi: M.altEkle,
-                alti: [(0, j.jsxs)("div", { className: "ovm-rev", children: [M.sas, ": ", e.line_number] }, "sas"),
+                no: [(0, j.jsx)("div", { children: no[i] }, "no"),
                     c.length ? (0, j.jsx)("button", { type: "button", className: "pf-agac-bagli", key: "ac",
                         title: (a ? M.kapat : M.ac) + " (" + c.length + ")", "aria-label": (a ? M.kapat : M.ac) + " (" + c.length + ")",
                         onClick: function() { degis(i) },
-                        children: (0, j.jsx)(r.default, { name: a ? "minus-circle-outline" : "plus-circle-outline", size: 20, color: "currentColor" }) }) : null
+                        children: (0, j.jsx)(r.default, { name: a ? "minus-circle-outline" : "plus-circle-outline", size: 20, color: "currentColor" }) }) : null],
+                alt: sv > 0,
+                altYazi: M.altEkle,
+                alti: [(0, j.jsxs)("div", { className: "ovm-rev", children: [M.sas, ": ", e.line_number] }, "sas")
                 ].concat(zincir(i, yol, a)),
                 dugme: null
             }));

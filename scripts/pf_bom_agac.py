@@ -19,7 +19,7 @@ JS = r"""
 (function () {
     var css = [
         ".ovm-table tr.pf-agac-alt td:nth-child(2),.ovm-table tr.pf-agac-alt td:nth-child(3){padding-left:calc(14px + var(--pf-sev,0) * 32px)}",
-        ".pf-agac-bagli{display:flex;align-items:center;justify-content:center;width:22px;height:22px;margin:5px 0 0 6px;padding:0;border:0;border-radius:50%;background:#fff;color:#6B7280;cursor:pointer;position:relative;z-index:2}",
+        ".pf-agac-bagli{display:flex;align-items:center;justify-content:center;width:22px;height:22px;margin:5px 0 0 -3px;padding:0;border:0;border-radius:50%;background:#fff;color:#6B7280;cursor:pointer;position:relative;z-index:2}",
         ".pf-agac-bagli:hover{color:#2563EB;background:#EFF6FF}",
         ".pf-agac-acik .pf-agac-bagli{color:#2563EB}",
         ".ovm-table tr.pf-agac-satir .ovm-action-btn{white-space:nowrap}",
@@ -30,7 +30,7 @@ JS = r"""
         ".pf-zincir:hover::before{background:#2563EB}",
         ".pf-zincir-tam{top:0;bottom:0}",
         ".pf-zincir-yarim{top:0;height:22px}",
-        ".pf-zincir-bas{top:84px;bottom:0}",
+        ".pf-zincir-bas{height:12px;bottom:0}",
         ".pf-zincir-kavis{top:0;height:22px;width:26px;pointer-events:none}",
         ".pf-zincir-kavis::before{display:none}",
         ".pf-zincir-kavis::after{content:'';position:absolute;left:7px;top:0;height:22px;width:13px;border-left:2px solid #D1D5DB;border-bottom:2px solid #D1D5DB;border-bottom-left-radius:12px;box-sizing:border-box}"
