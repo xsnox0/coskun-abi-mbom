@@ -85,3 +85,6 @@ GE070101 ve GE070102 ayrı sipariş olarak girilmişti (26Y00244KE, 26Y00235KE).
   pf_genel = (kendi + her alt iş emrinin pf_genel'i) / (1 + alt sayısı), en alta kadar özyinelemeli. Çubuklar pf_genel'i kullanır;
   liste başlığı ve buton = alt kalemlerin ortalaması. Gerçek sunucu bu alanları göndermez (orada completed_quantity'ye düşer).
   Cache `?v=20261203-agac26`. Yedekler: `*.yedek-20261203-1709`.
+- 2026-12-03 (kullanıcı: "illa %100 olmasına gerek yok, olduğu kadarını göster"): iş emri listesi artık her akış tahtası açılışında
+  ve "alt kalem" penceresi her açıldığında sunucudan taze çekilir (eskiden oturumda bir kez); butonda "k/N" yerine genel yüzde.
+  Cache `?v=20261203-agac27`. Yedekler: `*.yedek-20261203-1713`.
