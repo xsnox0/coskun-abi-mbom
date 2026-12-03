@@ -135,6 +135,11 @@ def cmd_ship(a):
     _p(json.dumps(res, ensure_ascii=False, indent=1))
 
 
+def cmd_serve(a):
+    from .web import serve
+    serve(a.db, a.port)
+
+
 def main(argv=None):
     p = argparse.ArgumentParser(prog="erp", description="EBOM→MBOM/SBOM servisi (yerel; ERP'ye yazmaz)")
     p.add_argument("--db", default=db.DEFAULT_DB, help="yerel SQLite dosyası (varsayılan mbom.db)")
@@ -180,6 +185,10 @@ def main(argv=None):
     s = sp.add_parser("ship", help="SBOM sevkiyat listesi + etiket verisi")
     s.add_argument("code"); s.add_argument("--serial"); s.add_argument("--qty", type=float, default=1)
     s.set_defaults(f=cmd_ship)
+
+    s = sp.add_parser("serve", help="salt okunur web arayüzü (127.0.0.1)")
+    s.add_argument("--port", type=int, default=8877)
+    s.set_defaults(f=cmd_serve)
 
     a = p.parse_args(argv)
     if hasattr(sys.stdout, "reconfigure"):
