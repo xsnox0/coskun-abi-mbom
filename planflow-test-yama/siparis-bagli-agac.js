@@ -134,7 +134,7 @@ const BIRLESEN = `
           , pfBir = (0,
         t.useMemo)( () => pfWoList.filter(w => w && !w.is_deleted && xe && String(w.parent_work_order_id || '') === xe).sort( (a, b) => String(a.work_order_no || '').localeCompare(String(b.work_order_no || ''), 'tr', { numeric: !0 })), [pfWoList, xe])
           , pfDurumRenk = { 'Tamamland\\u0131': '#10B981', '\\xdcretimde': '#8B5CF6', 'Planlamada': '#94A3B8' }
-          , pfOran = w => 'Tamamland\\u0131' === w.status ? 1 : Math.max(0, Math.min(1, Math.max(Number(w.completed_quantity) || 0, Number(w.pf_uretilen) || 0) / (Number(w.planned_quantity ?? w.quantity) || 1)))
+          , pfOran = w => null != w.pf_genel ? Math.max(0, Math.min(1, Number(w.pf_genel) || 0)) : 'Tamamland\\u0131' === w.status ? 1 : Math.max(0, Math.min(1, Math.max(Number(w.completed_quantity) || 0, Number(w.pf_uretilen) || 0) / (Number(w.planned_quantity ?? w.quantity) || 1)))
           , pfCubuk = (oran, yuk) => (0,
         T.jsx)("div", {
             role: "progressbar",
@@ -194,7 +194,7 @@ const BIRLESEN = `
           , pfBitti = pfBir.filter(w => pfOran(w) >= 1).length
           , pfToplam = pfBir.reduce( (a, w) => a + (Number(w.planned_quantity ?? w.quantity ?? 0) || 0), 0)
           , pfUretilen = pfBir.reduce( (a, w) => a + pfOran(w) * (Number(w.planned_quantity ?? w.quantity ?? 0) || 0), 0)
-          , pfYuzde = pfToplam ? pfUretilen / pfToplam : 0
+          , pfYuzde = pfBir.length ? pfBir.reduce( (a, w) => a + pfOran(w), 0) / pfBir.length : 0
           , pfSuzulmus = pfAra.trim() ? pfBir.filter(w => [w.work_order_no, w.product_code, w.product_name].join(' ').toLocaleLowerCase('tr').includes(pfAra.trim().toLocaleLowerCase('tr'))) : pfBir
           , pfPortal = _r(38).createPortal || _r(38).default?.createPortal
           , pfListe = pfAcik && pfPortal ? pfPortal((0,

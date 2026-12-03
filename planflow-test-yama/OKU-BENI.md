@@ -80,3 +80,8 @@ GE070101 ve GE070102 ayrı sipariş olarak girilmişti (26Y00244KE, 26Y00235KE).
   liste penceresi başlığında genel % çubuğu, her alt kalem kartında kendi % çubuğu (%100 yeşil). İlerleme = max(completed_quantity,
   pf_uretilen) / planlanan; "Tamamlandı" = %100. test-sunucu.js iş emri listesine `pf_uretilen` ekler (Akış Tahtası ile aynı hesap:
   son adımda "hazır" kartlar; kayda yazılmaz). Cache `?v=20261203-agac25`. Yedekler: `*.yedek-20261203-1704`, `test-sunucu.js.yedek-20261203-17*`.
+- 2026-12-03 (kullanıcı: "bütün partiler dahil olsun, içindekiler de dahil olsun"): ilerleme yeniden tanımlandı (test-sunucu.js `ilerlemeEkle`):
+  pf_ilerleme = iş emrinin kendi kartları, her parti rotadaki adımına göre (hazır = adım bitti, devam = yarım adım, bekliyor = adım başı) / hedef;
+  pf_genel = (kendi + her alt iş emrinin pf_genel'i) / (1 + alt sayısı), en alta kadar özyinelemeli. Çubuklar pf_genel'i kullanır;
+  liste başlığı ve buton = alt kalemlerin ortalaması. Gerçek sunucu bu alanları göndermez (orada completed_quantity'ye düşer).
+  Cache `?v=20261203-agac26`. Yedekler: `*.yedek-20261203-1709`.

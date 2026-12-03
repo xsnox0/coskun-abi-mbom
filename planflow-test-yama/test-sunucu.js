@@ -153,6 +153,51 @@ function fitFields(event, out) {
 
 // ---------------- iş emri: gerçek sunucunun kayıtta yaptıkları (test taklidi) ----------------
 // Numara (WO-YYYY-N, alt: WO-YYYY-N-k), tip (MAIN/SUB), is_deleted, product_code ve sipariş kalemindeki planlanan adet.
+function ilerlemeEkle(arr) {
+  const kartlar = new Map();
+  for (const c of col('board_card')) {
+    if (!c || c.is_fire || c.kalite_karti || c.status === 'kapali') continue;
+    if (!kartlar.has(c.work_order_id)) kartlar.set(c.work_order_id, []);
+    kartlar.get(c.work_order_id).push(c);
+  }
+  const cocuk = new Map();
+  for (const w of arr) {
+    if (!w.parent_work_order_id) continue;
+    if (!cocuk.has(w.parent_work_order_id)) cocuk.set(w.parent_work_order_id, []);
+    cocuk.get(w.parent_work_order_id).push(w);
+  }
+  const kendi = new Map(), uretilen = new Map();
+  for (const w of arr) {
+    const adimlar = (w.steps || []).map((s) => +s.sequence || 0).sort((a, b) => a - b);
+    const n = adimlar.length, son = n ? adimlar[n - 1] : 0;
+    const hedef = +(w.target_quantity || w.planned_quantity || w.quantity) || 0;
+    let is = 0, ur = 0;
+    for (const c of kartlar.get(w._id) || []) {
+      const q = +c.quantity || 0, i = adimlar.indexOf(+c.step_sequence) + 1;
+      if (!n || i < 1) continue;
+      const pay = c.status === 'hazir' ? i : c.status === 'devam_ediyor' ? i - 0.5 : i - 1;
+      is += q * (pay / n);
+      if (c.status === 'hazir' && +c.step_sequence === son) ur += q;
+    }
+    uretilen.set(w._id, ur);
+    let o = hedef > 0 ? is / hedef : 0;
+    if (w.status === 'Tamamlandı' || (hedef > 0 && Math.max(+w.completed_quantity || 0, ur) >= hedef)) o = 1;
+    kendi.set(w._id, Math.max(0, Math.min(1, o)));
+  }
+  const genel = new Map();
+  const hesap = (w, yol) => {
+    if (genel.has(w._id)) return genel.get(w._id);
+    if (yol.has(w._id)) return kendi.get(w._id) || 0;   // döngü koruması
+    yol.add(w._id);
+    const alt = cocuk.get(w._id) || [];
+    const g = (kendi.get(w._id) + alt.reduce((t, c) => t + hesap(c, yol), 0)) / (1 + alt.length);
+    yol.delete(w._id);
+    genel.set(w._id, g);
+    return g;
+  };
+  return arr.map((w) => ({ ...w, pf_uretilen: uretilen.get(w._id), pf_ilerleme: kendi.get(w._id), pf_genel: hesap(w, new Set()) }));
+}
+
 // Akış Tahtası: yeni iş emrinin HEDEF adedi kadar ilk kart, ilk adımda "üretime hazır" (bekliyor) — kullanıcı isteği 2026-12-03.
 function hedefKarti(w) {
   const q = +(w.planned_quantity ?? w.quantity ?? 0) || 0;
@@ -215,17 +260,12 @@ function handle(event, payload, socket) {
 
   if (/^(get_all|list|get_list|search|get_by_|get_pending|get_all_with_stats|list_)/.test(action) || action.endsWith('_list')) {
     let arr = items.filter((x) => !(x && x.is_deleted === true)); // gerçek sunucu gibi: silinmiş kayıtlar listelenmez
-    // İş emri listesi: Akış Tahtası ile aynı "üretilen" (son adımda hazır kartlar) → pf_uretilen (kayda yazılmaz, yalnızca yanıtta)
-    if (res === 'workorder') {
-      const uretilen = new Map();
-      const sonAdim = new Map(arr.map((w) => [w._id, Math.max(0, ...(w.steps || []).map((s) => +s.sequence || 0))]));
-      for (const c of col('board_card')) {
-        if (!c || c.status !== 'hazir' || c.is_fire || c.kalite_karti || c.status === 'kapali') continue;
-        if (+c.step_sequence !== sonAdim.get(c.work_order_id)) continue;
-        uretilen.set(c.work_order_id, (uretilen.get(c.work_order_id) || 0) + (+c.quantity || 0));
-      }
-      arr = arr.map((w) => (uretilen.has(w._id) ? { ...w, pf_uretilen: uretilen.get(w._id) } : w));
-    }
+    // İş emri listesi: ilerleme alanları (kayda yazılmaz, yalnızca yanıtta) — kullanıcı isteği 2026-12-03:
+    //  pf_uretilen : Akış Tahtası ile aynı "üretilen" (son adımda hazır kartlar)
+    //  pf_ilerleme : iş emrinin KENDİ ilerlemesi, bütün partiler dahil — kart, rotadaki adımına göre katkı yapar:
+    //                hazır = adım bitti, devam ediyor = yarım adım, bekliyor = adımın başı. Tamamlandı / completed_quantity ≥ hedef = 1.
+    //  pf_genel    : kendi + altındaki bütün alt iş emirleri (özyinelemeli), her iş emri eşit ağırlık.
+    if (res === 'workorder') arr = ilerlemeEkle(arr);
     const q = payload && (payload.query || payload.search || payload.q);
     if (q && typeof q === 'string') {
       const s = q.toLowerCase();
