@@ -38,3 +38,6 @@ GE070101 ve GE070102 ayrı sipariş olarak girilmişti (26Y00244KE, 26Y00235KE).
   is_deleted, product_code ve sipariş kalemindeki planned_quantity / work_order_quantity artışı. Yedek: `test-sunucu.js.yedek-20261203-1553`.
 - 2026-12-03 (kullanıcı onayı): eski test sunucusuyla numarasız kaydedilmiş iki ARM iş emri silindi
   (kopyası `test-sunucu/workorder-silinen-ARM-20261203-1554.json`, veri yedeği `test-veri.json.yedek-20261203-1554`).
+- 2026-12-03 (kullanıcı isteği): ARM (WO-2026-10343, kullanıcı oluşturdu) altına 21 alt iş emri: `scripts/pf_arm_alt_is_emri.js up|down`.
+  Ara montaj: Mekanik Montaj → Mekanik Montaj · imal parça: Mekanik Montaj (önceki imalat adımları boş, eklenmeli) ·
+  satın alma: GKK → Mekanik Montaj. Yedek: `test-veri.json.yedek-20261203-1601`.
