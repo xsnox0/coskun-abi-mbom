@@ -88,3 +88,7 @@ GE070101 ve GE070102 ayrı sipariş olarak girilmişti (26Y00244KE, 26Y00235KE).
 - 2026-12-03 (kullanıcı: "illa %100 olmasına gerek yok, olduğu kadarını göster"): iş emri listesi artık her akış tahtası açılışında
   ve "alt kalem" penceresi her açıldığında sunucudan taze çekilir (eskiden oturumda bir kez); butonda "k/N" yerine genel yüzde.
   Cache `?v=20261203-agac27`. Yedekler: `*.yedek-20261203-1713`.
+- 2026-12-03 (kullanıcı: "GE070101 için hepsini tamamla bakalım nasıl gözükecek"): `scripts/pf_urun_tamamla.js up test-veri.json`
+  — GE070101 altındaki 470 iş emri (WO-2026-10344 ağacı + ARM WO-2026-10343 ağacı) son adımda "hazır" tek kart, status Tamamlandı.
+  Eski 512 kart geri alma dosyasında. Geri almak: `node scripts/pf_urun_tamamla.js down test-veri.json` (sunucu kapalıyken).
+  Yedek: `test-veri.json.yedek-20261203-1718`.
