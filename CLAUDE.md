@@ -42,10 +42,10 @@ python -m venv .venv; .venv\Scripts\pip install -e .[dev]
    - test-sunucu.js: gerçek sunucu gibi iş emri numarası (WO-YYYY-N), hedef adedi kadar ilk kart, `pf_ilerleme`/`pf_genel` ilerleme alanları.
 3. **Test verisi** (yalnızca yerel kopya): 19746202630 siparişi GE070101 + GE070102 kalemleriyle birleştirildi, 519 iş emri açıldı,
    örnek rotalar ve rastgele örnek kartlar eklendi, ara montajlara Son Kontrol adımı eklendi. Hepsi `scripts/pf_*.js down` ile geri alınır.
-   **Şu anki görünüm:** GE070101 altındaki 470 iş emri TAMAMLANDI gösteriliyor (; eski 512 kart geri alma dosyasında,  ile döner).
+   **Şu anki görünüm:** GE070101 altındaki 470 iş emri TAMAMLANDI gösteriliyor (`scripts/pf_urun_tamamla.js`; eski 512 kart geri alma dosyasında, `down` ile döner).
    UYARI: Gerçek sistemden yeniden "Veri Çek" yapılırsa bu değişiklikler gider.
 
-4. **Günlük rapor (Word):**  (ekran görüntüleri ; üreten betik bu depoda değil, gerekirse yeniden yazılır). Kopyası PlanFlow-Test deposunda .
+4. **Günlük rapor (Word):** `docs/PLANFLOW_GUNCELLEME_20261203.docx` (ekran görüntüleri `docs/ekran-20261203/`). Kopyası PlanFlow-Test deposunda `belgeler/`.
 
 ## İlgili depolar (hepsi xsnox0, hepsi private)
 | Depo | Yerel yol (iş bilgisayarı) | İçerik |
@@ -61,4 +61,4 @@ python -m venv .venv; .venv\Scripts\pip install -e .[dev]
 - Örnek rotalar ve ürün rotası (Mekanik Montaj → Son Kalite) varsayımdır; gerçek rotalar gelince değiştirilmeli.
 - Yamalar gerçek PlanFlow'a uygulanmadı (kullanıcı "at" demeden uygulanmaz). İlerleme hesabı ve hedef kartı gerçek sunucuya da eklenmeli.
 - Gerçek WO-2026-10097-1..10 hepsi kalem 473'e bağlı; kendi kalemlerine bağlanması önerildi, onay bekliyor.
-- Geri alma dosyaları () .gitignore yüzünden depoda yok: yalnız iş bilgisayarında. Evde  çalışmaz; evde veri değişecekse önce yedek al.
+- Geri alma dosyaları (`test-veri.json.*-geri.json`) .gitignore yüzünden depoda yok: yalnız iş bilgisayarında. Evde `down` çalışmaz; evde veri değişecekse önce yedek al.
