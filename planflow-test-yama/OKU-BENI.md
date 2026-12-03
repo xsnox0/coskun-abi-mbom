@@ -31,3 +31,6 @@ GE070101 ve GE070102 ayrı sipariş olarak girilmişti (26Y00244KE, 26Y00235KE).
 - Test sunucusu (`test-sunucu.js`) silinmiş kayıtları listelemez (gerçek sunucu gibi).
 - Yedekler: `test-veri.json.yedek-20261203-1540`, `test-sunucu.js.yedek-20261203-1540`. Geri alma: `down`.
 - UYARI: Gerçek sistemden yeniden "Veri Çek" yapılırsa eski hal gelir. Kalıcı düzeltme gerçek PlanFlow'da yapılmalı.
+- 2026-12-03 (kullanıcı isteği): SAS 1 GE070101045600 BEVEL GEAR BEARING (21 adet) 19746202630'dan kaldırıldı:
+  `scripts/pf_kalem_kaldir.js up|down`. Yedek: `test-veri.json.yedek-20261203-1542`.
+  DİKKAT: bu kaleme bağlı WO-2026-9097 (21 adet, Üretimde) değiştirilmedi; artık var olmayan kaleme (SAS 1) bağlı görünür.
