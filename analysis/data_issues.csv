@@ -1,0 +1,803 @@
+﻿urun,satir,oge_no,parca_no,sorun_tipi,ciddiyet,detay,oneri
+GE070101,128,5,GE070101000200,PN_TANIM_CELISKI,HATA,"Aynı parça no farklı tanımlarla: ['MAST', 'Sonsuz Dişli Mekanizması']",Mühendislik farklı parçalara ayrı parça no vermeli
+GE070101,192,5.33,GE070101000200,PN_TANIM_CELISKI,HATA,"Aynı parça no farklı tanımlarla: ['MAST', 'Sonsuz Dişli Mekanizması']",Mühendislik farklı parçalara ayrı parça no vermeli
+GE070101,128,5,GE070101000200,MONTAJ_YAPI_FARKLI,HATA,Aynı montaj PN'si farklı alt yapılarla tekrar ediyor,Montaj içeriği tekilleştirilmeli; importer ilk yapıyı kullanır
+GE070101,192,5.33,GE070101000200,MONTAJ_YAPI_FARKLI,HATA,Aynı montaj PN'si farklı alt yapılarla tekrar ediyor,Montaj içeriği tekilleştirilmeli; importer ilk yapıyı kullanır
+GE070101,276,9,VK50-VH-A,PN_TANIM_CELISKI,HATA,"Aynı parça no farklı tanımlarla: ['SCREW JACK', 'SCREW JACK ASSY']",Mühendislik farklı parçalara ayrı parça no vermeli
+GE070101,277,9.1,VK50-VH-A,PN_TANIM_CELISKI,HATA,"Aynı parça no farklı tanımlarla: ['SCREW JACK', 'SCREW JACK ASSY']",Mühendislik farklı parçalara ayrı parça no vermeli
+GE070101,2,1,GE070101000800,OP_YONTEM_CELISKI,UYARI,"Yöntem 'Montaj' (rota R05) ile çelişen op'lar: ['Kaynak', 'Lazer Kesim']","EBOM op'ları yok sayıldı, rota şablonu kullanıldı; mühendislik op zincirini düzeltmeli"
+GE070101,3,1.1,GE070101003000,OP_KOPYA_UST,UYARI,Op zinciri üst montaj (1) ile birebir aynı (10 op),Kopyala-yapıştır şüphesi: EBOM op'ları yok sayılıp rota şablonu kullanıldı
+GE070101,3,1.1,GE070101003000,OP_YONTEM_CELISKI,UYARI,Yöntem 'Kaynaklı Montaj' (rota R04→R06) ile çelişen op'lar: ['Lazer Kesim'],"EBOM op'ları yok sayıldı, rota şablonu kullanıldı; mühendislik op zincirini düzeltmeli"
+GE070101,4,1.1.1,GE070101031000,OP_KOPYA_UST,UYARI,Op zinciri üst montaj (1.1) ile birebir aynı (10 op),Kopyala-yapıştır şüphesi: EBOM op'ları yok sayılıp rota şablonu kullanıldı
+GE070101,4,1.1.1,GE070101031000,OP_YONTEM_CELISKI,UYARI,"Yöntem 'Talaşlı İmalat' (rota R01) ile çelişen op'lar: ['Kaynak', 'Lazer Kesim', 'Mekanik Montaj']","EBOM op'ları yok sayıldı, rota şablonu kullanıldı; mühendislik op zincirini düzeltmeli"
+GE070101,5,1.1.2,GE070101031800,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,5,1.1.2,GE070101031800,OP_KOPYA_UST,UYARI,Op zinciri üst montaj (1.1) ile birebir aynı (10 op),Kopyala-yapıştır şüphesi: EBOM op'ları yok sayılıp rota şablonu kullanıldı
+GE070101,5,1.1.2,GE070101031800,OP_YONTEM_CELISKI,UYARI,"Yöntem 'Lazer Kesim' (rota R02) ile çelişen op'lar: ['Kaynak', 'Mekanik Montaj']","EBOM op'ları yok sayıldı, rota şablonu kullanıldı; mühendislik op zincirini düzeltmeli"
+GE070101,6,1.1.3,GE070101032000,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,6,1.1.3,GE070101032000,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,7,1.1.4,GE070101033600,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,7,1.1.4,GE070101033600,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,8,1.1.5,GE070101034000,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,8,1.1.5,GE070101034000,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,9,1.1.6,GE070101035200,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,9,1.1.6,GE070101035200,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,10,1.1.7,GE070101035400,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,10,1.1.7,GE070101035400,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,11,1.1.8,GE070101035600,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,12,1.1.9,GE070101062400,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,12,1.1.9,GE070101062400,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,13,1.1.10,GE070101060600,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,13,1.1.10,GE070101060600,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,14,1.2,GE070101003200,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,15,1.2.1,GE070101031200,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,16,1.2.2,GE070101032600,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,16,1.2.2,GE070101032600,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,17,1.2.3,GE070101032800,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,17,1.2.3,GE070101032800,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,18,1.2.4,GE070101062400,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,18,1.2.4,GE070101062400,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,19,1.2.5,-,PN_BOS,UYARI,Parça no boş ('-'),STD- kodu türetildi (Standart sütunundan)
+GE070101,20,1.2.6,-,PN_BOS,UYARI,Parça no boş ('-'),STD- kodu türetildi (Standart sütunundan)
+GE070101,20,1.2.6,-,OP_BOS_BIRAK,BILGI,Op sütunlarında 'Boş Bırak' yer tutucusu,Yok sayıldı
+GE070101,21,1.3,GE070101003400,OP_KOPYA_UST,UYARI,Op zinciri üst montaj (1) ile birebir aynı (10 op),Kopyala-yapıştır şüphesi: EBOM op'ları yok sayılıp rota şablonu kullanıldı
+GE070101,21,1.3,GE070101003400,OP_YONTEM_CELISKI,UYARI,Yöntem 'Kaynaklı Montaj' (rota R04→R06) ile çelişen op'lar: ['Lazer Kesim'],"EBOM op'ları yok sayıldı, rota şablonu kullanıldı; mühendislik op zincirini düzeltmeli"
+GE070101,22,1.3.1,GE070101031400,OP_KOPYA_UST,UYARI,Op zinciri üst montaj (1.3) ile birebir aynı (10 op),Kopyala-yapıştır şüphesi: EBOM op'ları yok sayılıp rota şablonu kullanıldı
+GE070101,22,1.3.1,GE070101031400,OP_YONTEM_CELISKI,UYARI,"Yöntem 'Talaşlı İmalat' (rota R01) ile çelişen op'lar: ['Kaynak', 'Lazer Kesim', 'Mekanik Montaj']","EBOM op'ları yok sayıldı, rota şablonu kullanıldı; mühendislik op zincirini düzeltmeli"
+GE070101,23,1.3.2,GE070101032800,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,23,1.3.2,GE070101032800,OP_KOPYA_UST,UYARI,Op zinciri üst montaj (1.3) ile birebir aynı (10 op),Kopyala-yapıştır şüphesi: EBOM op'ları yok sayılıp rota şablonu kullanıldı
+GE070101,23,1.3.2,GE070101032800,OP_YONTEM_CELISKI,UYARI,"Yöntem 'Talaşlı İmalat' (rota R01) ile çelişen op'lar: ['Kaynak', 'Lazer Kesim', 'Mekanik Montaj']","EBOM op'ları yok sayıldı, rota şablonu kullanıldı; mühendislik op zincirini düzeltmeli"
+GE070101,24,1.3.3,GE070101033000,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,24,1.3.3,GE070101033000,OP_KOPYA_UST,UYARI,Op zinciri üst montaj (1.3) ile birebir aynı (10 op),Kopyala-yapıştır şüphesi: EBOM op'ları yok sayılıp rota şablonu kullanıldı
+GE070101,24,1.3.3,GE070101033000,OP_YONTEM_CELISKI,UYARI,"Yöntem 'Lazer Kesim' (rota R02) ile çelişen op'lar: ['Kaynak', 'Mekanik Montaj']","EBOM op'ları yok sayıldı, rota şablonu kullanıldı; mühendislik op zincirini düzeltmeli"
+GE070101,25,1.3.4,GE070101062400,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,25,1.3.4,GE070101062400,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,26,1.3.5,-,PN_BOS,UYARI,Parça no boş ('-'),STD- kodu türetildi (Standart sütunundan)
+GE070101,27,1.3.6,-,PN_BOS,UYARI,Parça no boş ('-'),STD- kodu türetildi (Standart sütunundan)
+GE070101,28,1.4,GE070101003600,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,29,1.4.1,GE070101031600,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,30,1.4.2,GE070101033000,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,30,1.4.2,GE070101033000,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,31,1.4.3,GE070101033800,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,31,1.4.3,GE070101033800,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,32,1.5,GE070101001400,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,33,1.5.1,SC11203100,MALZEME_BOS,UYARI,İmalat parçasının malzemesi boş,Malzeme girilmeli (sertifika takibi için gerekli)
+GE070101,33,1.5.1,SC11203100,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,35,1.5.3,GE070101039200,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,35,1.5.3,GE070101039200,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,36,1.5.4,GE070101039400,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,36,1.5.4,GE070101039400,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,37,1.5.5,GE070101039600,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,37,1.5.5,GE070101039600,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,38,1.5.6,GE070101004400,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,39,1.5.6.1,GE070101039800,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,40,1.5.6.2,GE070101040000,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,40,1.5.6.2,GE070101040000,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,41,1.5.6.3,GE070101040200,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,41,1.5.6.3,GE070101040200,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,42,1.5.6.4,GE070101040600,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,42,1.5.6.4,GE070101040600,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,43,1.5.7,,PN_BOS,UYARI,Parça no boş (''),STD- kodu türetildi (Standart sütunundan)
+GE070101,44,1.5.8,GE070101040400,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,44,1.5.8,GE070101040400,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,45,1.5.9,,PN_BOS,UYARI,Parça no boş (''),STD- kodu türetildi (Standart sütunundan)
+GE070101,46,1.5.10,,PN_BOS,UYARI,Parça no boş (''),STD- kodu türetildi (Standart sütunundan)
+GE070101,47,1.5.11,,PN_BOS,UYARI,Parça no boş (''),STD- kodu türetildi (Standart sütunundan)
+GE070101,48,1.6,GE070101032200,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,48,1.6,GE070101032200,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,49,1.7,GE070101032400,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,49,1.7,GE070101032400,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,50,1.8,GE070101033200,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,50,1.8,GE070101033200,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,51,1.9,GE070101033400,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,51,1.9,GE070101033400,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,53,1.11,SC11202900,MONTAJ_COCUKSUZ,UYARI,'COTS + TALAŞLI İMALAT + KAYNAK' yöntemli kalemin alt parçası yok,Alt parçalar EBOM'a eklenmeli ya da yöntem düzeltilmeli
+GE070101,53,1.11,SC11202900,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,55,1.13,,PN_BOS,UYARI,Parça no boş (''),STD- kodu türetildi (Standart sütunundan)
+GE070101,56,1.14,GE070101003800,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,57,1.14.1,GE070101034200,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,58,1.14.2,GE070101034800,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,59,1.14.3,GE070101035000,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,60,1.14.4,GE070101032800,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,60,1.14.4,GE070101032800,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,61,1.14.5,GE070101062400,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,61,1.14.5,GE070101062400,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,62,1.15,GE070101004000,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,63,1.15.1,GE070101034400,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,64,1.15.2,GE070101032800,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,64,1.15.2,GE070101032800,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,65,1.15.3,GE070101062400,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,65,1.15.3,GE070101062400,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,66,1.16,GE070101004200,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,67,1.16.1,GE070101034600,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,68,1.16.2,GE070101033800,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,68,1.16.2,GE070101033800,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,69,1.17,GE070101001600,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,70,1.17.1,GE070101040800,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,70,1.17.1,GE070101040800,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,72,1.17.3,GE070101041000,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,72,1.17.3,GE070101041000,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,73,1.17.4,GE070101041200,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,73,1.17.4,GE070101041200,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,75,1.17.6,-,PN_BOS,UYARI,Parça no boş ('-'),STD- kodu türetildi (Standart sütunundan)
+GE070101,76,1.17.7,-,PN_BOS,UYARI,Parça no boş ('-'),STD- kodu türetildi (Standart sütunundan)
+GE070101,77,1.17.8,-,PN_BOS,UYARI,Parça no boş ('-'),STD- kodu türetildi (Standart sütunundan)
+GE070101,78,1.17.9,GE070101060200,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,78,1.17.9,GE070101060200,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,79,1.17.10,,PN_BOS,UYARI,Parça no boş (''),STD- kodu türetildi (Standart sütunundan)
+GE070101,80,1.17.11,GE070101060400,TEDARIKCI_BOS,UYARI,COTS parçanın tedarikçisi boş,Onaylı tedarikçi girilmeli
+GE070101,80,1.17.11,GE070101060400,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,81,1.17.12,,PN_BOS,UYARI,Parça no boş (''),STD- kodu türetildi (Standart sütunundan)
+GE070101,82,1.18,,PN_BOS,UYARI,Parça no boş (''),STD- kodu türetildi (Standart sütunundan)
+GE070101,83,1.19,-,PN_BOS,UYARI,Parça no boş ('-'),STD- kodu türetildi (Standart sütunundan)
+GE070101,84,1.20,,PN_BOS,UYARI,Parça no boş (''),STD- kodu türetildi (Standart sütunundan)
+GE070101,85,1.21,-,PN_BOS,UYARI,Parça no boş ('-'),STD- kodu türetildi (Standart sütunundan)
+GE070101,86,1.22,-,PN_BOS,UYARI,Parça no boş ('-'),STD- kodu türetildi (Standart sütunundan)
+GE070101,87,1.23,-,PN_BOS,UYARI,Parça no boş ('-'),STD- kodu türetildi (Standart sütunundan)
+GE070101,88,1.24,GE070101060200,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,88,1.24,GE070101060200,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,89,1.25,,PN_BOS,UYARI,Parça no boş (''),STD- kodu türetildi (Standart sütunundan)
+GE070101,90,1.26,GE070101060600,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,90,1.26,GE070101060600,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,91,2,GE070101001000,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,92,2.1,GE070101002600,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,93,2.1.1,GE070101036200,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,93,2.1.1,GE070101036200,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,94,2.1.2,GE070101037000,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,94,2.1.2,GE070101037000,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,95,2.1.3,GE070101037400,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,95,2.1.3,GE070101037400,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,96,2.2,GE070101002800,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,97,2.2.1,GE070101036000,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,97,2.2.1,GE070101036000,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,98,2.2.2,GE070101036400,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,98,2.2.2,GE070101036400,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,99,2.2.3,GE070101038600,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,99,2.2.3,GE070101038600,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,102,2.5,GE070101036600,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,102,2.5,GE070101036600,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,103,2.6,GE070101036800,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,103,2.6,GE070101036800,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,104,2.7,,PN_BOS,UYARI,Parça no boş (''),STD- kodu türetildi (Standart sütunundan)
+GE070101,106,2.9,GE070101037200,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,106,2.9,GE070101037200,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,107,2.10,-,PN_BOS,UYARI,Parça no boş ('-'),STD- kodu türetildi (Standart sütunundan)
+GE070101,108,2.11,,PN_BOS,UYARI,Parça no boş (''),STD- kodu türetildi (Standart sütunundan)
+GE070101,109,2.12,,PN_BOS,UYARI,Parça no boş (''),STD- kodu türetildi (Standart sütunundan)
+GE070101,110,2.13,GE070101037600,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,110,2.13,GE070101037600,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,111,2.14,GE070101037800,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,111,2.14,GE070101037800,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,112,2.15,-,PN_BOS,UYARI,Parça no boş ('-'),STD- kodu türetildi (Standart sütunundan)
+GE070101,113,2.16,-,PN_BOS,UYARI,Parça no boş ('-'),STD- kodu türetildi (Standart sütunundan)
+GE070101,114,2.17,GE070101038000,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,114,2.17,GE070101038000,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,115,2.18,GE070101038200,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,115,2.18,GE070101038200,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,116,2.19,,PN_BOS,UYARI,Parça no boş (''),STD- kodu türetildi (Standart sütunundan)
+GE070101,117,2.20,GE070101038400,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,118,2.21,GE070101038800,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,118,2.21,GE070101038800,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,119,2.22,GE070101039000,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,120,2.23,SC11206300,TEDARIKCI_BOS,UYARI,COTS parçanın tedarikçisi boş,Onaylı tedarikçi girilmeli
+GE070101,121,2.24,GE070101049800,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,121,2.24,GE070101049800,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,123,2.26,,PN_BOS,UYARI,Parça no boş (''),STD- kodu türetildi (Standart sütunundan)
+GE070101,124,2.27,-,PN_BOS,UYARI,Parça no boş ('-'),STD- kodu türetildi (Standart sütunundan)
+GE070101,125,2.28,GE070101062200,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,125,2.28,GE070101062200,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,127,4,GE070101041400,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,127,4,GE070101041400,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,128,5,GE070101000200,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,129,5.1,GE070101004600,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,130,5.1.1,GE070101021200,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,131,5.1.2,GE070101022600,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,131,5.1.2,GE070101022600,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,132,5.1.3,GE070101026000,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,132,5.1.3,GE070101026000,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,133,5.1.4,GE070101027800,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,133,5.1.4,GE070101027800,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,134,5.1.5,GE070101046600,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,135,5.1.6,GE070101043600,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,135,5.1.6,GE070101043600,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,136,5.1.7,GE070101050400,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,136,5.1.7,GE070101050400,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,137,5.1.8,GE070101059200,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,137,5.1.8,GE070101059200,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,138,5.1.9,GE070101056000,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,138,5.1.9,GE070101056000,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,139,5.1.10,,PN_BOS,UYARI,Parça no boş (''),STD- kodu türetildi (Standart sütunundan)
+GE070101,140,5.2,GE070101004800,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,141,5.2.1,GE070101021400,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,142,5.2.2,GE070101025000,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,142,5.2.2,GE070101025000,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,143,5.2.3,GE070101026000,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,143,5.2.3,GE070101026000,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,144,5.2.4,GE070101026600,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,144,5.2.4,GE070101026600,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,145,5.2.5,GE070101056200,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,145,5.2.5,GE070101056200,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,146,5.2.6,GE070101056800,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,146,5.2.6,GE070101056800,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,147,5.3,GE070101005000,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,148,5.3.1,GE070101021600,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,149,5.3.2,GE070101025000,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,149,5.3.2,GE070101025000,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,150,5.3.3,GE070101026000,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,150,5.3.3,GE070101026000,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,151,5.3.4,GE070101026600,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,151,5.3.4,GE070101026600,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,152,5.3.5,GE070101056400,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,152,5.3.5,GE070101056400,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,153,5.3.6,,PN_BOS,UYARI,Parça no boş (''),STD- kodu türetildi (Standart sütunundan)
+GE070101,154,5.4,GE070101005200,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,155,5.4.1,GE070101021800,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,156,5.4.2,GE070101023400,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,156,5.4.2,GE070101023400,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,157,5.4.3,GE070101023600,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,157,5.4.3,GE070101023600,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,158,5.4.4,GE070101023800,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,158,5.4.4,GE070101023800,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,159,5.4.5,GE070101024000,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,159,5.4.5,GE070101024000,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,160,5.4.6,GE070101024200,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,160,5.4.6,GE070101024200,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,161,5.4.7,GE070101024800,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,161,5.4.7,GE070101024800,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,162,5.4.8,GE070101025000,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,162,5.4.8,GE070101025000,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,163,5.4.9,GE070101026600,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,163,5.4.9,GE070101026600,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,164,5.5,GE070101022000,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,164,5.5,GE070101022000,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,165,5.6,GE070101022200,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,165,5.6,GE070101022200,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,166,5.7,GE070101022400,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,166,5.7,GE070101022400,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,167,5.8,GE070101022800,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,167,5.8,GE070101022800,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,168,5.9,GE070101023000,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,168,5.9,GE070101023000,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,169,5.10,GE070101023200,ONEK_UYUMSUZ,UYARI,GE- (şirket içi imalat) ön ekli parça COTS olarak satın alınıyor,SC- numarası verilmeli ya da yöntem düzeltilmeli
+GE070101,169,5.10,GE070101023200,TEDARIKCI_BOS,UYARI,COTS parçanın tedarikçisi boş,Onaylı tedarikçi girilmeli
+GE070101,170,5.11,GE070101024400,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,170,5.11,GE070101024400,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,171,5.12,GE070101025200,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,171,5.12,GE070101025200,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,172,5.13,GE070101025600,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,172,5.13,GE070101025600,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,173,5.14,GE070101025800,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,173,5.14,GE070101025800,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,174,5.15,SC11201700,REV_BOS,UYARI,İmalat parçasının revizyonu boş,Revizyon girilmeli
+GE070101,174,5.15,SC11201700,MALZEME_BOS,UYARI,İmalat parçasının malzemesi boş,Malzeme girilmeli (sertifika takibi için gerekli)
+GE070101,174,5.15,SC11201700,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,176,5.17,GE070101026200,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,176,5.17,GE070101026200,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,178,5.19,GE070101026400,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,178,5.19,GE070101026400,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,179,5.20,GE070101026800,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,179,5.20,GE070101026800,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,180,5.21,GE070101027000,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,180,5.21,GE070101027000,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,181,5.22,GE070101027200,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,181,5.22,GE070101027200,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,182,5.23,GE070101027400,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,182,5.23,GE070101027400,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,183,5.24,GE070101027600,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,183,5.24,GE070101027600,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,184,5.25,GE070101061000,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,184,5.25,GE070101061000,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,185,5.26,GE070101028400,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,185,5.26,GE070101028400,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,186,5.27,GE070101028600,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,186,5.27,GE070101028600,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,187,5.28,GE070101028800,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,187,5.28,GE070101028800,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,188,5.29,GE070101029000,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,188,5.29,GE070101029000,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,189,5.30,GE070101058200,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,189,5.30,GE070101058200,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,190,5.31,GE070101029200,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,190,5.31,GE070101029200,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,191,5.32,GE070101029600,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,191,5.32,GE070101029600,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,192,5.33,GE070101000200,DONGU,HATA,Parça kendi üst montajı (5) ile aynı PN'ye sahip,Satır MBOM'a alınmaz; mühendislik alt parçaya ayrı PN vermeli
+GE070101,192,5.33,GE070101000200,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,193,5.33.1,GE070101020000,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,193,5.33.1,GE070101020000,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,194,5.33.2,GE070101020200,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,194,5.33.2,GE070101020200,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,195,5.33.3,GE070101020400,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,195,5.33.3,GE070101020400,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,196,5.33.4,GE070101020600,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,196,5.33.4,GE070101020600,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,197,5.33.5,GE070101020800,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,197,5.33.5,GE070101020800,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,198,5.33.6,GE070101021000,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,198,5.33.6,GE070101021000,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,202,5.33.10,-,PN_BOS,UYARI,Parça no boş ('-'),STD- kodu türetildi (Standart sütunundan)
+GE070101,203,5.33.11,GE070101061800,REV_BOS,UYARI,İmalat parçasının revizyonu boş,Revizyon girilmeli
+GE070101,203,5.33.11,GE070101061800,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,203,5.33.11,GE070101061800,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,205,5.33.13,-,PN_BOS,UYARI,Parça no boş ('-'),STD- kodu türetildi (Standart sütunundan)
+GE070101,206,5.33.14,-,PN_BOS,UYARI,Parça no boş ('-'),STD- kodu türetildi (Standart sütunundan)
+GE070101,207,5.33.15,,PN_BOS,UYARI,Parça no boş (''),STD- kodu türetildi (Standart sütunundan)
+GE070101,208,5.33.16,GE070101061400,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,208,5.33.16,GE070101061400,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,209,5.33.17,GE070101061600,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,209,5.33.17,GE070101061600,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,210,5.34,-,PN_BOS,UYARI,Parça no boş ('-'),STD- kodu türetildi (Standart sütunundan)
+GE070101,211,5.35,GE070101000600,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,212,5.35.1,GE070101035800,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,212,5.35.1,GE070101035800,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,213,5.35.2,GE070101050000,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,213,5.35.2,GE070101050000,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,215,5.35.4,GE070101050200,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,215,5.35.4,GE070101050200,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,216,5.36,GE070101029800,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,216,5.36,GE070101029800,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,217,5.37,GE070101030000,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,217,5.37,GE070101030000,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,218,5.38,GE070101030200,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,218,5.38,GE070101030200,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,219,5.39,GE070101030400,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,219,5.39,GE070101030400,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,220,5.40,GE070101030600,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,220,5.40,GE070101030600,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,221,5.41,GE070101030800,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,221,5.41,GE070101030800,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,223,5.43,SC11204100,TEDARIKCI_BOS,UYARI,COTS parçanın tedarikçisi boş,Onaylı tedarikçi girilmeli
+GE070101,224,5.44,GE070101001800,REV_BOS,UYARI,İmalat parçasının revizyonu boş,Revizyon girilmeli
+GE070101,224,5.44,GE070101001800,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,225,5.44.1,GE070101046800,REV_BOS,UYARI,İmalat parçasının revizyonu boş,Revizyon girilmeli
+GE070101,225,5.44.1,GE070101046800,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,225,5.44.1,GE070101046800,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,227,5.44.3,,PN_BOS,UYARI,Parça no boş (''),STD- kodu türetildi (Standart sütunundan)
+GE070101,228,5.44.4,GE070101047200,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,228,5.44.4,GE070101047200,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,229,5.44.5,,PN_BOS,UYARI,Parça no boş (''),STD- kodu türetildi (Standart sütunundan)
+GE070101,230,5.44.6,GE070101005400,REV_BOS,UYARI,İmalat parçasının revizyonu boş,Revizyon girilmeli
+GE070101,230,5.44.6,GE070101005400,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,231,5.44.6.1,GE070101047400,REV_BOS,UYARI,İmalat parçasının revizyonu boş,Revizyon girilmeli
+GE070101,231,5.44.6.1,GE070101047400,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,231,5.44.6.1,GE070101047400,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,232,5.44.6.2,GE070101047000,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,232,5.44.6.2,GE070101047000,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,233,5.44.6.3,,PN_BOS,UYARI,Parça no boş (''),STD- kodu türetildi (Standart sütunundan)
+GE070101,234,5.45,-,PN_BOS,UYARI,Parça no boş ('-'),STD- kodu türetildi (Standart sütunundan)
+GE070101,235,5.46,,PN_BOS,UYARI,Parça no boş (''),STD- kodu türetildi (Standart sütunundan)
+GE070101,236,5.47,,PN_BOS,UYARI,Parça no boş (''),STD- kodu türetildi (Standart sütunundan)
+GE070101,237,5.48,,PN_BOS,UYARI,Parça no boş (''),STD- kodu türetildi (Standart sütunundan)
+GE070101,238,5.49,,PN_BOS,UYARI,Parça no boş (''),STD- kodu türetildi (Standart sütunundan)
+GE070101,239,5.50,,PN_BOS,UYARI,Parça no boş (''),STD- kodu türetildi (Standart sütunundan)
+GE070101,240,5.51,,PN_BOS,UYARI,Parça no boş (''),STD- kodu türetildi (Standart sütunundan)
+GE070101,241,5.52,,PN_BOS,UYARI,Parça no boş (''),STD- kodu türetildi (Standart sütunundan)
+GE070101,242,5.53,,PN_BOS,UYARI,Parça no boş (''),STD- kodu türetildi (Standart sütunundan)
+GE070101,243,5.54,-,PN_BOS,UYARI,Parça no boş ('-'),STD- kodu türetildi (Standart sütunundan)
+GE070101,244,5.55,-,PN_BOS,UYARI,Parça no boş ('-'),STD- kodu türetildi (Standart sütunundan)
+GE070101,245,5.56,-,PN_BOS,UYARI,Parça no boş ('-'),STD- kodu türetildi (Standart sütunundan)
+GE070101,246,5.57,,PN_BOS,UYARI,Parça no boş (''),STD- kodu türetildi (Standart sütunundan)
+GE070101,247,5.58,,PN_BOS,UYARI,Parça no boş (''),STD- kodu türetildi (Standart sütunundan)
+GE070101,248,5.59,-,PN_BOS,UYARI,Parça no boş ('-'),STD- kodu türetildi (Standart sütunundan)
+GE070101,249,5.60,,PN_BOS,UYARI,Parça no boş (''),STD- kodu türetildi (Standart sütunundan)
+GE070101,250,5.61,-,PN_BOS,UYARI,Parça no boş ('-'),STD- kodu türetildi (Standart sütunundan)
+GE070101,251,5.62,,PN_BOS,UYARI,Parça no boş (''),STD- kodu türetildi (Standart sütunundan)
+GE070101,252,5.63,-,PN_BOS,UYARI,Parça no boş ('-'),STD- kodu türetildi (Standart sütunundan)
+GE070101,253,5.64,SC11201500,REV_BOS,UYARI,İmalat parçasının revizyonu boş,Revizyon girilmeli
+GE070101,253,5.64,SC11201500,MALZEME_BOS,UYARI,İmalat parçasının malzemesi boş,Malzeme girilmeli (sertifika takibi için gerekli)
+GE070101,253,5.64,SC11201500,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,254,5.65,GE070101054200,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,254,5.65,GE070101054200,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,256,5.67,GE070101050600,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,256,5.67,GE070101050600,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,257,5.68,-,PN_BOS,UYARI,Parça no boş ('-'),STD- kodu türetildi (Standart sütunundan)
+GE070101,258,5.69,GE070101050800,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,258,5.69,GE070101050800,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,259,5.70,-,PN_BOS,UYARI,Parça no boş ('-'),STD- kodu türetildi (Standart sütunundan)
+GE070101,260,5.71,-,PN_BOS,UYARI,Parça no boş ('-'),STD- kodu türetildi (Standart sütunundan)
+GE070101,263,5.74,GE070101060800,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,263,5.74,GE070101060800,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,266,5.77,GE070101061200,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,266,5.77,GE070101061200,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,267,5.78,SC11201600,REV_BOS,UYARI,İmalat parçasının revizyonu boş,Revizyon girilmeli
+GE070101,267,5.78,SC11201600,MALZEME_BOS,UYARI,İmalat parçasının malzemesi boş,Malzeme girilmeli (sertifika takibi için gerekli)
+GE070101,267,5.78,SC11201600,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,268,5.79,GE070101061800,REV_BOS,UYARI,İmalat parçasının revizyonu boş,Revizyon girilmeli
+GE070101,268,5.79,GE070101061800,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,268,5.79,GE070101061800,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,269,5.80,GE070101057000,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,269,5.80,GE070101057000,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,270,5.81,GE070101061400,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,270,5.81,GE070101061400,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,271,5.82,-,PN_BOS,UYARI,Parça no boş ('-'),STD- kodu türetildi (Standart sütunundan)
+GE070101,272,5.83,,PN_BOS,UYARI,Parça no boş (''),STD- kodu türetildi (Standart sütunundan)
+GE070101,273,6,GE070101041600,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,273,6,GE070101041600,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,274,7,GE070101041800,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,274,7,GE070101041800,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,275,8,GE070101042000,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,275,8,GE070101042000,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,276,9,VK50-VH-A,ONEK_UYUMSUZ,UYARI,'VK50-VH-A' GE/SC/STD-/RM- kuralına uymuyor,SC- (COTS) numarası verilmeli
+GE070101,276,9,VK50-VH-A,SATINALMA_ALTINDA_COCUK,UYARI,Satın alınan (COTS) kalemin altında parça var,"COTS montaj ise alt satırlar referans; MBOM'da phantom değil, BUY olarak tutulur, alt satırlar atlanır"
+GE070101,277,9.1,VK50-VH-A,DONGU,HATA,Parça kendi üst montajı (9) ile aynı PN'ye sahip,Satır MBOM'a alınmaz; mühendislik alt parçaya ayrı PN vermeli
+GE070101,277,9.1,VK50-VH-A,ONEK_UYUMSUZ,UYARI,'VK50-VH-A' GE/SC/STD-/RM- kuralına uymuyor,SC- (COTS) numarası verilmeli
+GE070101,278,9.2,TR_40X7,ONEK_UYUMSUZ,UYARI,'TR_40X7' GE/SC/STD-/RM- kuralına uymuyor,SC- (COTS) numarası verilmeli
+GE070101,279,10,GE070101042200,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,279,10,GE070101042200,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,280,11,GE070101042400,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,280,11,GE070101042400,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,281,12,GE070101042600,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,281,12,GE070101042600,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,282,13,GE070101042800,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,282,13,GE070101042800,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,283,14,GE070101043000,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,283,14,GE070101043000,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,284,15,GE070101043200,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,284,15,GE070101043200,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,285,16,GE070101043400,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,285,16,GE070101043400,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,286,17,GE070101043800,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,286,17,GE070101043800,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,287,18,GE070101044000,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,287,18,GE070101044000,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,288,19,GE070101001200,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,289,19.1,GE070101002400,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,290,19.1.1,GE070101048600,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,290,19.1.1,GE070101048600,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,291,19.1.2,GE070101048800,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,291,19.1.2,GE070101048800,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,292,19.1.3,GE070101049000,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,292,19.1.3,GE070101049000,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,293,19.1.4,GE070101049200,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,293,19.1.4,GE070101049200,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,294,19.1.5,GE070101049600,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,294,19.1.5,GE070101049600,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,295,19.1.6,GE070101060600,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,295,19.1.6,GE070101060600,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,296,19.2,GE070101002200,REV_BOS,UYARI,İmalat parçasının revizyonu boş,Revizyon girilmeli
+GE070101,296,19.2,GE070101002200,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,297,19.2.1,GE070101047800,REV_BOS,UYARI,İmalat parçasının revizyonu boş,Revizyon girilmeli
+GE070101,297,19.2.1,GE070101047800,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,297,19.2.1,GE070101047800,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,299,19.2.3,,PN_BOS,UYARI,Parça no boş (''),STD- kodu türetildi (Standart sütunundan)
+GE070101,300,19.2.4,GE070101047200,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,300,19.2.4,GE070101047200,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,301,19.2.5,,PN_BOS,UYARI,Parça no boş (''),STD- kodu türetildi (Standart sütunundan)
+GE070101,302,19.2.6,GE070101005600,REV_BOS,UYARI,İmalat parçasının revizyonu boş,Revizyon girilmeli
+GE070101,302,19.2.6,GE070101005600,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,303,19.2.6.1,GE070101048200,REV_BOS,UYARI,İmalat parçasının revizyonu boş,Revizyon girilmeli
+GE070101,303,19.2.6.1,GE070101048200,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,303,19.2.6.1,GE070101048200,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,304,19.2.6.2,GE070101048000,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,304,19.2.6.2,GE070101048000,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,305,19.2.6.3,,PN_BOS,UYARI,Parça no boş (''),STD- kodu türetildi (Standart sütunundan)
+GE070101,306,19.3,GE070101049400,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,306,19.3,GE070101049400,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,307,19.4,,PN_BOS,UYARI,Parça no boş (''),STD- kodu türetildi (Standart sütunundan)
+GE070101,308,19.5,,PN_BOS,UYARI,Parça no boş (''),STD- kodu türetildi (Standart sütunundan)
+GE070101,309,19.6,-,PN_BOS,UYARI,Parça no boş ('-'),STD- kodu türetildi (Standart sütunundan)
+GE070101,310,20,GE070101044200,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,310,20,GE070101044200,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,311,21,GE070101044400,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,311,21,GE070101044400,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,313,23,GE070101044600,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,313,23,GE070101044600,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,314,24,GE070101029800,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,314,24,GE070101029800,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,315,25,,PN_BOS,UYARI,Parça no boş (''),STD- kodu türetildi (Standart sütunundan)
+GE070101,318,28,SC11204500,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,319,29,SC11202200,REV_BOS,UYARI,İmalat parçasının revizyonu boş,Revizyon girilmeli
+GE070101,319,29,SC11202200,MALZEME_BOS,UYARI,İmalat parçasının malzemesi boş,Malzeme girilmeli (sertifika takibi için gerekli)
+GE070101,319,29,SC11202200,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,320,30,SC11202100,REV_BOS,UYARI,İmalat parçasının revizyonu boş,Revizyon girilmeli
+GE070101,320,30,SC11202100,MALZEME_BOS,UYARI,İmalat parçasının malzemesi boş,Malzeme girilmeli (sertifika takibi için gerekli)
+GE070101,320,30,SC11202100,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,321,31,GE070101044800,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,321,31,GE070101044800,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,323,33,GE070101045000,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,323,33,GE070101045000,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,324,34,GE070101045200,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,324,34,GE070101045200,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,325,35,GE070101045400,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,325,35,GE070101045400,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,327,37,GE070101045600,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,327,37,GE070101045600,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,329,39,GE070101045800,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,329,39,GE070101045800,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,330,40,GE070101046000,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,330,40,GE070101046000,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,331,41,GE070101046200,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,333,43,GE070101046400,REV_BOS,UYARI,İmalat parçasının revizyonu boş,Revizyon girilmeli
+GE070101,333,43,GE070101046400,MALZEME_BOS,UYARI,İmalat parçasının malzemesi boş,Malzeme girilmeli (sertifika takibi için gerekli)
+GE070101,333,43,GE070101046400,TEDARIKCI_BOS,UYARI,COTS parçanın tedarikçisi boş,Onaylı tedarikçi girilmeli
+GE070101,333,43,GE070101046400,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,335,45,SC11207600,TEDARIKCI_BOS,UYARI,COTS parçanın tedarikçisi boş,Onaylı tedarikçi girilmeli
+GE070101,339,49,GE070101048400,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,344,54,-,PN_BOS,UYARI,Parça no boş ('-'),STD- kodu türetildi (Standart sütunundan)
+GE070101,345,55,-,PN_BOS,UYARI,Parça no boş ('-'),STD- kodu türetildi (Standart sütunundan)
+GE070101,346,56,-,PN_BOS,UYARI,Parça no boş ('-'),STD- kodu türetildi (Standart sütunundan)
+GE070101,347,57,,PN_BOS,UYARI,Parça no boş (''),STD- kodu türetildi (Standart sütunundan)
+GE070101,348,58,,PN_BOS,UYARI,Parça no boş (''),STD- kodu türetildi (Standart sütunundan)
+GE070101,349,59,,PN_BOS,UYARI,Parça no boş (''),STD- kodu türetildi (Standart sütunundan)
+GE070101,350,60,,PN_BOS,UYARI,Parça no boş (''),STD- kodu türetildi (Standart sütunundan)
+GE070101,351,61,,PN_BOS,UYARI,Parça no boş (''),STD- kodu türetildi (Standart sütunundan)
+GE070101,352,62,,PN_BOS,UYARI,Parça no boş (''),STD- kodu türetildi (Standart sütunundan)
+GE070101,353,63,,PN_BOS,UYARI,Parça no boş (''),STD- kodu türetildi (Standart sütunundan)
+GE070101,354,64,-,PN_BOS,UYARI,Parça no boş ('-'),STD- kodu türetildi (Standart sütunundan)
+GE070101,355,65,-,PN_BOS,UYARI,Parça no boş ('-'),STD- kodu türetildi (Standart sütunundan)
+GE070101,356,66,,PN_BOS,UYARI,Parça no boş (''),STD- kodu türetildi (Standart sütunundan)
+GE070101,357,67,,PN_BOS,UYARI,Parça no boş (''),STD- kodu türetildi (Standart sütunundan)
+GE070101,358,68,,PN_BOS,UYARI,Parça no boş (''),STD- kodu türetildi (Standart sütunundan)
+GE070101,359,69,,PN_BOS,UYARI,Parça no boş (''),STD- kodu türetildi (Standart sütunundan)
+GE070101,360,70,,PN_BOS,UYARI,Parça no boş (''),STD- kodu türetildi (Standart sütunundan)
+GE070101,361,71,,PN_BOS,UYARI,Parça no boş (''),STD- kodu türetildi (Standart sütunundan)
+GE070101,362,72,,PN_BOS,UYARI,Parça no boş (''),STD- kodu türetildi (Standart sütunundan)
+GE070101,363,73,,PN_BOS,UYARI,Parça no boş (''),STD- kodu türetildi (Standart sütunundan)
+GE070101,364,74,,PN_BOS,UYARI,Parça no boş (''),STD- kodu türetildi (Standart sütunundan)
+GE070101,365,75,,PN_BOS,UYARI,Parça no boş (''),STD- kodu türetildi (Standart sütunundan)
+GE070101,366,76,,PN_BOS,UYARI,Parça no boş (''),STD- kodu türetildi (Standart sütunundan)
+GE070101,367,77,,PN_BOS,UYARI,Parça no boş (''),STD- kodu türetildi (Standart sütunundan)
+GE070101,368,78,,PN_BOS,UYARI,Parça no boş (''),STD- kodu türetildi (Standart sütunundan)
+GE070101,369,79,,PN_BOS,UYARI,Parça no boş (''),STD- kodu türetildi (Standart sütunundan)
+GE070101,370,80,,PN_BOS,UYARI,Parça no boş (''),STD- kodu türetildi (Standart sütunundan)
+GE070101,371,81,SC11203600,TEDARIKCI_BOS,UYARI,COTS parçanın tedarikçisi boş,Onaylı tedarikçi girilmeli
+GE070101,372,82,,PN_BOS,UYARI,Parça no boş (''),STD- kodu türetildi (Standart sütunundan)
+GE070101,373,83,,PN_BOS,UYARI,Parça no boş (''),STD- kodu türetildi (Standart sütunundan)
+GE070101,374,84,,PN_BOS,UYARI,Parça no boş (''),STD- kodu türetildi (Standart sütunundan)
+GE070101,375,85,GE070101005800,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,376,85.1,GE070101006000,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,377,85.1.1,GE070101053000,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,377,85.1.1,GE070101053000,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,378,85.1.2,GE070101052800,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,378,85.1.2,GE070101052800,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,379,85.1.3,GE070101055400,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,379,85.1.3,GE070101055400,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,380,85.2,GE070101006200,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,381,85.2.1,GE070101053600,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,381,85.2.1,GE070101053600,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,382,85.2.2,GE070101051800,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,382,85.2.2,GE070101051800,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,383,85.2.3,GE070101052000,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,383,85.2.3,GE070101052000,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,384,85.2.4,GE070101051000,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,384,85.2.4,GE070101051000,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,385,85.2.5,GE070101051600,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,385,85.2.5,GE070101051600,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,386,85.2.6,GE070101051400,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,386,85.2.6,GE070101051400,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,387,85.2.7,GE070101058000,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,387,85.2.7,GE070101058000,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,388,85.2.8,GE070101059200,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,388,85.2.8,GE070101059200,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,389,85.2.9,GE070101059600,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,389,85.2.9,GE070101059600,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,390,85.3,GE070101006400,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,391,85.3.1,GE070101052200,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,391,85.3.1,GE070101052200,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,392,85.3.2,GE070101051200,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,392,85.3.2,GE070101051200,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,393,85.4,SC11202500,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,395,85.6,-,PN_BOS,UYARI,Parça no boş ('-'),STD- kodu türetildi (Standart sütunundan)
+GE070101,396,85.7,GE070101054000,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,396,85.7,GE070101054000,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,399,85.10,-,PN_BOS,UYARI,Parça no boş ('-'),STD- kodu türetildi (Standart sütunundan)
+GE070101,400,85.11,-,PN_BOS,UYARI,Parça no boş ('-'),STD- kodu türetildi (Standart sütunundan)
+GE070101,401,85.12,GE070101055200,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,401,85.12,GE070101055200,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,402,85.13,GE070101053800,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,402,85.13,GE070101053800,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,403,85.14,SC11202000,REV_BOS,UYARI,İmalat parçasının revizyonu boş,Revizyon girilmeli
+GE070101,403,85.14,SC11202000,MALZEME_BOS,UYARI,İmalat parçasının malzemesi boş,Malzeme girilmeli (sertifika takibi için gerekli)
+GE070101,403,85.14,SC11202000,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,404,85.15,GE070101055000,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,404,85.15,GE070101055000,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,405,85.16,GE070101054800,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,405,85.16,GE070101054800,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,406,85.17,GE070101054200,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,406,85.17,GE070101054200,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,408,85.19,-,PN_BOS,UYARI,Parça no boş ('-'),STD- kodu türetildi (Standart sütunundan)
+GE070101,409,85.20,-,PN_BOS,UYARI,Parça no boş ('-'),STD- kodu türetildi (Standart sütunundan)
+GE070101,410,85.21,-,PN_BOS,UYARI,Parça no boş ('-'),STD- kodu türetildi (Standart sütunundan)
+GE070101,411,85.22,-,PN_BOS,UYARI,Parça no boş ('-'),STD- kodu türetildi (Standart sütunundan)
+GE070101,412,85.23,GE070101052400,MALZEME_BOS,UYARI,İmalat parçasının malzemesi boş,Malzeme girilmeli (sertifika takibi için gerekli)
+GE070101,412,85.23,GE070101052400,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,417,85.28,GE070101055600,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,417,85.28,GE070101055600,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,418,85.29,-,PN_BOS,UYARI,Parça no boş ('-'),STD- kodu türetildi (Standart sütunundan)
+GE070101,419,85.30,GE070101053200,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,419,85.30,GE070101053200,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,420,85.31,SC11201400,MALZEME_BOS,UYARI,İmalat parçasının malzemesi boş,Malzeme girilmeli (sertifika takibi için gerekli)
+GE070101,420,85.31,SC11201400,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,421,85.32,-,PN_BOS,UYARI,Parça no boş ('-'),STD- kodu türetildi (Standart sütunundan)
+GE070101,422,85.33,-,PN_BOS,UYARI,Parça no boş ('-'),STD- kodu türetildi (Standart sütunundan)
+GE070101,423,85.34,GE070101054400,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,423,85.34,GE070101054400,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,424,85.35,GE070101054600,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,424,85.35,GE070101054600,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,425,85.36,GE070101053400,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,425,85.36,GE070101053400,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,426,85.37,-,PN_BOS,UYARI,Parça no boş ('-'),STD- kodu türetildi (Standart sütunundan)
+GE070101,427,85.38,-,PN_BOS,UYARI,Parça no boş ('-'),STD- kodu türetildi (Standart sütunundan)
+GE070101,428,85.39,-,PN_BOS,UYARI,Parça no boş ('-'),STD- kodu türetildi (Standart sütunundan)
+GE070101,429,85.40,GE070101052600,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,430,85.41,-,PN_BOS,UYARI,Parça no boş ('-'),STD- kodu türetildi (Standart sütunundan)
+GE070101,431,85.42,-,PN_BOS,UYARI,Parça no boş ('-'),STD- kodu türetildi (Standart sütunundan)
+GE070101,432,85.43,,PN_BOS,UYARI,Parça no boş (''),STD- kodu türetildi (Standart sütunundan)
+GE070101,433,85.44,GE070101056600,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,433,85.44,GE070101056600,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,434,85.45,,PN_BOS,UYARI,Parça no boş (''),STD- kodu türetildi (Standart sütunundan)
+GE070101,435,85.46,SC11201900,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,436,85.47,SC11201800,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,437,85.48,GE070101057400,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,437,85.48,GE070101057400,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,438,85.49,GE070101057800,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,438,85.49,GE070101057800,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,439,85.50,-,PN_BOS,UYARI,Parça no boş ('-'),STD- kodu türetildi (Standart sütunundan)
+GE070101,440,85.51,,PN_BOS,UYARI,Parça no boş (''),STD- kodu türetildi (Standart sütunundan)
+GE070101,441,85.52,,PN_BOS,UYARI,Parça no boş (''),STD- kodu türetildi (Standart sütunundan)
+GE070101,444,85.55,-,PN_BOS,UYARI,Parça no boş ('-'),STD- kodu türetildi (Standart sütunundan)
+GE070101,446,85.57,GE070101058200,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,446,85.57,GE070101058200,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,447,85.58,-,PN_BOS,UYARI,Parça no boş ('-'),STD- kodu türetildi (Standart sütunundan)
+GE070101,448,85.59,-,PN_BOS,UYARI,Parça no boş ('-'),STD- kodu türetildi (Standart sütunundan)
+GE070101,449,85.60,-,PN_BOS,UYARI,Parça no boş ('-'),STD- kodu türetildi (Standart sütunundan)
+GE070101,450,85.61,GE070101059000,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,450,85.61,GE070101059000,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,453,85.64,GE070101059400,TEDARIKCI_BOS,UYARI,COTS parçanın tedarikçisi boş,Onaylı tedarikçi girilmeli
+GE070101,453,85.64,GE070101059400,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,455,85.66,GE070101059800,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,455,85.66,GE070101059800,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,456,85.67,GE070101060000,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,456,85.67,GE070101060000,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,460,89,-,PN_BOS,UYARI,Parça no boş ('-'),STD- kodu türetildi (Standart sütunundan)
+GE070101,461,90,GE070101055800,TEDARIKCI_BOS,UYARI,COTS parçanın tedarikçisi boş,Onaylı tedarikçi girilmeli
+GE070101,461,90,GE070101055800,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,462,91,GE070101058400,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,462,91,GE070101058400,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,463,92,-,PN_BOS,UYARI,Parça no boş ('-'),STD- kodu türetildi (Standart sütunundan)
+GE070101,464,93,GE070101057600,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,464,93,GE070101057600,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,465,94,GE070101006600,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,466,94.1,GE070101058600,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,467,94.2,GE070101058800,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070101,467,94.2,GE070101058800,OP_BOS_BIRAK,BILGI,Op sütunlarında 'Boş Bırak' yer tutucusu,Yok sayıldı
+GE070101,467,94.2,GE070101058800,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070101,468,95,-,PN_BOS,UYARI,Parça no boş ('-'),STD- kodu türetildi (Standart sütunundan)
+GE070101,469,96,,PN_BOS,UYARI,Parça no boş (''),STD- kodu türetildi (Standart sütunundan)
+GE070101,470,97,,PN_BOS,UYARI,Parça no boş (''),STD- kodu türetildi (Standart sütunundan)
+GE070102,68,18.1,GE070102025600,TOPLAM_ADET_TUTARSIZ,UYARI,"Toplam Adet=60, beklenen=180 (MİKT. zinciri × kök çarpanı 60)",Toplam Adet formülü/MİKT. kontrol edilmeli; MBOM MİKT. zincirinden hesaplanır
+GE070102,69,18.2,GE070102027800,TOPLAM_ADET_TUTARSIZ,UYARI,"Toplam Adet=60, beklenen=180 (MİKT. zinciri × kök çarpanı 60)",Toplam Adet formülü/MİKT. kontrol edilmeli; MBOM MİKT. zincirinden hesaplanır
+GE070102,70,18.3,GE070102028400,TOPLAM_ADET_TUTARSIZ,UYARI,"Toplam Adet=60, beklenen=180 (MİKT. zinciri × kök çarpanı 60)",Toplam Adet formülü/MİKT. kontrol edilmeli; MBOM MİKT. zincirinden hesaplanır
+GE070102,46,3.9,SC22401700,PN_TANIM_CELISKI,HATA,"Aynı parça no farklı tanımlarla: ['BSP STRAIGHT UNION CONNECTOR 3/8', 'BSP SWIVEL FEMALE - MALE 3/8']",Mühendislik farklı parçalara ayrı parça no vermeli
+GE070102,47,3.10,SC22401700,PN_TANIM_CELISKI,HATA,"Aynı parça no farklı tanımlarla: ['BSP STRAIGHT UNION CONNECTOR 3/8', 'BSP SWIVEL FEMALE - MALE 3/8']",Mühendislik farklı parçalara ayrı parça no vermeli
+GE070102,77,25,SC22401700,PN_TANIM_CELISKI,HATA,"Aynı parça no farklı tanımlarla: ['BSP STRAIGHT UNION CONNECTOR 3/8', 'BSP SWIVEL FEMALE - MALE 3/8']",Mühendislik farklı parçalara ayrı parça no vermeli
+GE070102,50,3.13,SC22401800,PN_TANIM_CELISKI,HATA,"Aynı parça no farklı tanımlarla: ['BSP FEMALE SWAGE FITTING 3/8', 'SUCTION FLEX HOSE']",Mühendislik farklı parçalara ayrı parça no vermeli
+GE070102,53,4.2,SC22401800,PN_TANIM_CELISKI,HATA,"Aynı parça no farklı tanımlarla: ['BSP FEMALE SWAGE FITTING 3/8', 'SUCTION FLEX HOSE']",Mühendislik farklı parçalara ayrı parça no vermeli
+GE070102,2,1,GE070102000200,OP_BOS_BIRAK,BILGI,Op sütunlarında 'Boş Bırak' yer tutucusu,Yok sayıldı
+GE070102,2,1,GE070102000200,OP_YONTEM_CELISKI,UYARI,Yöntem 'KAYNAKLI MONTAJ' (rota R04→R06) ile çelişen op'lar: ['Talaşlı İmalat 3 Eksen 1. Operasyon'],"EBOM op'ları yok sayıldı, rota şablonu kullanıldı; mühendislik op zincirini düzeltmeli"
+GE070102,3,1.1,GE070102022400,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070102,3,1.1,GE070102022400,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070102,4,1.2,GE070102022600,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070102,4,1.2,GE070102022600,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070102,5,1.3,GE070102022800,YONTEM_TANIMSIZ,UYARI,Rota matrisinde karşılığı olmayan yöntem: ['profil kesim'],Rota master'a yeni rota eklenmeli ya da yöntem standart değere çevrilmeli; rota boş bırakıldı
+GE070102,5,1.3,GE070102022800,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070102,6,1.4,GE070102023000,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070102,6,1.4,GE070102023000,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070102,7,1.5,GE070102023200,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070102,7,1.5,GE070102023200,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070102,8,1.6,GE070102023400,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070102,8,1.6,GE070102023400,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070102,9,1.7,GE070102023600,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070102,9,1.7,GE070102023600,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070102,10,1.8,GE070102023800,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070102,10,1.8,GE070102023800,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070102,11,1.9,GE070102024000,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070102,11,1.9,GE070102024000,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070102,12,1.10,GE070102028200,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070102,12,1.10,GE070102028200,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070102,13,2,GE070102000400,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070102,14,2.1,GE070102020600,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070102,14,2.1,GE070102020600,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070102,15,2.2,SC22400700,TEDARIKCI_BOS,UYARI,COTS parçanın tedarikçisi boş,Onaylı tedarikçi girilmeli
+GE070102,16,2.3,GE070102020800,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070102,16,2.3,GE070102020800,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070102,17,2.4,GE070102021600,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070102,17,2.4,GE070102021600,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070102,18,2.5,SC22400900,TEDARIKCI_BOS,UYARI,COTS parçanın tedarikçisi boş,Onaylı tedarikçi girilmeli
+GE070102,19,2.6,SC22401000,TEDARIKCI_BOS,UYARI,COTS parçanın tedarikçisi boş,Onaylı tedarikçi girilmeli
+GE070102,20,2.7,GE070102021800,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070102,20,2.7,GE070102021800,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070102,21,2.8,SC22400800,TEDARIKCI_BOS,UYARI,COTS parçanın tedarikçisi boş,Onaylı tedarikçi girilmeli
+GE070102,22,2.9,GE070102021000,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070102,22,2.9,GE070102021000,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070102,23,2.10,GE070102021200,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070102,23,2.10,GE070102021200,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070102,24,2.11,GE070102022000,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070102,24,2.11,GE070102022000,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070102,25,2.12,GE070102022200,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070102,25,2.12,GE070102022200,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070102,26,2.13,GE070102026400,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070102,26,2.13,GE070102026400,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070102,27,2.14,GE070102026600,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070102,27,2.14,GE070102026600,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070102,28,2.15,GE070102026800,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070102,28,2.15,GE070102026800,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070102,29,2.16,-,PN_BOS,UYARI,Parça no boş ('-'),STD- kodu türetildi (Standart sütunundan)
+GE070102,30,2.17,-,PN_BOS,UYARI,Parça no boş ('-'),STD- kodu türetildi (Standart sütunundan)
+GE070102,31,3,GE070102000800,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070102,32,3.1,GE070102000600,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070102,33,3.1.1,GE070102024200,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070102,33,3.1.1,GE070102024200,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070102,34,3.1.2,GE070102024400,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070102,34,3.1.2,GE070102024400,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070102,35,3.1.3,GE070102024600,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070102,35,3.1.3,GE070102024600,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070102,36,3.1.4,GE070102025800,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070102,36,3.1.4,GE070102025800,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070102,37,3.1.5,GE070102026000,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070102,37,3.1.5,GE070102026000,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070102,38,3.1.6,GE070102027000,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070102,38,3.1.6,GE070102027000,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070102,39,3.2,SC22401200,TEDARIKCI_BOS,UYARI,COTS parçanın tedarikçisi boş,Onaylı tedarikçi girilmeli
+GE070102,40,3.3,SC22400600,TEDARIKCI_BOS,UYARI,COTS parçanın tedarikçisi boş,Onaylı tedarikçi girilmeli
+GE070102,41,3.4,SC22401300,TEDARIKCI_BOS,UYARI,COTS parçanın tedarikçisi boş,Onaylı tedarikçi girilmeli
+GE070102,42,3.5,SC22400400,TEDARIKCI_BOS,UYARI,COTS parçanın tedarikçisi boş,Onaylı tedarikçi girilmeli
+GE070102,43,3.6,GE070102028800,YONTEM_TANIMSIZ,UYARI,Rota matrisinde karşılığı olmayan yöntem: ['conta kesim'],Rota master'a yeni rota eklenmeli ya da yöntem standart değere çevrilmeli; rota boş bırakıldı
+GE070102,43,3.6,GE070102028800,REV_BOS,UYARI,İmalat parçasının revizyonu boş,Revizyon girilmeli
+GE070102,43,3.6,GE070102028800,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070102,43,3.6,GE070102028800,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070102,44,3.7,-,PN_BOS,UYARI,Parça no boş ('-'),STD- kodu türetildi (Standart sütunundan)
+GE070102,45,3.8,SC22401600,TEDARIKCI_BOS,UYARI,COTS parçanın tedarikçisi boş,Onaylı tedarikçi girilmeli
+GE070102,46,3.9,SC22401700,TEDARIKCI_BOS,UYARI,COTS parçanın tedarikçisi boş,Onaylı tedarikçi girilmeli
+GE070102,47,3.10,SC22401700,TEDARIKCI_BOS,UYARI,COTS parçanın tedarikçisi boş,Onaylı tedarikçi girilmeli
+GE070102,48,3.11,SC22400300,TEDARIKCI_BOS,UYARI,COTS parçanın tedarikçisi boş,Onaylı tedarikçi girilmeli
+GE070102,49,3.12,GE070102001400,YONTEM_TANIMSIZ,UYARI,Rota matrisinde karşılığı olmayan yöntem: ['hidrolik boru uretim'],Rota master'a yeni rota eklenmeli ya da yöntem standart değere çevrilmeli; rota boş bırakıldı
+GE070102,49,3.12,GE070102001400,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070102,49,3.12,GE070102001400,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070102,50,3.13,SC22401800,TEDARIKCI_BOS,UYARI,COTS parçanın tedarikçisi boş,Onaylı tedarikçi girilmeli
+GE070102,51,4,GE070102001000,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070102,52,4.1,SC22400200,TEDARIKCI_BOS,UYARI,COTS parçanın tedarikçisi boş,Onaylı tedarikçi girilmeli
+GE070102,53,4.2,SC22401800,TEDARIKCI_BOS,UYARI,COTS parçanın tedarikçisi boş,Onaylı tedarikçi girilmeli
+GE070102,54,5,GE070102024800,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070102,54,5,GE070102024800,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070102,55,6,GE070102025000,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070102,55,6,GE070102025000,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070102,56,7,SC22401400,TEDARIKCI_BOS,UYARI,COTS parçanın tedarikçisi boş,Onaylı tedarikçi girilmeli
+GE070102,57,8,GE070102020000,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070102,57,8,GE070102020000,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070102,58,9,GE070102020400,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070102,58,9,GE070102020400,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070102,59,10,GE070102020200,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070102,59,10,GE070102020200,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070102,60,11,SC22401100,TEDARIKCI_BOS,UYARI,COTS parçanın tedarikçisi boş,Onaylı tedarikçi girilmeli
+GE070102,61,12,SC11200100,TEDARIKCI_BOS,UYARI,COTS parçanın tedarikçisi boş,Onaylı tedarikçi girilmeli
+GE070102,62,13,GE070102025200,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070102,63,14,-,PN_BOS,UYARI,Parça no boş ('-'),STD- kodu türetildi (Standart sütunundan)
+GE070102,64,15,-,PN_BOS,UYARI,Parça no boş ('-'),STD- kodu türetildi (Standart sütunundan)
+GE070102,65,16,-,PN_BOS,UYARI,Parça no boş ('-'),STD- kodu türetildi (Standart sütunundan)
+GE070102,66,17,GE070102027600,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070102,67,18,GE070102001200,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070102,68,18.1,GE070102025600,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070102,68,18.1,GE070102025600,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070102,69,18.2,GE070102027800,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070102,69,18.2,GE070102027800,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070102,70,18.3,GE070102028400,TEDARIKCI_BOS,UYARI,COTS parçanın tedarikçisi boş,Onaylı tedarikçi girilmeli
+GE070102,70,18.3,GE070102028400,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070102,71,19,-,PN_BOS,UYARI,Parça no boş ('-'),STD- kodu türetildi (Standart sütunundan)
+GE070102,72,20,-,PN_BOS,UYARI,Parça no boş ('-'),STD- kodu türetildi (Standart sütunundan)
+GE070102,73,21,-,PN_BOS,UYARI,Parça no boş ('-'),STD- kodu türetildi (Standart sütunundan)
+GE070102,74,22,GE070102025400,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070102,74,22,GE070102025400,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070102,75,23,GE070102028600,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070102,75,23,GE070102028600,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070102,76,24,SC22401500,TEDARIKCI_BOS,UYARI,COTS parçanın tedarikçisi boş,Onaylı tedarikçi girilmeli
+GE070102,77,25,SC22401700,TEDARIKCI_BOS,UYARI,COTS parçanın tedarikçisi boş,Onaylı tedarikçi girilmeli
+GE070102,78,26,GE070102029000,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070102,78,26,GE070102029000,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070102,79,27,GE070102029200,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070102,79,27,GE070102029200,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070102,80,28,GE070102029400,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070102,80,28,GE070102029400,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070102,81,29,GE070102029600,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070102,81,29,GE070102029600,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi
+GE070102,82,30,GE070102029800,RM_TANIMSIZ,BILGI,Hammadde ölçüsü EBOM'da yok (Açıklamalar'dan türetilemedi),Kesim listesi/stok ölçüsü mühendislikten alınmalı; RM satırı oluşturulmadı
+GE070102,82,30,GE070102029800,OP_BOS,BILGI,İmalat kaleminin op zinciri boş,Rota şablonundan üretildi

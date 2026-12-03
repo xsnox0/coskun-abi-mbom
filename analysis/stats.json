@@ -1,0 +1,61 @@
+{
+ "GE070101": {
+  "rows": 469,
+  "max_depth": 4,
+  "unique_pn": 309,
+  "unique_codes": 390,
+  "class_counts": {
+   "SA": 257,
+   "STD": 130,
+   "COTS-RAW açılımı": 17,
+   "COTS": 65
+  },
+  "level1": 97,
+  "rm": 10,
+  "total_bad": 0,
+  "mult": 1.0
+ },
+ "GE070102": {
+  "rows": 81,
+  "max_depth": 3,
+  "unique_pn": 69,
+  "unique_codes": 78,
+  "class_counts": {
+   "SA": 51,
+   "COTS": 20,
+   "STD": 9,
+   "COTS-RAW açılımı": 1
+  },
+  "level1": 30,
+  "rm": 1,
+  "total_bad": 3,
+  "mult": 60.0
+ },
+ "issues": {
+  "GE070101|DONGU|HATA": 2,
+  "GE070101|MALZEME_BOS|UYARI": 10,
+  "GE070101|MONTAJ_COCUKSUZ|UYARI": 1,
+  "GE070101|MONTAJ_YAPI_FARKLI|HATA": 2,
+  "GE070101|ONEK_UYUMSUZ|UYARI": 4,
+  "GE070101|OP_BOS|BILGI": 266,
+  "GE070101|OP_BOS_BIRAK|BILGI": 2,
+  "GE070101|OP_KOPYA_UST|UYARI": 7,
+  "GE070101|OP_YONTEM_CELISKI|UYARI": 8,
+  "GE070101|PN_BOS|UYARI": 130,
+  "GE070101|PN_TANIM_CELISKI|HATA": 4,
+  "GE070101|REV_BOS|UYARI": 17,
+  "GE070101|RM_TANIMSIZ|BILGI": 202,
+  "GE070101|SATINALMA_ALTINDA_COCUK|UYARI": 1,
+  "GE070101|TEDARIKCI_BOS|UYARI": 9,
+  "GE070102|OP_BOS|BILGI": 51,
+  "GE070102|OP_BOS_BIRAK|BILGI": 1,
+  "GE070102|OP_YONTEM_CELISKI|UYARI": 1,
+  "GE070102|PN_BOS|UYARI": 9,
+  "GE070102|PN_TANIM_CELISKI|HATA": 5,
+  "GE070102|REV_BOS|UYARI": 1,
+  "GE070102|RM_TANIMSIZ|BILGI": 42,
+  "GE070102|TEDARIKCI_BOS|UYARI": 21,
+  "GE070102|TOPLAM_ADET_TUTARSIZ|UYARI": 3,
+  "GE070102|YONTEM_TANIMSIZ|UYARI": 3
+ }
+}
