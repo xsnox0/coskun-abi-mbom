@@ -44,3 +44,7 @@ GE070101 ve GE070102 ayrı sipariş olarak girilmişti (26Y00244KE, 26Y00235KE).
 - 2026-12-03: Yama 6 (modül 4221 `kalemAnaIsEmirleri`): kalemin ana iş emri yoksa o kaleme ait alt iş emirleri gösterilir.
   Ağaçtaki alt kalemlerin yeşil "x / x" linki ve Üretim Takip Panosu artık boş gelmez. Ana iş emri olan kalemlerde davranış değişmedi.
   index.html önbellek: `?v=20261203-agac16`. Yedekler: `*.yedek-20261203-1606`.
+- 2026-12-03 (kullanıcı isteği, "örnek olsun"): ARM dalındaki 11 imal uç parçaya ÖRNEK rota: `scripts/pf_arm_ornek_rota.js up|down`.
+  Lazer parçalar: Sac Kesim/Büküm → Tesviye → Ara Kalite → Mekanik Montaj · torna parçalar: Torna 1 → Torna 2 → Tesviye → Ara Kalite → MM ·
+  PULLEY 100: Torna 1 → Talaşlı 3E 1.Op → … · PA COVER: Talaşlı 3E 1.Op → 2.Op → … Gerçek rota değil; iş emri notunda yazıyor.
+  Sadece Claude'un oluşturduğu iş emirleri değişti. Yedek: `test-veri.json.yedek-20261203-1612`.
