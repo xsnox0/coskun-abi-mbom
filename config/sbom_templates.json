@@ -1,0 +1,30 @@
+{
+  "_aciklama": "SBOM şablonları. Aksesuar kodları EBOM'da varsa MBOM'dan çıkarılıp yalnız SBOM'a konur. GE070102 şablonu doküman şablonundan uyarlanmış VARSAYIMDIR, onay gerekir.",
+  "GE070101": {
+    "name": "Mobile Aircraft Maintenance Hoisting (Portatif Vinç)",
+    "fa_alias": "TB-VINÇ-001",
+    "assumption": false,
+    "lines": [
+      {"line": 20, "code": "SC11207600", "qty": 1, "type": "COTS", "note": "Aksesuar - WIRE ROPE (25m)", "accessory": true},
+      {"line": 30, "code": "SC11204700", "qty": 1, "type": "COTS", "note": "Aksesuar - Snatch Block", "accessory": true},
+      {"line": 40, "code": "SC11203800", "qty": 1, "type": "COTS", "note": "Aksesuar - Radansa (9mm)", "accessory": true},
+      {"line": 50, "code": "SC11203900", "qty": 2, "type": "COTS", "note": "Aksesuar - Wire Rope Clip", "accessory": true},
+      {"line": 60, "code": "KULLANIM_KILAVUZU", "qty": 1, "type": "DOC", "desc": "Kullanım Kılavuzu", "note": "PDF + basılı"},
+      {"line": 70, "code": "GARANTI_BELGESI", "qty": 1, "type": "DOC", "desc": "Garanti Belgesi"},
+      {"line": 80, "code": "CE_UYGUNLUK_BEYANI", "qty": 1, "type": "DOC", "desc": "CE Uygunluk Beyanı"},
+      {"line": 90, "code": "AMBALAJ-KASA-TB", "qty": 1, "type": "PKG", "desc": "Ahşap kasa", "note": "Ahşap kasa"},
+      {"line": 100, "code": "NAKLIYE-KORUMA", "qty": 1, "type": "PKG", "desc": "Nakliye koruma"}
+    ]
+  },
+  "GE070102": {
+    "name": "Aircraft Tripod Jack",
+    "fa_alias": null,
+    "assumption": true,
+    "lines": [
+      {"line": 60, "code": "KULLANIM_KILAVUZU-GE070102", "qty": 1, "type": "DOC", "desc": "Kullanım Kılavuzu (Tripod Jack)", "note": "VARSAYIM"},
+      {"line": 70, "code": "GARANTI_BELGESI-GE070102", "qty": 1, "type": "DOC", "desc": "Garanti Belgesi (Tripod Jack)", "note": "VARSAYIM"},
+      {"line": 80, "code": "CE_UYGUNLUK_BEYANI-GE070102", "qty": 1, "type": "DOC", "desc": "CE Uygunluk Beyanı (Tripod Jack)", "note": "VARSAYIM"},
+      {"line": 90, "code": "AMBALAJ-GE070102", "qty": 1, "type": "PKG", "desc": "Ambalaj (tipi bilinmiyor)", "note": "VARSAYIM - ambalaj tipi mühendislikten alınmalı"}
+    ]
+  }
+}

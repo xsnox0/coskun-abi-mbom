@@ -177,7 +177,7 @@ Tüm satırlar: `(boş)`=210, `+`=162, `B`=97
 
 | Alan | Dolu | Toplam | Oran |
 |---|---|---|---|
-| Malzeme (tüm) | 368 | 469 | 78% |
+| Malzeme (tüm) | 366 | 469 | 78% |
 | Malzeme (imalat) | 231 | 274 | 84% |
 | Özel İşlem (tüm) | 120 | 469 | 26% |
 | Tedarikçi (tüm) | 74 | 469 | 16% |

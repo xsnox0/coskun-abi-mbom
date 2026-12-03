@@ -12,6 +12,8 @@ DEFAULT_DB = "mbom.db"
 def connect(path: str = DEFAULT_DB) -> sqlite3.Connection:
     if path.startswith(("postgres://", "postgresql://")) or "://" in path:
         raise SystemExit("Yalnızca yerel SQLite dosyası desteklenir. Canlı veritabanına bağlanılmaz.")
+    if path != ":memory:":
+        Path(path).parent.mkdir(parents=True, exist_ok=True)
     conn = sqlite3.connect(path)
     conn.row_factory = sqlite3.Row
     conn.execute("PRAGMA foreign_keys = ON")

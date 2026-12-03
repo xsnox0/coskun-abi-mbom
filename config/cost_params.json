@@ -1,0 +1,14 @@
+{
+  "_aciklama": "Maliyet parametreleri. null = bilinmiyor; roll-up bu kalemleri 'eksik veri' olarak raporlar. Değerler finans/üretimden alınıp doldurulacak.",
+  "currency": "TRY",
+  "lot_size": 1,
+  "work_center_hourly_rate": {
+    "CNC": null, "MONTAJ": null, "KALITE": null, "TESVIYE": null, "MARKALAMA": null, "PAKETLEME": null,
+    "HAZIRLIK": null, "3D-MJF": null, "DIKIM": null, "YAY": null, "VAKUM": null, "EREZYON": null, "TASLAMA": null,
+    "BOYA-01": null, "BOYA-02": null, "FIRIN-01": null
+  },
+  "subcontract_price_per_unit": {},
+  "default_op_time_min": {"setup": null, "run": null},
+  "purchase_price": {},
+  "raw_material_price_per_uom": {}
+}

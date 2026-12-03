@@ -130,9 +130,12 @@ def parse(raw: list[list[str]]) -> list[EbomRow]:
         if not clean(r[idx["find_no"]]) and not clean(r[idx["pn"]]) and not clean(r[idx["desc"]]):
             continue  # tamamen boş satır
         g = lambda c: r[idx[c]]  # noqa: E731
+        material = clean(g("material"))
+        if key(material).startswith("malzeme <belirli"):   # CAD yer tutucusu = boş
+            material = ""
         rows.append(EbomRow(
             line=n, find_no=clean(g("find_no")), qty_raw=clean(g("qty")), pn_raw=clean(g("pn")),
-            desc=clean(g("desc")), rev_raw=clean(g("rev")), material=clean(g("material")),
+            desc=clean(g("desc")), rev_raw=clean(g("rev")), material=material,
             standard=clean(g("standard")), special_process=clean(g("special_process")),
             weight=clean(g("weight")), method=clean(g("method")), lead_time=clean(g("lead_time")),
             supplier_pn=clean(g("supplier_pn")), supplier=clean(g("supplier")), notes=clean(g("notes")),
