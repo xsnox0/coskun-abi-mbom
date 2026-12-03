@@ -110,6 +110,73 @@ patchRe(4221, /let _ = n\.filter\(n => String\(n\?\.order_id \|\| ''\) === Strin
 patchRe(4221, /if \(n\.length > 0\)(\s*)return n;(\s*)if \(_\.some\(n => null != t\(n\)\)\)/,
   (m, w1, w2) => m.replace('return n;', 'return n;' + w2 + 'const __alt = __hepsi.filter(x => x?.parent_work_order_id && t(x) === c);' + w2 + 'if (__alt.length > 0)' + w1 + 'return __alt;'),
   'kalem iş emirleri: alt iş emri yedeği');
+// 7) Modül 4397 (Akış Tahtası sütunu): bu iş emrinin bu adımına bağlı ALT iş emirleri (birleşecek parçalar)
+//    sütunun en üstünde "BİRLEŞECEK PARÇALAR" bölümünde kart olarak görünür; karta tıklayınca o iş emrinin akış tahtası açılır.
+//    Kaynak: Redux workorder.workOrders (boşsa bir kez getAllWorkOrdersRequest, modül 1624). Alt iş emri yoksa ekran aynı.
+const BIRLESEN = `
+          , pfWoList = (0,
+        h.useAppSelector)(e => e.workorder?.workOrders ?? S)
+          , pfDispatch = (0,
+        h.useAppDispatch)()
+          , pfWoIste = (0,
+        t.useEffect)( () => {
+            if (!pfWoList.length && !window.__pfWoIstendi) {
+                window.__pfWoIstendi = !0;
+                try { pfDispatch((0, _r(1624).getAllWorkOrdersRequest)()) } catch (e) {}
+            }
+        }, [pfWoList.length])
+          , pfBir = (0,
+        t.useMemo)( () => pfWoList.filter(w => w && !w.is_deleted && xe && String(w.parent_work_order_id || '') === xe && Number(w.parent_step_sequence ?? 1) === de).sort( (a, b) => String(a.work_order_no || '').localeCompare(String(b.work_order_no || ''), 'tr', { numeric: !0 })), [pfWoList, xe, de])
+          , pfDurumRenk = { 'Tamamland\\u0131': '#10B981', '\\xdcretimde': '#8B5CF6', 'Planlamada': '#94A3B8' }
+          , pfKart = w => (0,
+        T.jsxs)("div", {
+            role: "link",
+            tabIndex: 0,
+            title: w.work_order_no + " \\u2014 ak\\u0131\\u015f tahtas\\u0131n\\u0131 a\\xe7",
+            onClick: () => window.location.assign('/akis-tahtasi/' + w._id),
+            onKeyDown: e => { 'Enter' === e.key && window.location.assign('/akis-tahtasi/' + w._id) },
+            style: { background: '#fff', border: '1px solid #E5E7EB', borderLeft: '3px solid #8B5CF6', borderRadius: 10, padding: '9px 11px', margin: '0 0 8px', cursor: 'pointer', boxShadow: '0 1px 2px rgba(15,23,42,.06)' },
+            children: [(0,
+            T.jsx)("div", {
+                style: { fontFamily: 'ui-monospace, SFMono-Regular, Menlo, Consolas, monospace', fontWeight: 700, fontSize: 13, color: '#312E81', letterSpacing: .2 },
+                children: w.work_order_no
+            }), (0,
+            T.jsx)("div", {
+                style: { fontSize: 11.5, color: '#334155', marginTop: 3, lineHeight: 1.35 },
+                children: [w.product_code, w.product_name].filter(Boolean).join(' \\xb7 ')
+            }), (0,
+            T.jsxs)("div", {
+                style: { display: 'flex', alignItems: 'center', gap: 6, marginTop: 5, fontSize: 10.5, color: '#64748B' },
+                children: [(0,
+                T.jsx)("span", {
+                    style: { width: 7, height: 7, borderRadius: 4, background: pfDurumRenk[w.status] || '#F59E0B', display: 'inline-block' }
+                }), (w.planned_quantity ?? w.quantity ?? 0) + ' adet \\xb7 ' + (w.status || '')]
+            })]
+        }, w._id)
+          , pfBirlesen = pfBir.length ? (0,
+        T.jsxs)(o.default, {
+            style: W.sectionWrap,
+            dataSet: { class: 'col-section col-section-birlesen' },
+            children: [(0,
+            T.jsxs)(o.default, {
+                dataSet: { class: 'col-section-header' },
+                accessibilityRole: "header",
+                style: W.sectionHeader,
+                children: [(0,
+                T.jsx)(r.default, {
+                    style: [W.sectionLabel, { color: p.BOARD_THEME.text2 }],
+                    children: "B\\u0130RLE\\u015eECEK PAR\\xc7ALAR"
+                }), (0,
+                T.jsx)(r.default, {
+                    style: W.sectionCount,
+                    children: pfBir.length
+                })]
+            }), pfBir.map(pfKart)]
+        }, 'pf-birlesen') : null`.replace(/\n/g, NL);
+patchRe(4397, /, pfAdimlar = \(0,\s*h\.useAppSelector\)\(e => e\.board\?\.byWoId\?\.\[xe\]\?\.work_order\?\.steps \?\? S\)/,
+  (m) => m + BIRLESEN, 'akış tahtası: birleşecek parçalar verisi');
+patchRe(4397, /0 === kr\.length && !ge\)/, '0 === kr.length && !ge && !pfBir.length)', 'akış tahtası: birleşecek varken "kart yok" yazma');
+patchRe(4397, /children: \[u\('TAMAMLANDI', t, 'hazir', 'green'\)/, "children: [pfBirlesen, u('TAMAMLANDI', t, 'hazir', 'green')", 'akış tahtası: birleşecek parçalar bölümü');
 
 fs.writeFileSync(file, s);
 console.log('yazıldı.');

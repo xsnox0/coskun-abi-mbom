@@ -59,3 +59,7 @@ GE070101 ve GE070102 ayrı sipariş olarak girilmişti (26Y00244KE, 26Y00235KE).
 - 2026-12-03 (kullanıcı: "mekanik montaj mekanik montaj yaptıklarının arasına son kontrol eklenecek"): `scripts/pf_ara_montaj_son_kontrol.js up|down`.
   36 ara montaj iş emri (ARM dalı 3 + yeni 33): Mekanik Montaj → Son Kontrol → Mekanik Montaj. 2. adımdaki 19 örnek kart 3. adıma kaydı.
   Ürün ana iş emirleri (WO-2026-10344/10345) değişmedi. Yedek: `test-veri.json.yedek-20261203-1629`.
+- 2026-12-03: Yama 7 (modül 4397, Akış Tahtası sütunu): iş emrinin bir adımına bağlı alt iş emirleri (birleşecek parçalar)
+  o adımın sütununda en üstte "BİRLEŞECEK PARÇALAR · n" bölümünde kart olarak görünür (WO no, parça no · ad, adet · durum).
+  Karta tıklayınca o iş emrinin akış tahtası açılır. Veri: Redux workorder.workOrders (boşsa bir kez getAllWorkOrdersRequest).
+  Cache: `?v=20261203-agac17`. Yedekler: `*.yedek-20261203-1633`.
