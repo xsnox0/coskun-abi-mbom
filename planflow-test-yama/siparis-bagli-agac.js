@@ -39,11 +39,10 @@ const BILESEN = `, __pfAgacGovde = function(__p) {
         var M = window.__pfAgacMetin || {}, no = [], cikti = [];
         agac.kokler.forEach(function(k, ki) { (function ata(i, t) { no[i] = t; agac.cocuklar[i].forEach(function(c, ci) { ata(c, t + "." + (ci + 1)) }) })(k, String(ki + 1)) });
         var degis = function(i) { setAcik(function(x) { var y = new Set(x); y.has(i) ? y.delete(i) : y.add(i); return y }) };
-        // Reddit tarzı zincir çizgileri: her ata seviyesi için dikey çizgi (tıklayınca o grubu kapatır), kendine kavisli bağlantı
+        // Reddit tarzı zincir çizgileri (yalnızca görsel, tıklanmaz): her ata seviyesi için dikey çizgi, kendine kavisli bağlantı
         var sonCocuk = function(p, x) { var cc = agac.cocuklar[p]; return cc[cc.length - 1] === x };
-        var cizgi = function(k, sinif, hedef, ad) {
-            return (0, j.jsx)("span", { className: "pf-zincir " + sinif, style: { "--pf-k": k }, title: ad ? M.kapat + ": " + ad : void 0,
-                onClick: hedef == null ? void 0 : function(ev) { ev.stopPropagation(); degis(hedef) } }, sinif + k);
+        var cizgi = function(k, sinif) {
+            return (0, j.jsx)("span", { className: "pf-zincir " + sinif, style: { "--pf-k": k }, "aria-hidden": "true" }, sinif + k);
         };
         var zincir = function(i, yol, a) {
             var sv = yol.length, z = [];

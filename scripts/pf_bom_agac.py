@@ -25,9 +25,8 @@ JS = r"""
         ".ovm-table tr.pf-agac-satir .ovm-action-btn{white-space:nowrap}",
         /* Reddit tarzı zincir: x = 14px + seviye*32px + 7px (oklar hizasında) */
         ".ovm-table tr.pf-agac-satir td:nth-child(2){position:relative}",
-        ".pf-zincir{position:absolute;left:calc(23px + var(--pf-k) * 32px);width:16px;cursor:pointer;z-index:1}",
+        ".pf-zincir{position:absolute;left:calc(23px + var(--pf-k) * 32px);width:16px;pointer-events:none;z-index:1}",
         ".pf-zincir::before{content:'';position:absolute;left:7px;top:0;bottom:0;width:2px;border-radius:1px;background:#D1D5DB;transition:background .12s}",
-        ".pf-zincir:hover::before{background:#2563EB}",
         ".pf-zincir-tam{top:0;bottom:0}",
         ".pf-zincir-yarim{top:0;height:22px}",
         ".pf-zincir-bas{height:12px;bottom:0}",
