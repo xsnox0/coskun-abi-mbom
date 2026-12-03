@@ -13,79 +13,19 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 URUNLER = ["GE070101", "GE070102"]
 
-METIN = {
-    "ac": "Bağlı siparişleri aç", "kapat": "Bağlı siparişleri kapat", "agac": "Ürün ağacı",
-    "kalem": "kalem", "ana": "ana kalem", "tumAc": "Tümünü aç", "tumKapat": "Tümünü kapat",
-    "duz": "Düz liste", "agacGor": "Ağaç görünümü", "sas": "SAS",
-    "altEkle": "Alt İş Emri Ekle", "sirada": "Sırada", "cikar": "Sıradan çıkar",
-    "bekleyen": "alt iş emri sırada", "satinAlma": "Satın alma kalemi", "bekleyenAlt": "İş Emri Ekle'de otomatik eklenir",
-}
+METIN = {"sas": "SAS", "ac": "Bağlı siparişleri aç", "kapat": "Bağlı siparişleri kapat", "altEkle": "Alt İş Emri Ekle"}
 
 JS = r"""
 (function () {
     var css = [
-        ".ovm-table tr.pf-agac-cubuk td{padding:8px 14px;font-size:12px;color:#6B7280}",
-        ".pf-agac-cubuk-ic{display:flex;align-items:center;gap:14px}",
-        ".pf-agac-baslik{font-weight:600;color:#374151}",
-        ".pf-agac-ozet{color:#9CA3AF}",
-        ".pf-agac-cubuk-btn{display:inline-flex;align-items:center;gap:4px;border:0;background:none;padding:2px 0;font:inherit;font-size:12px;color:#6B7280;cursor:pointer}",
-        ".pf-agac-cubuk-btn:hover{color:#111827;text-decoration:underline}",
-        ".ovm-table tr.pf-agac-satir td:nth-child(2){padding-left:calc(14px + var(--pf-sev,0) * 24px)}",
-        ".ovm-table tr.pf-agac-alt td{background:#FAFAFA}",
-        ".pf-agac-no{font-weight:600}",
-        ".pf-agac-alt .pf-agac-no{color:#9CA3AF;font-weight:500}",
-        ".pf-agac-ok{display:inline-flex;align-items:center;justify-content:center;width:18px;height:18px;margin-right:4px;border:0;border-radius:4px;background:none;color:#6B7280;cursor:pointer;vertical-align:middle}",
-        ".pf-agac-ok:hover{background:#F3F4F6;color:#111827}",
-        ".pf-agac-yaprak{display:inline-block;width:18px;margin-right:4px}",
-        ".pf-agac-sas{margin-left:6px;font-size:11px;color:#9CA3AF}",
-        ".pf-agac-bagli{display:inline-flex;align-items:center;gap:3px;margin-top:4px;padding:0;border:0;background:none;font:inherit;font-size:12px;color:#6B7280;cursor:pointer}",
-        ".pf-agac-bagli:hover{color:#111827;text-decoration:underline}",
-        ".pf-agac-bagli em{font-style:normal;color:#9CA3AF}",
-        ".pf-alt-ekle{white-space:nowrap}",
-        ".pf-alt-sirada{display:inline-flex;align-items:center;gap:6px;font-size:12px;color:#059669;white-space:nowrap}",
-        ".pf-alt-cikar{border:0;background:none;padding:0;color:#9CA3AF;cursor:pointer;display:inline-flex}",
-        ".pf-alt-cikar:hover{color:#DC2626}",
-        ".pf-alt-bekleyen{display:inline-flex;align-items:center;gap:3px;margin:4px 0 0 12px;font-size:12px;color:#059669}",
-        ".pf-alt-bekleyen small{display:none}",
-        ".pf-alt-satin{font-size:12px;color:#9CA3AF;white-space:nowrap}"
+        ".ovm-table tr.pf-agac-alt td:nth-child(2){padding-left:calc(14px + var(--pf-sev,0) * 20px)}",
+        ".pf-agac-bagli{display:block;margin-top:3px;padding:0;border:0;background:none;font:inherit;font-size:11px;color:#2563EB;cursor:pointer}",
+        ".pf-agac-bagli:hover{text-decoration:underline}",
+        ".ovm-table tr.pf-agac-satir .ovm-action-btn{white-space:nowrap}"
     ].join("\n");
     var st = document.createElement("style"); st.id = "pf-agac-stil"; st.textContent = css;
     (document.head || document.documentElement).appendChild(st);
 })();
-// Alt iş emri kuyruğu (tarayıcıda, localStorage). Sipariş → ana kalem SAS → [alt kalemler, ağaç sırasıyla].
-// Ana kalem için "İş Emri Ekle" formu açılınca kuyruk forma "bekleyen alt iş emri" olarak gelir; kaydetmek kullanıcıda.
-window.__pfAltKuyruk = (function () {
-    var K = "pf-alt-kuyruk-v1", dinleyici = [];
-    var oku = function () { try { return JSON.parse(localStorage.getItem(K)) || {}; } catch (e) { return {}; } };
-    var yaz = function (v) { try { localStorage.setItem(K, JSON.stringify(v)); } catch (e) {} dinleyici.forEach(function (f) { f(); }); };
-    return {
-        liste: function (sip) { return oku()[sip] || {}; },
-        ekle: function (sip, ust, kalem) {
-            var v = oku(), s = v[sip] = v[sip] || {}, l = s[ust] = s[ust] || [];
-            if (!l.some(function (x) { return String(x.line) === String(kalem.line); })) l.push(kalem);
-            l.sort(function (a, b) { return a.sira - b.sira; }); yaz(v);
-        },
-        cikar: function (sip, ust, line) {
-            var v = oku(), s = v[sip] || {}, l = s[ust] || [];
-            s[ust] = l.filter(function (x) { return String(x.line) !== String(line); });
-            if (!s[ust].length) delete s[ust]; yaz(v);
-        },
-        dinle: function (f) { dinleyici.push(f); return function () { dinleyici = dinleyici.filter(function (g) { return g !== f; }); }; }
-    };
-})();
-// İş emri formu (modül 3988) bunu çağırır: kuyruktaki alt kalemleri formun "bekleyen alt iş emri" biçimine çevirir.
-window.__pfAltKuyrukForma = function (sipId, kalemId) {
-    if (!sipId || kalemId == null) return [];
-    var l = window.__pfAltKuyruk.liste(sipId)[String(kalemId)] || [], t = Date.now();
-    return l.map(function (x, i) {
-        var q = Number(x.adet) || 1;
-        return { id: "pfalt_" + t + "_" + i, stepSequence: 1, wo_type: "SUB", product_name: x.ad || x.pn || "",
-            planned_quantity: String(q), quantity: q, steps: [], route: [], order_id: sipId, order_item_id: String(x.line),
-            priority: "Normal",
-            fullPayload: { product_code: x.pn || undefined, revision: x.rev || undefined, part_name: x.ad || "", product_name: x.ad || "",
-                quantity: q, order_id: sipId, order_item_id: String(x.line) } };
-    });
-};
 // Sipariş kalemlerini ürün ağacına bağlar. Eşleşme koşulu: kalem sayısı = EBOM satır sayısı
 // ve parça no'ların en az %95'i aynı sırada aynı. Aksi halde null döner (ekran düz liste kalır).
 window.__pfAgacKur = function (siparis) {
