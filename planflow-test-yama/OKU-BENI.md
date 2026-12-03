@@ -34,3 +34,7 @@ GE070101 ve GE070102 ayrı sipariş olarak girilmişti (26Y00244KE, 26Y00235KE).
 - 2026-12-03 (kullanıcı isteği): SAS 1 GE070101045600 BEVEL GEAR BEARING (21 adet) 19746202630'dan kaldırıldı:
   `scripts/pf_kalem_kaldir.js up|down`. Yedek: `test-veri.json.yedek-20261203-1542`.
   DİKKAT: bu kaleme bağlı WO-2026-9097 (21 adet, Üretimde) değiştirilmedi; artık var olmayan kaleme (SAS 1) bağlı görünür.
+- 2026-12-03: Test sunucusu (`test-sunucu.js`) iş emri kaydında gerçek sunucu gibi davranır: numara (WO-YYYY-N / -k), tip (MAIN/SUB),
+  is_deleted, product_code ve sipariş kalemindeki planned_quantity / work_order_quantity artışı. Yedek: `test-sunucu.js.yedek-20261203-1553`.
+- 2026-12-03 (kullanıcı onayı): eski test sunucusuyla numarasız kaydedilmiş iki ARM iş emri silindi
+  (kopyası `test-sunucu/workorder-silinen-ARM-20261203-1554.json`, veri yedeği `test-veri.json.yedek-20261203-1554`).
