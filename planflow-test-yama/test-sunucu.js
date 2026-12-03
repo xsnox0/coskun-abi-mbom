@@ -215,6 +215,17 @@ function handle(event, payload, socket) {
 
   if (/^(get_all|list|get_list|search|get_by_|get_pending|get_all_with_stats|list_)/.test(action) || action.endsWith('_list')) {
     let arr = items.filter((x) => !(x && x.is_deleted === true)); // gerçek sunucu gibi: silinmiş kayıtlar listelenmez
+    // İş emri listesi: Akış Tahtası ile aynı "üretilen" (son adımda hazır kartlar) → pf_uretilen (kayda yazılmaz, yalnızca yanıtta)
+    if (res === 'workorder') {
+      const uretilen = new Map();
+      const sonAdim = new Map(arr.map((w) => [w._id, Math.max(0, ...(w.steps || []).map((s) => +s.sequence || 0))]));
+      for (const c of col('board_card')) {
+        if (!c || c.status !== 'hazir' || c.is_fire || c.kalite_karti || c.status === 'kapali') continue;
+        if (+c.step_sequence !== sonAdim.get(c.work_order_id)) continue;
+        uretilen.set(c.work_order_id, (uretilen.get(c.work_order_id) || 0) + (+c.quantity || 0));
+      }
+      arr = arr.map((w) => (uretilen.has(w._id) ? { ...w, pf_uretilen: uretilen.get(w._id) } : w));
+    }
     const q = payload && (payload.query || payload.search || payload.q);
     if (q && typeof q === 'string') {
       const s = q.toLowerCase();

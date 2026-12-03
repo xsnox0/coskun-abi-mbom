@@ -123,7 +123,7 @@ const BIRLESEN = `
             if (!document.getElementById('pf-birlesen-stil')) {
                 const st = document.createElement('style');
                 st.id = 'pf-birlesen-stil';
-                st.textContent = '.pf-kart-sarici [data-class~="card"]{padding-bottom:38px!important}';
+                st.textContent = '.pf-kart-sarici [data-class~="card"]{padding-bottom:50px!important}';
                 document.head.appendChild(st)
             }
             if (!pfWoList.length && !window.__pfWoIstendi) {
@@ -134,6 +134,19 @@ const BIRLESEN = `
           , pfBir = (0,
         t.useMemo)( () => pfWoList.filter(w => w && !w.is_deleted && xe && String(w.parent_work_order_id || '') === xe).sort( (a, b) => String(a.work_order_no || '').localeCompare(String(b.work_order_no || ''), 'tr', { numeric: !0 })), [pfWoList, xe])
           , pfDurumRenk = { 'Tamamland\\u0131': '#10B981', '\\xdcretimde': '#8B5CF6', 'Planlamada': '#94A3B8' }
+          , pfOran = w => 'Tamamland\\u0131' === w.status ? 1 : Math.max(0, Math.min(1, Math.max(Number(w.completed_quantity) || 0, Number(w.pf_uretilen) || 0) / (Number(w.planned_quantity ?? w.quantity) || 1)))
+          , pfCubuk = (oran, yuk) => (0,
+        T.jsx)("div", {
+            role: "progressbar",
+            "aria-valuemin": 0,
+            "aria-valuemax": 100,
+            "aria-valuenow": Math.round(oran * 100),
+            style: { flex: 1, height: yuk || 4, background: '#EDE9FE', borderRadius: 99, overflow: 'hidden' },
+            children: (0,
+            T.jsx)("div", {
+                style: { width: Math.round(oran * 100) + '%', height: '100%', background: oran >= 1 ? '#10B981' : '#8B5CF6', borderRadius: 99, transition: 'width .3s ease' }
+            })
+        })
           , pfKart = w => (0,
         T.jsxs)("div", {
             role: "link",
@@ -157,6 +170,14 @@ const BIRLESEN = `
                 T.jsx)("span", {
                     style: { width: 7, height: 7, borderRadius: 4, background: pfDurumRenk[w.status] || '#F59E0B', display: 'inline-block' }
                 }), (w.planned_quantity ?? w.quantity ?? 0) + ' adet \\xb7 ' + (w.status || '')]
+            }), (0,
+            T.jsxs)("div", {
+                style: { display: 'flex', alignItems: 'center', gap: 8, marginTop: 6 },
+                children: [pfCubuk(pfOran(w), 4), (0,
+                T.jsx)("span", {
+                    style: { fontSize: 10.5, fontWeight: 600, color: pfOran(w) >= 1 ? '#059669' : '#6D28D9', minWidth: 32, textAlign: 'right' },
+                    children: '%' + Math.round(pfOran(w) * 100)
+                })]
             })]
         }, w._id)
           , [pfAcik, pfSetAcik] = (0,
@@ -170,8 +191,10 @@ const BIRLESEN = `
             window.addEventListener('keydown', k);
             return () => window.removeEventListener('keydown', k)
         }, [pfAcik])
-          , pfBitti = pfBir.filter(w => 'Tamamland\\u0131' === w.status).length
+          , pfBitti = pfBir.filter(w => pfOran(w) >= 1).length
           , pfToplam = pfBir.reduce( (a, w) => a + (Number(w.planned_quantity ?? w.quantity ?? 0) || 0), 0)
+          , pfUretilen = pfBir.reduce( (a, w) => a + pfOran(w) * (Number(w.planned_quantity ?? w.quantity ?? 0) || 0), 0)
+          , pfYuzde = pfToplam ? pfUretilen / pfToplam : 0
           , pfSuzulmus = pfAra.trim() ? pfBir.filter(w => [w.work_order_no, w.product_code, w.product_name].join(' ').toLocaleLowerCase('tr').includes(pfAra.trim().toLocaleLowerCase('tr'))) : pfBir
           , pfPortal = _r(38).createPortal || _r(38).default?.createPortal
           , pfListe = pfAcik && pfPortal ? pfPortal((0,
@@ -198,6 +221,14 @@ const BIRLESEN = `
                         T.jsx)("div", {
                             style: { fontSize: 11.5, color: '#64748B', marginTop: 2 },
                             children: pfBir.length + ' alt kalem \\xb7 toplam ' + pfToplam + ' adet \\xb7 ' + pfBitti + ' tamamland\\u0131'
+                        }), (0,
+                        T.jsxs)("div", {
+                            style: { display: 'flex', alignItems: 'center', gap: 10, marginTop: 8 },
+                            children: [pfCubuk(pfYuzde, 7), (0,
+                            T.jsx)("span", {
+                                style: { fontSize: 12, fontWeight: 700, color: pfYuzde >= 1 ? '#059669' : '#5B21B6', minWidth: 40, textAlign: 'right' },
+                                children: '%' + Math.round(pfYuzde * 100)
+                            })]
                         })]
                     }), (0,
                     T.jsx)("button", {
@@ -261,6 +292,10 @@ const BIRLESEN = `
                 T.jsx)("div", {
                     style: { fontSize: 10.5, color: '#64748B', marginTop: 4 },
                     children: pfBir.length + ' alt kalem \xb7 toplam ' + pfToplam + ' adet \\xb7 ' + pfBitti + ' / ' + pfBir.length + ' tamamland\\u0131'
+                }), (0,
+                T.jsx)("div", {
+                    style: { display: 'flex', marginTop: 7 },
+                    children: pfCubuk(pfYuzde, 5)
                 })]
             }, 'kart')]
         }, 'pf-birlesen') : null
@@ -273,13 +308,25 @@ const BIRLESEN = `
             onMouseDown: e => e.stopPropagation(),
             onTouchStart: e => e.stopPropagation(),
             onClick: e => { e.stopPropagation(), e.preventDefault(), pfSetAcik(!0) },
-            style: { position: 'absolute', right: 9, bottom: 9, zIndex: 3, display: 'inline-flex', alignItems: 'center', gap: 5, border: '1px solid #DDD6FE', background: '#F5F3FF', color: '#5B21B6', borderRadius: 7, padding: '3px 8px', fontSize: 11, fontWeight: 600, lineHeight: '16px', cursor: 'pointer' },
+            style: { position: 'absolute', right: 9, bottom: 9, zIndex: 3, display: 'inline-flex', flexDirection: 'column', alignItems: 'stretch', gap: 4, minWidth: 118, border: '1px solid #DDD6FE', background: '#F5F3FF', color: '#5B21B6', borderRadius: 7, padding: '4px 8px 5px', fontSize: 11, fontWeight: 600, lineHeight: '15px', cursor: 'pointer' },
             children: [(0,
+            T.jsxs)("span", {
+                style: { display: 'flex', alignItems: 'center', gap: 5 },
+                children: [(0,
+                T.jsx)("span", {
+                    "aria-hidden": "true",
+                    style: { fontSize: 12 },
+                    children: "\\u29c9"
+                }), pfBir.length + ' alt kalem', (0,
+                T.jsx)("span", {
+                    style: { marginLeft: 'auto', paddingLeft: 6, fontWeight: 500, color: '#7C3AED' },
+                    children: pfBitti + '/' + pfBir.length
+                })]
+            }), (0,
             T.jsx)("span", {
-                "aria-hidden": "true",
-                style: { fontSize: 12 },
-                children: "\\u29c9"
-            }), pfBir.length + ' alt kalem']
+                style: { display: 'flex' },
+                children: pfCubuk(pfYuzde, 3)
+            })]
         })`.replace(/\n/g, NL);
 patchRe(4397, /, pfAdimlar = \(0,\s*h\.useAppSelector\)\(e => e\.board\?\.byWoId\?\.\[xe\]\?\.work_order\?\.steps \?\? S\)/,
   (m) => m + BIRLESEN, 'akış tahtası: birleşecek parçalar verisi');

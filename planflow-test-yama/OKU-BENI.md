@@ -76,3 +76,7 @@ GE070101 ve GE070102 ayrı sipariş olarak girilmişti (26Y00244KE, 26Y00235KE).
 - 2026-12-03 (kullanıcı: "96 alt kalem olsun ... 1.1'lere, 1.1.1'lere, birleştirme olan bütün parçalara lazım"): buton yazısı "⧉ N alt kalem";
   altında alt iş emri olan HER iş emrinin bütün üretim kartlarında (kart hangi adımda olursa olsun) çıkar. İş emrinin hiç kartı yoksa
   ilk adımda tek "Birleştirilecek Parçalar" kartı. Cache `?v=20261203-agac23`. Yedekler: `*.yedek-20261203-1701`.
+- 2026-12-03 (kullanıcı: "progress bar ekle"): alt kalem ilerleme çubukları — kart butonunda "⧉ N alt kalem k/N" + ince çubuk,
+  liste penceresi başlığında genel % çubuğu, her alt kalem kartında kendi % çubuğu (%100 yeşil). İlerleme = max(completed_quantity,
+  pf_uretilen) / planlanan; "Tamamlandı" = %100. test-sunucu.js iş emri listesine `pf_uretilen` ekler (Akış Tahtası ile aynı hesap:
+  son adımda "hazır" kartlar; kayda yazılmaz). Cache `?v=20261203-agac25`. Yedekler: `*.yedek-20261203-1704`, `test-sunucu.js.yedek-20261203-17*`.
