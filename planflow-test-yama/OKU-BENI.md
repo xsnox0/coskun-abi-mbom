@@ -73,3 +73,6 @@ GE070101 ve GE070102 ayrı sipariş olarak girilmişti (26Y00244KE, 26Y00235KE).
 - 2026-12-03 (kullanıcı: "kartın sağ altına bir buton koyalım, tıklayınca orası açılsın"): ayrı "Birleştirilecek Parçalar" kartı kaldırıldı;
   adımdaki her üretim kartının sağ altında "⧉ N parça" butonu (kart altta 38px uzar), tıklayınca parça listesi penceresi açılır.
   Adımda hiç üretim kartı yoksa eski tek kart gösterilir. Cache `?v=20261203-agac20`. Yedekler: `*.yedek-20261203-1657`.
+- 2026-12-03 (kullanıcı: "96 alt kalem olsun ... 1.1'lere, 1.1.1'lere, birleştirme olan bütün parçalara lazım"): buton yazısı "⧉ N alt kalem";
+  altında alt iş emri olan HER iş emrinin bütün üretim kartlarında (kart hangi adımda olursa olsun) çıkar. İş emrinin hiç kartı yoksa
+  ilk adımda tek "Birleştirilecek Parçalar" kartı. Cache `?v=20261203-agac23`. Yedekler: `*.yedek-20261203-1701`.
