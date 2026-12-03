@@ -20,7 +20,7 @@ const OP = {
 const AD = { MM: 'Mekanik Montaj', GKK: 'Giriş Kalite', SAC: 'Sac Kesim/Büküm', TESVIYE: 'Tesviye', TORNA1: 'Torna 1', TORNA2: 'Torna 2',
   TAL1: 'Talaşlı 3E 1.Op', TAL2: 'Talaşlı 3E 2.Op', ARA: 'Ara Kalite', SON: 'Son Kalite' };
 const ROTA = {
-  urun: ['MM', 'SON'], ara: ['MM', 'MM'], alim: ['GKK', 'MM'],
+  urun: ['MM', 'SON'], ara: ['MM', 'SON', 'MM'], alim: ['GKK', 'MM'],
   lazer: ['SAC', 'TESVIYE', 'ARA', 'MM'], torna: ['TORNA1', 'TORNA2', 'TESVIYE', 'ARA', 'MM'], frez: ['TAL1', 'TAL2', 'TESVIYE', 'ARA', 'MM'],
 };
 const d = JSON.parse(fs.readFileSync(dosya, 'utf8'));

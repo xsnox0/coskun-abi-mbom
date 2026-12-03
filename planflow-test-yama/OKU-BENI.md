@@ -56,3 +56,6 @@ GE070101 ve GE070102 ayrı sipariş olarak girilmişti (26Y00244KE, 26Y00235KE).
 - Aynı gün (kullanıcı: "kartlarını rastgele yerlerine koy, sadece üretim olacak olanlara"): `scripts/pf_rastgele_kartlar.js up|down`.
   302 üretim iş emrine 363 örnek kart (bekliyor 129, devam ediyor 126, hazır 108; sabit tohumlu rastgele). Satın alma ve ürün ana iş emirlerine kart yok.
   Yedek: `test-veri.json.yedek-20261203-1623`. Geri alma sırası: önce kartlar down, sonra iş emirleri down.
+- 2026-12-03 (kullanıcı: "mekanik montaj mekanik montaj yaptıklarının arasına son kontrol eklenecek"): `scripts/pf_ara_montaj_son_kontrol.js up|down`.
+  36 ara montaj iş emri (ARM dalı 3 + yeni 33): Mekanik Montaj → Son Kontrol → Mekanik Montaj. 2. adımdaki 19 örnek kart 3. adıma kaydı.
+  Ürün ana iş emirleri (WO-2026-10344/10345) değişmedi. Yedek: `test-veri.json.yedek-20261203-1629`.
