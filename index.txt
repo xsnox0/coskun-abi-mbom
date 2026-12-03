@@ -1,0 +1,1223 @@
+<html lang="tr" class="gs gs-light"><head><style id="react-native-stylesheet"></style>
+    <meta charset="utf-8">
+    <meta httpequiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <title>Siparişler | PlanFlow</title>
+    <!-- The `react-native-web` recommended style reset: https://necolas.github.io/react-native-web/docs/setup/#root-element -->
+    <style id="expo-reset">
+      /* These styles make the body full-height */
+      html,
+      body {
+        height: 100%;
+      }
+      /* These styles disable body scrolling if you are using <ScrollView> */
+      body {
+        overflow: hidden;
+      }
+      /* These styles make the root element full-height */
+      #root {
+        display: flex;
+        height: 100%;
+        flex: 1;
+      }
+    </style>
+  <link rel="preload" href="/_expo/static/css/web-11a6824b6a7850012af16983afb2cc05.css" as="style">
+<link rel="stylesheet" href="/_expo/static/css/web-11a6824b6a7850012af16983afb2cc05.css"><link rel="preload" href="/_expo/static/css/web-only-3983229a3907cabd7be98880364aa757.css" as="style">
+<link rel="stylesheet" href="/_expo/static/css/web-only-3983229a3907cabd7be98880364aa757.css"><div id="gs-injected"><div id="gs-injected-global"><style id="variables">:root {
+--colors-primary0: #FFFFFF;
+--colors-primary50: #FAFAFA;
+--colors-primary100: #F5F5F5;
+--colors-primary200: #EEEEEE;
+--colors-primary300: #7475F8;
+--colors-primary400: #4849F5;
+--colors-primary500: #4849F5;
+--colors-primary600: #3638C4;
+--colors-primary700: #3638C4;
+--colors-primary800: #3638C4;
+--colors-primary900: #3638C4;
+--colors-primary950: #000000;
+--colors-secondary0: #FFFFFF;
+--colors-secondary50: #FAFAFA;
+--colors-secondary100: #F5F5F5;
+--colors-secondary200: #EEEEEE;
+--colors-secondary300: #D374F8;
+--colors-secondary400: #C148F5;
+--colors-secondary500: #C148F5;
+--colors-secondary600: #9A39C4;
+--colors-secondary700: #9A39C4;
+--colors-secondary800: #9A39C4;
+--colors-secondary900: #9A39C4;
+--colors-secondary950: #000000;
+--colors-success0: #FFFFFF;
+--colors-success50: #d2f5e5ff;
+--colors-success100: #B3E6CF;
+--colors-success200: #80D6AF;
+--colors-success300: #4DC58F;
+--colors-success400: #00BF6C;
+--colors-success500: #00BF6C;
+--colors-success600: #00995C;
+--colors-success700: #007346;
+--colors-success800: #004D30;
+--colors-success900: #00261A;
+--colors-success950: #000000;
+--colors-warning0: #FFFFFF;
+--colors-warning50: #FFF3E0;
+--colors-warning100: #FFE0B2;
+--colors-warning200: #FFCC80;
+--colors-warning300: #FFB74D;
+--colors-warning400: #FF9800;
+--colors-warning500: #FF9800;
+--colors-warning600: #FB8C00;
+--colors-warning700: #F57C00;
+--colors-warning800: #EF6C00;
+--colors-warning900: #E65100;
+--colors-warning950: #000000;
+--colors-error0: #FFFFFF;
+--colors-error50: #FCEAEA;
+--colors-error100: #F7C5CB;
+--colors-error200: #F2A0AC;
+--colors-error300: #ED7B8D;
+--colors-error400: #E71D36;
+--colors-error500: #E71D36;
+--colors-error600: #B9172B;
+--colors-error700: #8B1120;
+--colors-error800: #5D0C16;
+--colors-error900: #2F060B;
+--colors-error950: #000000;
+--colors-info0: #FFFFFF;
+--colors-info50: #FAFAFA;
+--colors-info100: #F5F5F5;
+--colors-info200: #EEEEEE;
+--colors-info300: #7475F8;
+--colors-info400: #4849F5;
+--colors-info500: #4849F5;
+--colors-info600: #3638C4;
+--colors-info700: #3638C4;
+--colors-info800: #3638C4;
+--colors-info900: #3638C4;
+--colors-info950: #000000;
+--colors-textLight0: #FFFFFF;
+--colors-textLight50: #FAFAFA;
+--colors-textLight100: #F5F5F5;
+--colors-textLight200: #EEEEEE;
+--colors-textLight300: #E0E0E0;
+--colors-textLight400: #BDBDBD;
+--colors-textLight500: #9E9E9E;
+--colors-textLight600: #757575;
+--colors-textLight700: #616161;
+--colors-textLight800: #424242;
+--colors-textLight900: #212121;
+--colors-textLight950: #000000;
+--colors-textDark0: #000000;
+--colors-textDark50: #212121;
+--colors-textDark100: #424242;
+--colors-textDark200: #616161;
+--colors-textDark300: #757575;
+--colors-textDark400: #9E9E9E;
+--colors-textDark500: #BDBDBD;
+--colors-textDark600: #E0E0E0;
+--colors-textDark700: #EEEEEE;
+--colors-textDark800: #F5F5F5;
+--colors-textDark900: #FAFAFA;
+--colors-textDark950: #FFFFFF;
+--colors-borderLight0: #FFFFFF;
+--colors-borderLight50: #FAFAFA;
+--colors-borderLight100: #F5F5F5;
+--colors-borderLight200: #EEEEEE;
+--colors-borderLight300: #E0E0E0;
+--colors-borderLight400: #BDBDBD;
+--colors-borderLight500: #9E9E9E;
+--colors-borderLight600: #757575;
+--colors-borderLight700: #616161;
+--colors-borderLight800: #424242;
+--colors-borderLight900: #212121;
+--colors-borderLight950: #000000;
+--colors-borderDark0: #000000;
+--colors-borderDark50: #212121;
+--colors-borderDark100: #424242;
+--colors-borderDark200: #616161;
+--colors-borderDark300: #616161;
+--colors-borderDark400: #757575;
+--colors-borderDark500: #9E9E9E;
+--colors-borderDark600: #BDBDBD;
+--colors-borderDark700: #E0E0E0;
+--colors-borderDark800: #EEEEEE;
+--colors-borderDark900: #F5F5F5;
+--colors-borderDark950: #FFFFFF;
+--colors-backgroundLight0: #FFFFFF;
+--colors-backgroundLight50: #FAFAFA;
+--colors-backgroundLight100: #F5F5F5;
+--colors-backgroundLight200: #EEEEEE;
+--colors-backgroundLight300: #E0E0E0;
+--colors-backgroundLight400: #BDBDBD;
+--colors-backgroundLight500: #9E9E9E;
+--colors-backgroundLight600: #757575;
+--colors-backgroundLight700: #616161;
+--colors-backgroundLight800: #424242;
+--colors-backgroundLight900: #212121;
+--colors-backgroundLight950: #000000;
+--colors-backgroundDark0: #000000;
+--colors-backgroundDark50: #212121;
+--colors-backgroundDark100: #424242;
+--colors-backgroundDark200: #616161;
+--colors-backgroundDark300: #757575;
+--colors-backgroundDark400: #9E9E9E;
+--colors-backgroundDark500: #BDBDBD;
+--colors-backgroundDark600: #E0E0E0;
+--colors-backgroundDark700: #EEEEEE;
+--colors-backgroundDark800: #F5F5F5;
+--colors-backgroundDark900: #FAFAFA;
+--colors-backgroundDark950: #FFFFFF;
+--space-0: 0px;
+--space-1: 4px;
+--space-2: 8px;
+--space-3: 12px;
+--space-4: 16px;
+--space-5: 20px;
+--space-6: 24px;
+--space-7: 28px;
+--space-8: 32px;
+--space-9: 36px;
+--space-10: 40px;
+--space-11: 44px;
+--space-12: 48px;
+--space-16: 64px;
+--space-20: 80px;
+--space-24: 96px;
+--space-32: 128px;
+--space-40: 160px;
+--space-48: 192px;
+--space-56: 224px;
+--space-64: 256px;
+--space-72: 288px;
+--space-80: 320px;
+--space-96: 384px;
+--space-px: 1px;
+--space-0\u002e5: 2px;
+--space-1\u002e5: 6px;
+--space-2\u002e5: 10px;
+--space-3\u002e5: 14px;
+--space-4\u002e5: 18px;
+--space-1\u002f2: 50%;
+--space-1\u002f3: 33.333%;
+--space-2\u002f3: 66.666%;
+--space-1\u002f4: 25%;
+--space-2\u002f4: 50%;
+--space-3\u002f4: 75%;
+--space-1\u002f5: 20%;
+--space-2\u002f5: 40%;
+--space-3\u002f5: 60%;
+--space-4\u002f5: 80%;
+--space-1\u002f6: 16.666%;
+--space-2\u002f6: 33.333%;
+--space-3\u002f6: 50%;
+--space-4\u002f6: 66.666%;
+--space-5\u002f6: 83.333%;
+--space-full: 100%;
+--borderWidths-0: 0px;
+--borderWidths-1: 1px;
+--borderWidths-2: 2px;
+--borderWidths-4: 4px;
+--borderWidths-8: 8px;
+--radii-none: 0px;
+--radii-xs: 2px;
+--radii-sm: 4px;
+--radii-md: 6px;
+--radii-lg: 8px;
+--radii-xl: 12px;
+--radii-2xl: 16px;
+--radii-3xl: 24px;
+--radii-full: 9999px;
+--breakpoints-base: 0;
+--breakpoints-sm: 480;
+--breakpoints-md: 768;
+--breakpoints-lg: 992;
+--breakpoints-xl: 1280;
+--mediaQueries-base: @media screen and (min-width: 0);
+--mediaQueries-xs: @media screen and (min-width: 400px);
+--mediaQueries-sm: @media screen and (min-width: 480px);
+--mediaQueries-md: @media screen and (min-width: 768px);
+--mediaQueries-lg: @media screen and (min-width: 992px);
+--mediaQueries-xl: @media screen and (min-width: 1280px);
+--letterSpacings-xs: -0.4px;
+--letterSpacings-sm: -0.2px;
+--letterSpacings-md: 0px;
+--letterSpacings-lg: 0.2px;
+--letterSpacings-xl: 0.4px;
+--letterSpacings-2xl: 1.6px;
+--lineHeights-2xs: 16px;
+--lineHeights-xs: 18px;
+--lineHeights-sm: 20px;
+--lineHeights-md: 22px;
+--lineHeights-lg: 24px;
+--lineHeights-xl: 28px;
+--lineHeights-2xl: 32px;
+--lineHeights-3xl: 40px;
+--lineHeights-4xl: 48px;
+--lineHeights-5xl: 56px;
+--lineHeights-6xl: 72px;
+--lineHeights-7xl: 90px;
+--fontWeights-hairline: 100;
+--fontWeights-thin: 200;
+--fontWeights-light: 300;
+--fontWeights-normal: 400;
+--fontWeights-medium: 500;
+--fontWeights-semibold: 600;
+--fontWeights-bold: 700;
+--fontWeights-extrabold: 800;
+--fontWeights-black: 900;
+--fontWeights-extraBlack: 950;
+--fonts-heading: undefined;
+--fonts-body: undefined;
+--fonts-mono: undefined;
+--fontSizes-2xs: 10px;
+--fontSizes-xs: 12px;
+--fontSizes-sm: 14px;
+--fontSizes-md: 16px;
+--fontSizes-lg: 18px;
+--fontSizes-xl: 20px;
+--fontSizes-2xl: 24px;
+--fontSizes-3xl: 30px;
+--fontSizes-4xl: 36px;
+--fontSizes-5xl: 48px;
+--fontSizes-6xl: 60px;
+--fontSizes-7xl: 72px;
+--fontSizes-8xl: 96px;
+--fontSizes-9xl: 128px;
+--opacity-0: 0;
+--opacity-5: 0.05;
+--opacity-10: 0.1;
+--opacity-20: 0.2;
+--opacity-25: 0.25;
+--opacity-30: 0.3;
+--opacity-40: 0.4;
+--opacity-50: 0.5;
+--opacity-60: 0.6;
+--opacity-70: 0.7;
+--opacity-75: 0.75;
+--opacity-80: 0.8;
+--opacity-90: 0.9;
+--opacity-95: 0.95;
+--opacity-100: 1;
+}</style><style id="1jpg9cr">@media screen { [data-style~="1jpg9cr-uipiwb"] {;} [data-style~="1jpg9cr-ijzue2"] {box-shadow:-2px 2px 8px rgba(33,33,33,0.50);} [data-style~="1jpg9cr-15lnife"] {box-shadow:0px 3px 8px rgba(33,33,33,0.50);} [data-style~="1jpg9cr-1dvkyl5"] {box-shadow:2px 2px 8px rgba(33,33,33,0.50);} [data-style~="1jpg9cr-1bm4nlc"] {box-shadow:0px -3px 8px rgba(33,33,33,0.50);} [data-style~="1jpg9cr-1li7jle"] {box-shadow:0px 3px 8px rgba(33,33,33,0.20);} [data-style~="1jpg9cr-ej8lsu"] {box-shadow:0px 0px 10px rgba(33,33,33,0.10);} [data-style~="1jpg9cr-1xl6mxe"] {box-shadow:0px 0px 20px rgba(33,33,33,0.10);} [data-style~="1jpg9cr-1j3ydzf"] {box-shadow:0px 0px 30px rgba(33,33,33,0.10);} [data-style~="1jpg9cr-qaltvd"] {box-shadow:0px 0px 40px rgba(33,33,33,0.10);}}</style></div><div id="gs-injected-forwarded-base"></div><div id="gs-injected-forwarded-descendant-base"></div><div id="gs-injected-forwarded-variant"></div><div id="gs-injected-forwarded-descendant-variant"></div><div id="gs-injected-boot-base"><style id="s10pci">@media screen { [data-style~="s10pci-uipiwb"] {;}}</style><style id="1vkkhw1">@media screen { [data-style~="1vkkhw1-uipiwb"] {;}}</style><style id="8kl7xq">@media screen { [data-style~="8kl7xq-uipiwb"] {;}}</style><style id="mqzehb">@media screen { [data-style~="mqzehb-uipiwb"] {;}}</style><style id="14ci275">@media screen { [data-style~="14ci275-uipiwb"] {;}}</style><style id="1skowng">@media screen { [data-style~="1skowng-uipiwb"] {;}}</style><style id="ienl87">@media screen { [data-style~="ienl87-uipiwb"] {;}}</style><style id="eb7661">@media screen { [data-style~="eb7661-uipiwb"] {;}}</style><style id="1vlceq7">@media screen { [data-style~="1vlceq7-uipiwb"] {;}}</style></div><div id="gs-injected-extended-base"><style id="fzvzfk">@media screen { [data-style~="fzvzfk-860tt8"] {padding-top:var(--space-3);padding-bottom:var(--space-3);padding-left:var(--space-4);padding-right:var(--space-4);margin:var(--space-3);border-top-left-radius:var(--radii-sm);border-top-right-radius:var(--radii-sm);border-bottom-left-radius:var(--radii-sm);border-bottom-right-radius:var(--radii-sm);flex-direction:row;pointer-events:auto;}}</style><style id="zfbyos">@media screen { [data-style~="zfbyos-1jumz32"] {flex-direction:row;}}</style><style id="896xuz">@media screen { [data-style~="896xuz-uipiwb"] {;}}</style><style id="1uknxhn">@media screen { [data-style~="1uknxhn-v29898"] {flex-direction:column;}}</style><style id="1ndufx2">@media screen { [data-style~="1ndufx2-1n5qhsw"] {font-weight:var(--fontWeights-medium);color:var(--colors-textLight900);}  :where([data-theme-id~="dark"])  [data-style~="1ndufx2-1cxx4ax"] {color:var(--colors-textDark50);}}</style><style id="1eiduzs">@media screen { [data-style~="1eiduzs-uph4a9"] {color:var(--colors-textLight700);font-weight:var(--fontWeights-normal);font-family:system-ui;font-style:normal;letter-spacing:var(--letterSpacings-md);}  :where([data-theme-id~="dark"])  [data-style~="1eiduzs-1injub0"] {color:var(--colors-textDark200);}}</style><style id="1vsm9qr">@media screen { [data-style~="1vsm9qr-uwnrww"] {color:var(--colors-textLight700);}  :where([data-theme-id~="dark"])  [data-style~="1vsm9qr-1injub0"] {color:var(--colors-textDark200);}}</style><style id="1rzpkts">@media screen { [data-style~="1rzpkts-10hluwm"] {width:var(--space-full);height:var(--space-full);justify-content:center;align-items:center;pointer-events:box-none;}}</style><style id="myyuwd">@media screen { [data-style~="myyuwd-ln06t1"] {position:absolute;left:0px;top:0px;right:0px;bottom:0px;background-color:var(--colors-backgroundLight950);cursor:default;}  :where([data-theme-id~="dark"])  [data-style~="myyuwd-148ki1y"] {background-color:var(--colors-backgroundDark950);}}</style><style id="1iuoct6">@media screen { [data-style~="1iuoct6-24ch4f"] {border-top-left-radius:var(--radii-lg);border-top-right-radius:var(--radii-lg);border-bottom-left-radius:var(--radii-lg);border-bottom-right-radius:var(--radii-lg);background-color:var(--colors-backgroundLight50);overflow-x:hidden;overflow-y:hidden;}  :where([data-theme-id~="dark"])  [data-style~="1iuoct6-13yatob"] {background-color:var(--colors-backgroundDark900);}}</style></div><div id="gs-injected-composed-base"><style id="vtfyjy">@media screen { [data-style~="vtfyjy-uipiwb"] {;}}</style><style id="17fyvl4">@media screen { [data-style~="17fyvl4-uipiwb"] {;}}</style></div><div id="gs-injected-boot-base-state"></div><div id="gs-injected-extended-base-state"></div><div id="gs-injected-composed-base-state"></div><div id="gs-injected-boot-descendant-base"></div><div id="gs-injected-extended-descendant-base"></div><div id="gs-injected-composed-descendant-base"></div><div id="gs-injected-boot-descendant-base-state"></div><div id="gs-injected-extended-descendant-base-state"></div><div id="gs-injected-composed-descendant-base-state"></div><div id="gs-injected-boot-variant"></div><div id="gs-injected-extended-variant"><style id="fzvzfk">@media screen { [data-style~="fzvzfk-1qazsfr"] {background-color:undefined;border-top-color:var(--colors-error300);border-right-color:var(--colors-error300);border-bottom-color:var(--colors-error300);border-left-color:var(--colors-error300);} [data-style~="fzvzfk-12cizmf"] {background-color:undefined;border-top-color:var(--colors-warning300);border-right-color:var(--colors-warning300);border-bottom-color:var(--colors-warning300);border-left-color:var(--colors-warning300);} [data-style~="fzvzfk-1cuagqt"] {background-color:undefined;border-top-color:var(--colors-success300);border-right-color:var(--colors-success300);border-bottom-color:var(--colors-success300);border-left-color:var(--colors-success300);} [data-style~="fzvzfk-jy63te"] {background-color:undefined;border-top-color:var(--colors-info300);border-right-color:var(--colors-info300);border-bottom-color:var(--colors-info300);border-left-color:var(--colors-info300);} [data-style~="fzvzfk-yvzwgu"] {background-color:undefined;border-top-color:var(--colors-secondary300);border-right-color:var(--colors-secondary300);border-bottom-color:var(--colors-secondary300);border-left-color:var(--colors-secondary300);} [data-style~="fzvzfk-tg2gz2"] {;} [data-style~="fzvzfk-1ev7pq0"] {border-bottom-width:var(--borderWidths-1);border-left-width:var(--borderWidths-1);border-right-width:var(--borderWidths-1);border-top-width:var(--borderWidths-1);background-color:rgba(255,255,255,1.00);} [data-style~="fzvzfk-1sreljy"] {border-left-width:var(--borderWidths-4);}  :where([data-theme-id~="dark"])  [data-style~="fzvzfk-6pueex"] {background-color:undefined;border-top-color:var(--colors-error700);border-right-color:var(--colors-error700);border-bottom-color:var(--colors-error700);border-left-color:var(--colors-error700);}  :where([data-theme-id~="dark"])  [data-style~="fzvzfk-1nkaew4"] {background-color:undefined;border-top-color:var(--colors-warning700);border-right-color:var(--colors-warning700);border-bottom-color:var(--colors-warning700);border-left-color:var(--colors-warning700);}  :where([data-theme-id~="dark"])  [data-style~="fzvzfk-6xo5w2"] {background-color:undefined;border-top-color:var(--colors-success700);border-right-color:var(--colors-success700);border-bottom-color:var(--colors-success700);border-left-color:var(--colors-success700);}  :where([data-theme-id~="dark"])  [data-style~="fzvzfk-1gpkda4"] {background-color:undefined;border-top-color:var(--colors-info700);border-right-color:var(--colors-info700);border-bottom-color:var(--colors-info700);border-left-color:var(--colors-info700);}  :where([data-theme-id~="dark"])  [data-style~="fzvzfk-8yrfzu"] {background-color:undefined;border-top-color:var(--colors-secondary700);border-right-color:var(--colors-secondary700);border-bottom-color:var(--colors-secondary700);border-left-color:var(--colors-secondary700);}  :where([data-theme-id~="dark"])  [data-style~="fzvzfk-1l6m0cj"] {background-color:rgba(0,0,0,1.00);}}</style><style id="zfbyos">@media screen { [data-style~="zfbyos-yb68qu"] {gap:var(--space-1);} [data-style~="zfbyos-1syw33h"] {gap:var(--space-2);} [data-style~="zfbyos-8ntp5o"] {gap:var(--space-3);} [data-style~="zfbyos-ijvfze"] {gap:var(--space-4);} [data-style~="zfbyos-zyzq74"] {gap:var(--space-5);} [data-style~="zfbyos-14pi3rb"] {gap:var(--space-6);} [data-style~="zfbyos-3ixkyw"] {gap:var(--space-7);} [data-style~="zfbyos-18trngq"] {gap:var(--space-8);} [data-style~="zfbyos-9qu1uq"] {flex-direction:row-reverse;}}</style><style id="1uknxhn">@media screen { [data-style~="1uknxhn-yb68qu"] {gap:var(--space-1);} [data-style~="1uknxhn-1syw33h"] {gap:var(--space-2);} [data-style~="1uknxhn-8ntp5o"] {gap:var(--space-3);} [data-style~="1uknxhn-ijvfze"] {gap:var(--space-4);} [data-style~="1uknxhn-zyzq74"] {gap:var(--space-5);} [data-style~="1uknxhn-14pi3rb"] {gap:var(--space-6);} [data-style~="1uknxhn-3ixkyw"] {gap:var(--space-7);} [data-style~="1uknxhn-18trngq"] {gap:var(--space-8);} [data-style~="1uknxhn-lcczca"] {flex-direction:column-reverse;}}</style><style id="1eiduzs">@media screen { [data-style~="1eiduzs-1anm15z"] {;} [data-style~="1eiduzs-1327alo"] {font-weight:var(--fontWeights-bold);} [data-style~="1eiduzs-mphsi2"] {text-decoration-line:underline;-webkit-text-decoration-line:underline;} [data-style~="1eiduzs-1vph4o2"] {text-decoration-line:line-through;-webkit-text-decoration-line:line-through;} [data-style~="1eiduzs-1j3q49o"] {font-size:var(--fontSizes-xs);line-height:var(--lineHeights-xs);} [data-style~="1eiduzs-c4smfm"] {font-style:italic;} [data-style~="1eiduzs-1mn6hal"] {background-color:undefined;} [data-style~="1eiduzs-1kzfeew"] {font-size:var(--fontSizes-2xs);line-height:var(--lineHeights-2xs);} [data-style~="1eiduzs-yts9f4"] {font-size:var(--fontSizes-xs);line-height:var(--lineHeights-sm);} [data-style~="1eiduzs-15drc42"] {font-size:var(--fontSizes-sm);line-height:var(--lineHeights-sm);} [data-style~="1eiduzs-thv7b5"] {font-size:var(--fontSizes-md);} [data-style~="1eiduzs-1sghhzw"] {font-size:var(--fontSizes-lg);line-height:var(--lineHeights-xl);} [data-style~="1eiduzs-76jj8q"] {font-size:var(--fontSizes-xl);line-height:var(--lineHeights-xl);} [data-style~="1eiduzs-14pal3j"] {font-size:var(--fontSizes-2xl);line-height:var(--lineHeights-2xl);} [data-style~="1eiduzs-1ntzpxt"] {font-size:var(--fontSizes-3xl);line-height:var(--lineHeights-3xl);} [data-style~="1eiduzs-1ja8e7n"] {font-size:var(--fontSizes-4xl);line-height:var(--lineHeights-4xl);} [data-style~="1eiduzs-xjt0kg"] {font-size:var(--fontSizes-5xl);line-height:var(--lineHeights-6xl);} [data-style~="1eiduzs-1j6r3ch"] {font-size:var(--fontSizes-6xl);line-height:var(--lineHeights-7xl);}}</style><style id="1rzpkts">@media screen { [data-style~="1rzpkts-1jau6n0"] {;} [data-style~="1rzpkts-t7lpnl"] {;} [data-style~="1rzpkts-1i4vteb"] {;} [data-style~="1rzpkts-8hn0wb"] {;} [data-style~="1rzpkts-1usme81"] {;}}</style></div><div id="gs-injected-composed-variant"></div><div id="gs-injected-boot-variant-state"></div><div id="gs-injected-extended-variant-state"></div><div id="gs-injected-composed-variant-state"></div><div id="gs-injected-boot-descendant-variant"></div><div id="gs-injected-extended-descendant-variant"><style id="fzvzfk">@media screen { [data-style~="fzvzfk-178l9sx"] {color:var(--colors-error500);} [data-style~="fzvzfk-1fufu0j"] {color:var(--colors-warning500);} [data-style~="fzvzfk-1nwoyue"] {color:var(--colors-success500);} [data-style~="fzvzfk-ceqk36"] {color:var(--colors-info500);} [data-style~="fzvzfk-1iwv80"] {color:var(--colors-secondary600);}  :where([data-theme-id~="dark"])  [data-style~="fzvzfk-vxtpjv"] {color:var(--colors-error500);}  :where([data-theme-id~="dark"])  [data-style~="fzvzfk-93dbtc"] {color:var(--colors-warning500);}  :where([data-theme-id~="dark"])  [data-style~="fzvzfk-dh4h80"] {color:var(--colors-warning500);}  :where([data-theme-id~="dark"])  [data-style~="fzvzfk-3188in"] {color:var(--colors-info500);}  :where([data-theme-id~="dark"])  [data-style~="fzvzfk-q4cwg4"] {color:var(--colors-secondary400);}}</style><style id="1rzpkts">@media screen { [data-style~="1rzpkts-1b0o9iw"] {width:60%;max-width:360px;} [data-style~="1rzpkts-1d8nkwy"] {width:70%;max-width:420px;} [data-style~="1rzpkts-tftw0u"] {width:80%;max-width:510px;} [data-style~="1rzpkts-c8n7ee"] {width:90%;max-width:640px;} [data-style~="1rzpkts-1pgaowh"] {width:100%;}}</style></div><div id="gs-injected-composed-descendant-variant"></div><div id="gs-injected-boot-descendant-variant-state"></div><div id="gs-injected-extended-descendant-variant-state"></div><div id="gs-injected-composed-descendant-variant-state"></div><div id="gs-injected-inline-descendant-base"></div><div id="gs-injected-passing-base"></div><div id="gs-injected-inline-variant"></div><div id="gs-injected-inline-base"><style id="80ltjt">@media screen {.gs [data-style~="80ltjt-t51pf3"] {border-bottom-width:1px;border-left-width:1px;border-right-width:1px;border-top-width:1px;border-top-left-radius:var(--radii-md);border-top-right-radius:var(--radii-md);border-bottom-left-radius:var(--radii-md);border-bottom-right-radius:var(--radii-md);background-color:rgba(255,255,255,1.00);border-top-color:var(--colors-borderLight200);border-right-color:var(--colors-borderLight200);border-bottom-color:var(--colors-borderLight200);border-left-color:var(--colors-borderLight200);}}</style><style id="h2wrkc">@media screen {.gs [data-style~="h2wrkc-ix0zhl"] {align-items:center;width:100%;}}</style><style id="ie09ta">@media screen {.gs [data-style~="ie09ta-pi7rz6"] {margin-top:var(--space-1);}}</style><style id="yh843i">@media screen {.gs [data-style~="yh843i-16fqqpy"] {flex:1;}}</style><style id="1ezho7g">@media screen {.gs [data-style~="1ezho7g-vokg8m"] {color:var(--colors-textLight900);font-weight:var(--fontWeights-bold);font-size:var(--fontSizes-sm);}}</style><style id="10ny7tn">@media screen {.gs [data-style~="10ny7tn-v7n1j5"] {color:var(--colors-textLight600);font-size:var(--fontSizes-xs);}}</style></div><div id="gs-injected-inline-base-state"></div></div><style id="ReanimatedPredefinedWebAnimationsStyle"></style><style id="ReanimatedCustomWebAnimationsStyle"></style><style id="expo-generated-fonts">@font-face{font-family:"material-community";src:url("/assets/node_modules/@expo/vector-icons/build/vendor/react-native-vector-icons/Fonts/MaterialCommunityIcons.6e435534bd35da5fef04168860a9b8fa.ttf");font-display:auto}</style><style id="ReanimatedCSSStyleTag"></style><style id="pf-login-css">
+@font-face{font-family:'Space Grotesk';font-style:normal;font-weight:300 700;font-display:swap;src:url('/fonts/space-grotesk-latin-ext.woff2') format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}
+@font-face{font-family:'Space Grotesk';font-style:normal;font-weight:300 700;font-display:swap;src:url('/fonts/space-grotesk-latin.woff2') format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}
+@font-face{font-family:'IBM Plex Mono';font-style:normal;font-weight:400;font-display:swap;src:url('/fonts/ibm-plex-mono-latin-ext.woff2') format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}
+@font-face{font-family:'IBM Plex Mono';font-style:normal;font-weight:400;font-display:swap;src:url('/fonts/ibm-plex-mono-latin.woff2') format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}
+/* Uygulamanın global CSS'i (styles/web-only.css) her elemana
+   evrensel bir kuralla DM Sans basıyor; kalıtım kırıldığı için giriş
+   ekranının yazı tipini kendi kapsamında yeniden bağlıyoruz. */
+.pf-login, .pf-login *{font-family:'Space Grotesk', -apple-system, BlinkMacSystemFont, sans-serif;}
+.pf-login .pf-mono, .pf-login .pf-mono *{font-family:'IBM Plex Mono', ui-monospace, SFMono-Regular, monospace;}
+@keyframes pfPulse{0%,100%{opacity:1;transform:scale(1);}50%{opacity:.35;transform:scale(.7);}}
+@keyframes pfFadeUp{from{opacity:0;transform:translateY(10px);}to{opacity:1;transform:translateY(0);}}
+.pf-login input::placeholder{color:#9aa0a6;opacity:1;}
+.pf-login input:-webkit-autofill,
+.pf-login input:-webkit-autofill:hover,
+.pf-login input:-webkit-autofill:focus{-webkit-box-shadow:0 0 0 1000px #1f2226 inset !important;-webkit-text-fill-color:#f4f3ef !important;caret-color:#f4f3ef;transition:background-color 9999s ease-out;}
+</style><style id="__board_v36_anims__">
+/* v36 mockup birebir keyframes — topbar-drift, progress-shimmer, ticker-pulse */
+
+@keyframes topbar-drift {
+  0%, 100% { background-position: 0% 0%, 100% 100%, 0% 0%; }
+  50%      { background-position: 30% 20%, 70% 80%, 0% 0%; }
+}
+
+@keyframes progress-shimmer {
+  0%, 100% { background-position: 0% 0%; }
+  50%      { background-position: 100% 0%; }
+}
+
+@keyframes ticker-pulse {
+  0%   { box-shadow: 0 0 0 0 rgba(99,102,241,.6); }
+  70%  { box-shadow: 0 0 0 10px rgba(99,102,241,0); }
+  100% { box-shadow: 0 0 0 0 rgba(99,102,241,0); }
+}
+
+@keyframes brand-pulse {
+  /* HTML mockup birebir (2-katman: spread halka + blur glow) */
+  0%, 100% { box-shadow: 0 0 0 2px rgba(52,211,153,.18), 0 0 14px rgba(52,211,153,.55); }
+  50%      { box-shadow: 0 0 0 5px rgba(52,211,153,.06), 0 0 22px rgba(52,211,153,.7); }
+}
+
+@keyframes heartbeat {
+  0%   { box-shadow: 0 0 0 0 rgba(52,211,153,.55); }
+  60%  { box-shadow: 0 0 0 8px rgba(52,211,153,0); }
+  100% { box-shadow: 0 0 0 0 rgba(52,211,153,0); }
+}
+
+@keyframes badge-pulse {
+  0%   { transform: scale(1); }
+  35%  { transform: scale(1.18); }
+  70%  { transform: scale(0.96); }
+  100% { transform: scale(1); }
+}
+
+/* v36 mockup: data-class selector ile animasyon uygulama (RNW style.animation
+   invalid — burada CSS class olarak uygulanır). */
+[data-class~="topbar"] {
+  animation: topbar-drift 18s ease-in-out infinite;
+}
+[data-class~="tb-brand-dot"] {
+  animation: brand-pulse 2s ease-in-out infinite;
+}
+[data-class~="live-ticker-pulse"] {
+  animation: ticker-pulse 1.8s ease-out infinite;
+}
+[data-class~="sp-tezgah-pulse"] {
+  animation: ticker-pulse 2s ease-out infinite;
+}
+[data-class~="topbar-progress-fill"] {
+  background-size: 200% 100%;
+  animation: progress-shimmer 3s ease-in-out infinite;
+  transition: width .5s cubic-bezier(.22,.61,.36,1);
+}
+
+/* v36 mockup .card:hover — native CSS hover (Pressable mouseEnter state'i
+   Animated.View transform'unu ezdiği için inline transform yerine CSS). */
+[data-class~="card"] {
+  transition: transform .25s cubic-bezier(.22,1,.36,1),
+              box-shadow .25s cubic-bezier(.22,1,.36,1),
+              border-color .25s cubic-bezier(.22,1,.36,1);
+}
+[data-class~="card"]:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(15,23,42,.08), 0 2px 4px rgba(15,23,42,.04);
+  border-color: #c7d2fe;
+}
+[data-class~="card"][data-class~="baglayici"]:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 0 0 1px rgba(139,92,246,.25), 0 6px 18px rgba(139,92,246,.18);
+}
+
+/* v36 mockup .modal slideUp: translateY 12 + scale .96 → 1, 350ms */
+@keyframes slide-up {
+  0%   { transform: translateY(12px) scale(.96); opacity: 0; }
+  100% { transform: translateY(0) scale(1);     opacity: 1; }
+}
+[data-class~="modal"] {
+  animation: slide-up .35s cubic-bezier(.22,1,.36,1);
+}
+[data-class~="board-toast"] {
+  animation: slide-up .25s cubic-bezier(.22,1,.36,1);
+}
+/* Kalite kapsamı rozeti: eksik varsa nabız (RNW style.animation geçersiz → class) */
+[data-class~="kalite-pulse"] {
+  animation: ticker-pulse 2.2s ease-out infinite;
+}
+/* Backdrop fade-in */
+@keyframes fade-in {
+  from { opacity: 0; } to { opacity: 1; }
+}
+[data-class~="modal-backdrop"] {
+  animation: fade-in .25s cubic-bezier(.22,1,.36,1);
+}
+
+/* v36 mockup body.is-dragging: boş col-section placeholder'ları görünür yap
+   (renderSection zaten drag yokken null döndürüyor — bu sadece güvenlik). */
+body.is-dragging [data-class~="col-section"] {
+  display: flex;
+}
+
+/* v36 mockup .card.dragging-source: kaynak kart drag sırasında yumuşatılır.
+   (Reanimated zaten opacity .5 + rotate -1.5deg uygular; CSS ek katman.) */
+body.is-dragging [data-class~="card"][data-dragging="true"] {
+  opacity: .28;
+  pointer-events: none;
+}
+
+/* v36 mockup TOPBAR UNIQUE — kullanıcının istediği "topbar benzersizlikleri" */
+
+/* .tb-stat default → hover: bg .07 + border .10 transition */
+[data-class~="tb-stat"] {
+  transition: background-color .2s ease, border-color .2s ease, transform .2s ease, box-shadow .2s ease;
+}
+[data-class~="tb-stat"]:hover {
+  background-color: rgba(255,255,255,.07);
+  border-color: rgba(255,255,255,.10);
+}
+
+/* .tb-stat-hammadde (clickable) → translateY + violet glow */
+[data-class~="tb-stat-hammadde"] {
+  position: relative;
+}
+[data-class~="tb-stat-hammadde"]:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 6px 16px rgba(99,102,241,.18);
+}
+/* "↗" arrow indicator (clickable stat) */
+[data-class~="tb-stat-hammadde"]::after {
+  content: '↗';
+  position: absolute;
+  top: 6px;
+  right: 8px;
+  font-size: 9px;
+  font-weight: 700;
+  color: rgba(199,210,254,.5);
+  opacity: 0;
+  transition: opacity .2s ease;
+}
+[data-class~="tb-stat-hammadde"]:hover::after {
+  opacity: 1;
+}
+
+/* .tb-msg-btn icon opacity .78 → 1 hover */
+[data-class~="tb-msg-group"] [role="button"] {
+  transition: background-color .2s ease;
+}
+[data-class~="tb-msg-group"] [role="button"] svg {
+  opacity: .78;
+  transition: opacity .2s ease;
+}
+[data-class~="tb-msg-group"] [role="button"]:hover svg {
+  opacity: 1;
+}
+
+/* .tb-id-detay-btn / .tb-id-switcher-btn: subtle hover bg */
+[data-class~="tb-id-wrap"] [role="button"]:hover {
+  background-color: rgba(255,255,255,.05);
+}
+
+/* v36 mockup parti vurgu — outline-color pulse (highlightedPartiId aktifken).
+   Renkler kart üzerinde inline CSS var ile verilir (--vurgu-color / --vurgu-glow);
+   inline box-shadow halka her durumda fallback olarak kalır. */
+@keyframes parti-vurgu-pulse {
+  0%, 100% { outline-color: var(--vurgu-color); }
+  50%      { outline-color: var(--vurgu-glow); }
+}
+[data-class~="card"][data-vurgu="true"] {
+  outline: 2px solid var(--vurgu-color);
+  outline-offset: 2px;
+  animation: parti-vurgu-pulse 1.8s ease-in-out infinite;
+}
+
+/* v36 mockup .col-kalite-rozet.notok — kırmızı pulse halka */
+@keyframes kalite-notok-pulse {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(244,63,94,.25); }
+  50%      { box-shadow: 0 0 0 5px rgba(244,63,94,.06); }
+}
+[data-class~="col-kalite-rozet"][data-class~="notok"] {
+  animation: kalite-notok-pulse 2.2s ease-in-out infinite;
+}
+
+/* Üretim Holleri — PLANLAMA ACİLİYETİ olan iş emri satırı.
+   ⚠ NEDEN box-shadow, neden react-native Animated DEĞİL:
+   1) ws.row (WorkOrderRow) overflow:'hidden' taşıyor → kalite ekranındaki
+      negatif inset'li çerçeve BURADA KIRPILIR. box-shadow kutunun dışına
+      çizildiği için kırpılmaz.
+   2) Hol listeleri sanallaştırılmamış düz .map() (60+ satır olabiliyor);
+      satır başına JS sürücülü Animated.loop montajı pahalıdır, CSS keyframe
+      bedavadır.
+   3) Bu dosyanın altındaki prefers-reduced-motion kapatma anahtarını
+      kendiliğinden miras alır (WCAG 2.3.3) — Animated bunu ALMAZ.
+   ⚠ BU DOSYA BİR ŞABLON DİZESİ: yorumlara ters tırnak YAZILAMAZ, dizeyi
+      kapatır ve tüm modül sözdizimi bozulur.
+   Hız kalite ekranıyla aynı dili konuşur: 1.24s = orada 620ms×2. */
+@keyframes hb-acil-pulse {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(255,59,48,.55), 0 1px 2px rgba(15,23,42,.04); }
+  50%      { box-shadow: 0 0 0 4px rgba(255,59,48,0),  0 1px 2px rgba(15,23,42,.04); }
+}
+[data-class~="hb-acil"] {
+  animation: hb-acil-pulse 1.24s ease-in-out infinite;
+}
+
+/* ===== Üretim Holleri (hol-secim mockup) — birebir hover/animasyon ===== */
+/* Hol kartı hover oku (.hall-arrow → hover'da belirir) */
+[data-class~="hall-arrow"] {
+  opacity: 0;
+  transform: translateX(-6px);
+  transition: opacity .25s cubic-bezier(.22,1,.36,1), transform .25s cubic-bezier(.34,1.56,.64,1);
+}
+[data-class~="card"]:hover [data-class~="hall-arrow"] {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+/* ENG Live butonu — canlı nokta pulse (el-ping) + ok hover + shine sweep */
+@keyframes el-ping {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(255,255,255,.6); }
+  50%      { box-shadow: 0 0 0 5px rgba(255,255,255,0); }
+}
+[data-class~="el-dot"] {
+  animation: el-ping 1.8s ease-in-out infinite;
+}
+[data-class~="el-arrow"] {
+  transition: transform .25s cubic-bezier(.34,1.56,.64,1);
+}
+[data-class~="englive-btn"] > * {
+  position: relative;
+  z-index: 1;
+}
+[data-class~="englive-btn"]:hover [data-class~="el-arrow"] {
+  transform: translateX(3px);
+}
+[data-class~="englive-btn"]::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -70%;
+  width: 45%;
+  height: 100%;
+  background: linear-gradient(120deg, transparent, rgba(255,255,255,.5), transparent);
+  transform: skewX(-20deg);
+  pointer-events: none;
+  z-index: 0;
+}
+[data-class~="englive-btn"]:hover::after {
+  animation: el-shine .8s cubic-bezier(.22,1,.36,1);
+}
+@keyframes el-shine {
+  from { left: -70%; }
+  to   { left: 140%; }
+}
+
+/* Üretim Holleri sahne geçişleri (mockup .stage.enter / .enter-back) */
+@keyframes hb-stage-in {
+  from { opacity: 0; transform: translateX(24px); }
+  to   { opacity: 1; transform: translateX(0); }
+}
+@keyframes hb-stage-in-back {
+  from { opacity: 0; transform: translateX(-24px); }
+  to   { opacity: 1; transform: translateX(0); }
+}
+[data-class~="stage-enter"] {
+  animation: hb-stage-in .25s cubic-bezier(.22,1,.36,1);
+}
+[data-class~="stage-enter-back"] {
+  animation: hb-stage-in-back .25s cubic-bezier(.22,1,.36,1);
+}
+
+/* Hol kartı klavye odak halkası (mockup .hall-card:focus-visible) — hol'e özel */
+[data-class~="hb-card"]:focus-visible {
+  outline: 2px solid #6366f1;
+  outline-offset: 2px;
+}
+/* Touch/no-hover cihaz: hover lift/ok nötrlenir, yerine basma geri-bildirimi
+   (mockup @media(hover:none): .hall-card:hover{transform:none}, hall-arrow gizli, :active scale .99) */
+@media (hover: none) {
+  [data-class~="card"]:hover {
+    transform: none;
+  }
+  [data-class~="card"]:hover [data-class~="hall-arrow"] {
+    opacity: 0;
+    transform: translateX(-6px);
+  }
+  [data-class~="hb-card"]:active {
+    transform: scale(.99);
+    box-shadow: 0 1px 3px rgba(15,23,42,.06), 0 1px 2px rgba(15,23,42,.04);
+    border-color: #c7d2fe;
+  }
+}
+
+/* İş emri başlığı klavye odak halkası (mockup .wo-head:focus-visible) */
+[data-class~="hb-wo-head"]:focus-visible {
+  outline: 2px solid #6366f1;
+  outline-offset: -2px;
+  border-radius: 12px;
+}
+
+/* ── Üretim Holleri: misafir (farklı holden gelen) iş emri satırı ──
+   Hol'e özel data-class'lar; board'u ETKİLEMEZ.
+   Bu kural yukarıdaki "card":hover'dan SONRA geldiği için onun indigo
+   kenarını ezer (mockup .wo-row.misafir:hover → violet kenar). */
+[data-class~="hb-mis-row"]:hover {
+  border-color: #8b5cf6;
+  box-shadow: 0 4px 12px rgba(15,23,42,.08), 0 2px 4px rgba(15,23,42,.04);
+}
+/* "Farklı holden gelen işler" başlığı (mockup .mis-head) */
+[data-class~="hb-mis-head"] {
+  transition: background .15s;
+}
+[data-class~="hb-mis-head"]:hover {
+  background: #f5f3ff;
+}
+[data-class~="hb-mis-head"]:focus-visible {
+  outline: 2px solid #6366f1;
+  outline-offset: 2px;
+}
+/* Misafir blok chevron — yumuşak rotate (mockup .mis-chev) */
+[data-class~="hb-mis-chev"] {
+  transition: transform .25s cubic-bezier(.22,1,.36,1);
+}
+
+/* ENG Live buton: hover lift + active basma + focus halkası (mockup .englive-btn) */
+[data-class~="englive-btn"] {
+  transition: transform .25s cubic-bezier(.34,1.56,.64,1), box-shadow .25s cubic-bezier(.22,1,.36,1);
+}
+[data-class~="englive-btn"]:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 8px 24px rgba(99,102,241,.35), inset 0 1px 0 rgba(255,255,255,.35);
+}
+[data-class~="englive-btn"]:active {
+  transform: translateY(0) scale(.97);
+}
+[data-class~="englive-btn"]:focus-visible {
+  outline: 2px solid #6366f1;
+  outline-offset: 2px;
+}
+
+/* Chevron yumuşak rotate geçişi (mockup .wo-chev transition) */
+[data-class~="hb-chev"] {
+  transition: transform .25s cubic-bezier(.22,1,.36,1);
+}
+
+/* İlerleme barı dolum geçişi (mockup .progress-fill: width .4s ease-out-quart) — hol'e özel */
+[data-class~="hb-progress-fill"] {
+  background-size: 200% 100%;
+  animation: progress-shimmer 3s ease-in-out infinite;
+  transition: width .4s cubic-bezier(.22,1,.36,1);
+}
+
+/* Hol topbar marka noktası ping (mockup .tb-brand .pulse → tek katman) */
+@keyframes hb-brand-pulse {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(52,211,153,.5); }
+  50%      { box-shadow: 0 0 0 6px rgba(52,211,153,0); }
+}
+[data-class~="hb-brand-dot"] {
+  animation: hb-brand-pulse 2.4s ease-in-out infinite;
+}
+
+/* Erişilebilirlik: kullanıcı azaltılmış hareket isterse tüm animasyonları kapat
+   (mockup @media(prefers-reduced-motion:reduce){*{animation:none}}). WCAG 2.3.3. */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation: none !important;
+  }
+  [data-class~="stage-enter"],
+  [data-class~="stage-enter-back"] {
+    animation: none !important;
+  }
+}
+</style><style id="__board_v36_fonts__">
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap');
+body, html { font-family: 'Inter', -apple-system, system-ui, sans-serif; }
+</style></head>
+
+  <body data-theme-id="light">
+    <!-- Use static rendering with Expo Router to support running without JavaScript. -->
+    <noscript>
+      You need to enable JavaScript to run this app.
+    </noscript>
+    <!-- The root element for your Expo app. -->
+    <div id="root"><div class="css-g5y9jx" style="flex: 1 1 0%;"><div class="css-g5y9jx r-13awgt0"><div class="css-g5y9jx r-13awgt0"><div class="css-g5y9jx r-13awgt0 r-12vffkv"><div class="css-g5y9jx r-1fvujvx r-13awgt0 r-18u37iz r-1udh08x r-bnwqim"><div class="css-g5y9jx" style="background-color: rgb(255, 255, 255); border-right-width: 1px; border-right-color: rgb(240, 240, 245); flex-shrink: 0; height: 100%; z-index: 60; overflow: hidden; width: 220px; transition-property: width; transition-duration: 0.24s; transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);"><div class="css-g5y9jx r-13awgt0" style="width: 220px;"><div class="css-g5y9jx r-1awozwy r-wyxl0u r-qklmqi r-18u37iz r-1q142lx r-uaa2di r-10gryf7 r-3pj75a"><div tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-1dzdj1l r-13awgt0 r-18u37iz r-uaa2di r-ytbthy"><div class="css-g5y9jx r-1awozwy r-1niwhzg r-t23y2h r-h0d30l r-1777fci r-1iww7jx"><svg width="28" height="28" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" stroke="#0071e3" stroke-width="2.5"></circle><path d="M8 12L11 15L16 10" stroke="#0071e3" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"></path></svg></div><div dir="auto" class="css-146c3p1 r-1ui81sj r-nzc9jp r-1inkyih r-b88u0q r-12sm5po">ENG Flow</div></div><div tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-14lw9ot r-1lzagxa r-1xfd6ze r-rs99b7 r-h0d30l r-1777fci r-1iww7jx"><div dir="auto" class="css-146c3p1 r-lrvibr" style="font-size: 16px; color: rgb(110, 110, 115); font-family: material-community; font-weight: normal; font-style: normal;">󰅁</div></div></div><div class="css-g5y9jx r-150rngu r-eqz5dr r-16y2uox r-1wbh5a2 r-11yh6sk r-1rnoaur r-agouwx r-13awgt0 r-2eszeu"><div class="css-g5y9jx r-bztko3 r-11f147o r-is05cd"><div class="css-g5y9jx r-f1odvy r-bztko3"><div tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-1xfd6ze r-18u37iz r-uaa2di r-1nrc83j r-1s5swlz r-3o4zer r-bnwqim r-15zivkp"><div dir="auto" class="css-146c3p1 r-q4m81j r-12ym1je r-lrvibr" style="font-size: 18px; color: rgb(110, 110, 115); font-family: material-community; font-weight: normal; font-style: normal;">󰨝</div><div dir="auto" class="css-146c3p1 r-dnmrzs r-1udh08x r-1udbk01 r-3s2u2q r-1iln25a r-wj0rgd r-13awgt0 r-nzc9jp r-n6v787 r-majxgm">Dashboard</div></div></div><div class="css-g5y9jx r-1td86yu r-109y4c4 r-ws14 r-jusfrs"></div><div class="css-g5y9jx r-f1odvy r-bztko3"><div dir="auto" class="css-146c3p1 r-1eoo425 r-nzc9jp r-10x49cs r-b88u0q r-1smd7e2 r-vuvdlw r-3o4zer">ÜRETİM</div><div tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-1xfd6ze r-18u37iz r-uaa2di r-zl2h9q r-1nrc83j r-1s5swlz r-3o4zer r-bnwqim r-1yp23be"><div dir="auto" class="css-146c3p1 r-q4m81j r-12ym1je r-lrvibr" style="font-size: 18px; color: rgb(0, 113, 227); font-family: material-community; font-weight: normal; font-style: normal;">󰧮</div><div dir="auto" class="css-146c3p1 r-dnmrzs r-1udh08x r-1udbk01 r-3s2u2q r-1iln25a r-13awgt0 r-nzc9jp r-n6v787 r-1mei8pz r-1kfrs79">Siparişler</div><div dir="auto" class="css-146c3p1 r-1eoo425 r-nzc9jp r-1gkfh8e r-1kfrs79 r-1jj8364">237</div></div><div tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-1xfd6ze r-18u37iz r-uaa2di r-zl2h9q r-1nrc83j r-1s5swlz r-3o4zer r-bnwqim"><div dir="auto" class="css-146c3p1 r-q4m81j r-12ym1je r-lrvibr" style="font-size: 18px; color: rgb(110, 110, 115); font-family: material-community; font-weight: normal; font-style: normal;">󰺓</div><div dir="auto" class="css-146c3p1 r-dnmrzs r-1udh08x r-1udbk01 r-3s2u2q r-1iln25a r-wj0rgd r-13awgt0 r-nzc9jp r-n6v787 r-majxgm">Sipariş Takip</div></div><div tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-1xfd6ze r-18u37iz r-uaa2di r-zl2h9q r-1nrc83j r-1s5swlz r-3o4zer r-bnwqim"><div dir="auto" class="css-146c3p1 r-q4m81j r-12ym1je r-lrvibr" style="font-size: 18px; color: rgb(110, 110, 115); font-family: material-community; font-weight: normal; font-style: normal;">󰓱</div><div dir="auto" class="css-146c3p1 r-dnmrzs r-1udh08x r-1udbk01 r-3s2u2q r-1iln25a r-wj0rgd r-13awgt0 r-nzc9jp r-n6v787 r-majxgm">Sipariş Tabloları</div></div><div tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-1xfd6ze r-18u37iz r-uaa2di r-zl2h9q r-1nrc83j r-1s5swlz r-3o4zer r-bnwqim"><div dir="auto" class="css-146c3p1 r-q4m81j r-12ym1je r-lrvibr" style="font-size: 18px; color: rgb(110, 110, 115); font-family: material-community; font-weight: normal; font-style: normal;">󱄗</div><div dir="auto" class="css-146c3p1 r-dnmrzs r-1udh08x r-1udbk01 r-3s2u2q r-1iln25a r-wj0rgd r-13awgt0 r-nzc9jp r-n6v787 r-majxgm">İş Planlama</div></div><div tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-1xfd6ze r-18u37iz r-uaa2di r-zl2h9q r-1nrc83j r-1s5swlz r-3o4zer r-bnwqim"><div dir="auto" class="css-146c3p1 r-q4m81j r-12ym1je r-lrvibr" style="font-size: 18px; color: rgb(110, 110, 115); font-family: material-community; font-weight: normal; font-style: normal;">󱁜</div><div dir="auto" class="css-146c3p1 r-dnmrzs r-1udh08x r-1udbk01 r-3s2u2q r-1iln25a r-wj0rgd r-13awgt0 r-nzc9jp r-n6v787 r-majxgm">Operasyonlar</div></div><div tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-1xfd6ze r-18u37iz r-uaa2di r-zl2h9q r-1nrc83j r-1s5swlz r-3o4zer r-bnwqim"><div dir="auto" class="css-146c3p1 r-q4m81j r-12ym1je r-lrvibr" style="font-size: 18px; color: rgb(110, 110, 115); font-family: material-community; font-weight: normal; font-style: normal;">󰉕</div><div dir="auto" class="css-146c3p1 r-dnmrzs r-1udh08x r-1udbk01 r-3s2u2q r-1iln25a r-wj0rgd r-13awgt0 r-nzc9jp r-n6v787 r-majxgm">Dosya Yönetimi</div></div><div tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-1xfd6ze r-18u37iz r-uaa2di r-zl2h9q r-1nrc83j r-1s5swlz r-3o4zer r-bnwqim"><div dir="auto" class="css-146c3p1 r-q4m81j r-12ym1je r-lrvibr" style="font-size: 18px; color: rgb(110, 110, 115); font-family: material-community; font-weight: normal; font-style: normal;">󰨇</div><div dir="auto" class="css-146c3p1 r-dnmrzs r-1udh08x r-1udbk01 r-3s2u2q r-1iln25a r-wj0rgd r-13awgt0 r-nzc9jp r-n6v787 r-majxgm">Tezgahlar</div></div><div tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-1xfd6ze r-18u37iz r-uaa2di r-zl2h9q r-1nrc83j r-1s5swlz r-3o4zer r-bnwqim"><div dir="auto" class="css-146c3p1 r-q4m81j r-12ym1je r-lrvibr" style="font-size: 18px; color: rgb(110, 110, 115); font-family: material-community; font-weight: normal; font-style: normal;">󱣺</div><div dir="auto" class="css-146c3p1 r-dnmrzs r-1udh08x r-1udbk01 r-3s2u2q r-1iln25a r-wj0rgd r-13awgt0 r-nzc9jp r-n6v787 r-majxgm">Tezgah Logları</div></div><div tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-1xfd6ze r-18u37iz r-uaa2di r-zl2h9q r-1nrc83j r-1s5swlz r-3o4zer r-bnwqim"><div dir="auto" class="css-146c3p1 r-q4m81j r-12ym1je r-lrvibr" style="font-size: 18px; color: rgb(110, 110, 115); font-family: material-community; font-weight: normal; font-style: normal;">󰾁</div><div dir="auto" class="css-146c3p1 r-dnmrzs r-1udh08x r-1udbk01 r-3s2u2q r-1iln25a r-wj0rgd r-13awgt0 r-nzc9jp r-n6v787 r-majxgm">Üretim Holleri</div></div><div tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-1xfd6ze r-18u37iz r-uaa2di r-zl2h9q r-1nrc83j r-1s5swlz r-3o4zer r-bnwqim"><div dir="auto" class="css-146c3p1 r-q4m81j r-12ym1je r-lrvibr" style="font-size: 18px; color: rgb(110, 110, 115); font-family: material-community; font-weight: normal; font-style: normal;">󱥊</div><div dir="auto" class="css-146c3p1 r-dnmrzs r-1udh08x r-1udbk01 r-3s2u2q r-1iln25a r-wj0rgd r-13awgt0 r-nzc9jp r-n6v787 r-majxgm">Üst Yükleniciler</div></div><div tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-1xfd6ze r-18u37iz r-uaa2di r-zl2h9q r-1nrc83j r-1s5swlz r-3o4zer r-bnwqim"><div dir="auto" class="css-146c3p1 r-q4m81j r-12ym1je r-lrvibr" style="font-size: 18px; color: rgb(110, 110, 115); font-family: material-community; font-weight: normal; font-style: normal;">󱊛</div><div dir="auto" class="css-146c3p1 r-dnmrzs r-1udh08x r-1udbk01 r-3s2u2q r-1iln25a r-wj0rgd r-13awgt0 r-nzc9jp r-n6v787 r-majxgm">Alt Yükleniciler</div></div><div class="css-g5y9jx r-1td86yu r-109y4c4 r-ws14 r-jusfrs"></div></div><div class="css-g5y9jx r-f1odvy r-bztko3"><div dir="auto" class="css-146c3p1 r-1eoo425 r-nzc9jp r-10x49cs r-b88u0q r-1smd7e2 r-vuvdlw r-3o4zer">KAYNAKLAR</div><div tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-1xfd6ze r-18u37iz r-uaa2di r-zl2h9q r-1nrc83j r-1s5swlz r-3o4zer r-bnwqim"><div dir="auto" class="css-146c3p1 r-q4m81j r-12ym1je r-lrvibr" style="font-size: 18px; color: rgb(110, 110, 115); font-family: material-community; font-weight: normal; font-style: normal;">󰭘</div><div dir="auto" class="css-146c3p1 r-dnmrzs r-1udh08x r-1udbk01 r-3s2u2q r-1iln25a r-wj0rgd r-13awgt0 r-nzc9jp r-n6v787 r-majxgm">Personel &amp; Kullanıcılar</div></div><div tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-1xfd6ze r-18u37iz r-uaa2di r-zl2h9q r-1nrc83j r-1s5swlz r-3o4zer r-bnwqim"><div dir="auto" class="css-146c3p1 r-q4m81j r-12ym1je r-lrvibr" style="font-size: 18px; color: rgb(110, 110, 115); font-family: material-community; font-weight: normal; font-style: normal;">󰺀</div><div dir="auto" class="css-146c3p1 r-dnmrzs r-1udh08x r-1udbk01 r-3s2u2q r-1iln25a r-wj0rgd r-13awgt0 r-nzc9jp r-n6v787 r-majxgm">Departmanlar</div></div><div tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-1xfd6ze r-18u37iz r-uaa2di r-zl2h9q r-1nrc83j r-1s5swlz r-3o4zer r-bnwqim"><div dir="auto" class="css-146c3p1 r-q4m81j r-12ym1je r-lrvibr" style="font-size: 18px; color: rgb(110, 110, 115); font-family: material-community; font-weight: normal; font-style: normal;">󰆧</div><div dir="auto" class="css-146c3p1 r-dnmrzs r-1udh08x r-1udbk01 r-3s2u2q r-1iln25a r-wj0rgd r-13awgt0 r-nzc9jp r-n6v787 r-majxgm">Hammadde &amp; Stok</div></div><div class="css-g5y9jx r-1td86yu r-109y4c4 r-ws14 r-jusfrs"></div></div><div class="css-g5y9jx r-f1odvy r-bztko3"><div dir="auto" class="css-146c3p1 r-1eoo425 r-nzc9jp r-10x49cs r-b88u0q r-1smd7e2 r-vuvdlw r-3o4zer">TEDARİK</div><div tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-1xfd6ze r-18u37iz r-uaa2di r-zl2h9q r-1nrc83j r-1s5swlz r-3o4zer r-bnwqim"><div dir="auto" class="css-146c3p1 r-q4m81j r-12ym1je r-lrvibr" style="font-size: 18px; color: rgb(110, 110, 115); font-family: material-community; font-weight: normal; font-style: normal;">󰄑</div><div dir="auto" class="css-146c3p1 r-dnmrzs r-1udh08x r-1udbk01 r-3s2u2q r-1iln25a r-wj0rgd r-13awgt0 r-nzc9jp r-n6v787 r-majxgm">Satın Alma</div><div dir="auto" class="css-146c3p1 r-1eoo425 r-nzc9jp r-1gkfh8e r-1kfrs79 r-1jj8364">101</div></div><div tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-1xfd6ze r-18u37iz r-uaa2di r-zl2h9q r-1nrc83j r-1s5swlz r-3o4zer r-bnwqim"><div dir="auto" class="css-146c3p1 r-q4m81j r-12ym1je r-lrvibr" style="font-size: 18px; color: rgb(110, 110, 115); font-family: material-community; font-weight: normal; font-style: normal;">󱊛</div><div dir="auto" class="css-146c3p1 r-dnmrzs r-1udh08x r-1udbk01 r-3s2u2q r-1iln25a r-wj0rgd r-13awgt0 r-nzc9jp r-n6v787 r-majxgm">Hammadde Tedarikçileri</div></div><div class="css-g5y9jx r-1td86yu r-109y4c4 r-ws14 r-jusfrs"></div></div><div class="css-g5y9jx r-f1odvy r-bztko3"><div dir="auto" class="css-146c3p1 r-1eoo425 r-nzc9jp r-10x49cs r-b88u0q r-1smd7e2 r-vuvdlw r-3o4zer">KALİTE</div><div tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-1xfd6ze r-18u37iz r-uaa2di r-zl2h9q r-1nrc83j r-1s5swlz r-3o4zer r-bnwqim"><div dir="auto" class="css-146c3p1 r-q4m81j r-12ym1je r-lrvibr" style="font-size: 18px; color: rgb(110, 110, 115); font-family: material-community; font-weight: normal; font-style: normal;">󰢨</div><div dir="auto" class="css-146c3p1 r-dnmrzs r-1udh08x r-1udbk01 r-3s2u2q r-1iln25a r-wj0rgd r-13awgt0 r-nzc9jp r-n6v787 r-majxgm">Üretim Kalite Kontrol</div><div dir="auto" class="css-146c3p1 r-1eoo425 r-nzc9jp r-1gkfh8e r-1kfrs79 r-1jj8364">40</div></div><div tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-1xfd6ze r-18u37iz r-uaa2di r-zl2h9q r-1nrc83j r-1s5swlz r-3o4zer r-bnwqim"><div dir="auto" class="css-146c3p1 r-q4m81j r-12ym1je r-lrvibr" style="font-size: 18px; color: rgb(110, 110, 115); font-family: material-community; font-weight: normal; font-style: normal;">󰗡</div><div dir="auto" class="css-146c3p1 r-dnmrzs r-1udh08x r-1udbk01 r-3s2u2q r-1iln25a r-wj0rgd r-13awgt0 r-nzc9jp r-n6v787 r-majxgm">Giriş Kalite Kontrol</div><div dir="auto" class="css-146c3p1 r-1eoo425 r-nzc9jp r-1gkfh8e r-1kfrs79 r-1jj8364">20</div></div><div class="css-g5y9jx r-1td86yu r-109y4c4 r-ws14 r-jusfrs"></div></div><div class="css-g5y9jx r-f1odvy r-bztko3"><div dir="auto" class="css-146c3p1 r-1eoo425 r-nzc9jp r-10x49cs r-b88u0q r-1smd7e2 r-vuvdlw r-3o4zer">SEVKİYAT</div><div tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-1xfd6ze r-18u37iz r-uaa2di r-zl2h9q r-1nrc83j r-1s5swlz r-3o4zer r-bnwqim"><div dir="auto" class="css-146c3p1 r-q4m81j r-12ym1je r-lrvibr" style="font-size: 18px; color: rgb(110, 110, 115); font-family: material-community; font-weight: normal; font-style: normal;">󱊝</div><div dir="auto" class="css-146c3p1 r-dnmrzs r-1udh08x r-1udbk01 r-3s2u2q r-1iln25a r-wj0rgd r-13awgt0 r-nzc9jp r-n6v787 r-majxgm">Sevkiyat</div><div dir="auto" class="css-146c3p1 r-1eoo425 r-nzc9jp r-1gkfh8e r-1kfrs79 r-1jj8364">112</div></div><div class="css-g5y9jx r-1td86yu r-109y4c4 r-ws14 r-jusfrs"></div></div><div class="css-g5y9jx r-f1odvy r-bztko3"><div dir="auto" class="css-146c3p1 r-1eoo425 r-nzc9jp r-10x49cs r-b88u0q r-1smd7e2 r-vuvdlw r-3o4zer">SİSTEM</div><div tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-1xfd6ze r-18u37iz r-uaa2di r-zl2h9q r-1nrc83j r-1s5swlz r-3o4zer r-bnwqim"><div dir="auto" class="css-146c3p1 r-q4m81j r-12ym1je r-lrvibr" style="font-size: 18px; color: rgb(110, 110, 115); font-family: material-community; font-weight: normal; font-style: normal;">󰋚</div><div dir="auto" class="css-146c3p1 r-dnmrzs r-1udh08x r-1udbk01 r-3s2u2q r-1iln25a r-wj0rgd r-13awgt0 r-nzc9jp r-n6v787 r-majxgm">Aktivite Logları</div></div><div tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-1xfd6ze r-18u37iz r-uaa2di r-zl2h9q r-1nrc83j r-1s5swlz r-3o4zer r-bnwqim"><div dir="auto" class="css-146c3p1 r-q4m81j r-12ym1je r-lrvibr" style="font-size: 18px; color: rgb(110, 110, 115); font-family: material-community; font-weight: normal; font-style: normal;">󰢻</div><div dir="auto" class="css-146c3p1 r-dnmrzs r-1udh08x r-1udbk01 r-3s2u2q r-1iln25a r-wj0rgd r-13awgt0 r-nzc9jp r-n6v787 r-majxgm">Operasyon Tanımları</div></div><div class="css-g5y9jx r-1td86yu r-109y4c4 r-ws14 r-jusfrs"></div></div></div></div><div class="css-g5y9jx r-tv996b r-5kkj8d r-1q142lx r-bztko3 r-1mmae3n r-3pj75a r-bnwqim"><div tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-1dzdj1l r-18u37iz r-uaa2di r-tuq35u"><div class="css-g5y9jx r-1awozwy r-2q69j6 r-1867qdf r-1q142lx r-mabqd8 r-1777fci r-1yvhtrz"><div dir="auto" class="css-146c3p1 r-jwli3a r-nzc9jp r-1enofrn r-b88u0q">İE</div></div><div class="css-g5y9jx r-13awgt0 r-bcqeeo"><div dir="auto" class="css-146c3p1 r-dnmrzs r-1udh08x r-1udbk01 r-3s2u2q r-1iln25a r-1ui81sj r-nzc9jp r-1enofrn r-1kfrs79">İlyas Enes Sepetci</div><div dir="auto" class="css-146c3p1 r-dnmrzs r-1udh08x r-1udbk01 r-3s2u2q r-1iln25a r-1eoo425 r-nzc9jp r-10x49cs">test_stajyer</div></div></div></div></div></div><div class="css-g5y9jx r-1fvujvx r-13awgt0 r-1pi2tsx r-bcqeeo"><div class="css-g5y9jx r-1awozwy r-14lw9ot r-wyxl0u r-qklmqi r-18u37iz r-f4gmv6 r-10gryf7 r-ytbthy r-cxgwc0 r-tmojj0"><div class="css-g5y9jx r-1awozwy r-18u37iz r-qtfnoi"><div class="css-g5y9jx r-1awozwy r-18u37iz r-ojf8lh"><div dir="auto" class="css-146c3p1 r-1eoo425 r-nzc9jp r-1enofrn">Sipariş &amp; Üretim</div><div dir="auto" class="css-146c3p1 r-lrvibr" style="font-size: 14px; color: rgb(174, 174, 178); font-family: material-community; font-weight: normal; font-style: normal;">󰅂</div><div dir="auto" class="css-146c3p1 r-1ui81sj r-nzc9jp r-1enofrn r-1kfrs79">Siparişler</div></div></div><div class="css-g5y9jx r-1awozwy r-13awgt0"><div tabindex="0" class="css-g5y9jx r-1i6wzkk r-lrvibr r-1otgn73 r-1awozwy r-1fvujvx r-1lzagxa r-1xfd6ze r-rs99b7 r-1loqt21 r-18u37iz r-1cmwbt1 r-1ces89m r-1yd117h r-3o4zer r-13qz1uu" style="transition-duration: 0s;"><div dir="auto" class="css-146c3p1 r-lrvibr" style="font-size: 20px; color: rgb(156, 163, 175); font-family: material-community; font-weight: normal; font-style: normal;">󰍉</div><div dir="auto" class="css-146c3p1 r-1eoo425 r-13awgt0 r-nzc9jp r-n6v787 r-majxgm">Sipariş, iş emri, tedarikçi, tezgah ara...</div><div class="css-g5y9jx r-1awozwy r-14lw9ot r-kdyh1x r-18u37iz r-9aw3ui r-xjggfu r-is05cd"><div dir="auto" class="css-146c3p1 r-wj0rgd r-nzc9jp r-1gkfh8e r-1kfrs79">⌘</div><div dir="auto" class="css-146c3p1 r-wj0rgd r-nzc9jp r-1gkfh8e r-1kfrs79">K</div></div></div></div><div class="css-g5y9jx r-1awozwy r-18u37iz r-1cmwbt1 r-17s6mgv r-1yab2pn"><div tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-1xfd6ze r-1r8g8re r-1777fci r-bnwqim r-1acpoxo"><div dir="auto" class="css-146c3p1 r-lrvibr" style="font-size: 20px; color: rgb(110, 110, 115); font-family: material-community; font-weight: normal; font-style: normal;">󰇰</div></div><div class="css-g5y9jx r-bnwqim"><div tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-1xfd6ze r-1r8g8re r-1777fci r-bnwqim r-1acpoxo"><div dir="auto" class="css-146c3p1 r-lrvibr" style="font-size: 20px; color: rgb(0, 113, 227); font-family: material-community; font-weight: normal; font-style: normal;">󰅸</div><div class="css-g5y9jx r-7vzf1b r-11mg6pl r-z2wwpe r-d045u9 r-3da1kt r-u8s1d r-13nqf9o r-1677hl4 r-1jg9483"></div></div></div></div></div><div style="display: contents;"><div class="css-g5y9jx r-1fvujvx r-13awgt0 r-1udh08x" style="overflow: hidden auto;"><div class="css-g5y9jx r-1fvujvx r-13awgt0" style="padding: 28px 32px 40px;"><style>
+.pf-modal-shell {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.pf-modal-body {
+  flex: 1;
+  overflow-y: auto;
+  padding: 24px 28px;
+}
+
+.pf-modal-footer {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 8px;
+  padding: 14px 28px;
+  background: #ffffff;
+  border-top: 1px solid #f0f0f5;
+  flex-shrink: 0;
+}
+
+.pf-section {
+  margin-bottom: 24px;
+}
+
+.pf-section-title {
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.7px;
+  color: #aeaeb2;
+  margin-bottom: 12px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.pf-meta-card {
+  background: #ffffff;
+  border: 1px solid #f0f0f5;
+  border-radius: 10px;
+  padding: 16px 18px;
+}
+
+.pf-meta-label {
+  font-size: 10px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+  color: #aeaeb2;
+  margin-bottom: 4px;
+}
+
+.pf-meta-value {
+  font-size: 14px;
+  font-weight: 600;
+  color: #1d1d1f;
+}
+
+.pf-summary-card {
+  background: #fafafc;
+  border: 1px solid #f0f0f5;
+  border-radius: 10px;
+  padding: 16px;
+}
+
+.pf-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 4px 10px;
+  border-radius: 980px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.2px;
+}
+
+.pf-card-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.pf-item-card {
+  background: #ffffff;
+  border: 1px solid #f0f0f5;
+  border-radius: 10px;
+  padding: 16px 18px;
+}
+
+.pf-item-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 10px;
+}
+
+.pf-item-title {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.pf-item-code {
+  font-size: 14px;
+  font-weight: 700;
+  color: #1d1d1f;
+}
+
+.pf-item-subtitle {
+  font-size: 12px;
+  color: #6e6e73;
+  margin-top: 2px;
+}
+
+.pf-item-meta {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.pf-item-note {
+  margin-top: 12px;
+  padding: 10px 12px;
+  background: #fafafc;
+  border-radius: 8px;
+  font-size: 12px;
+  color: #6e6e73;
+}
+
+.pf-inline-actions {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.pf-soft-btn {
+  padding: 8px 14px;
+  border: 1px solid #e8e8ed;
+  background: #ffffff;
+  color: #6e6e73;
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: 600;
+  font-family: inherit;
+  cursor: pointer;
+  transition: all 0.12s;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.pf-soft-btn:hover {
+  border-color: #0071e3;
+  color: #0071e3;
+}
+
+.pf-primary-btn {
+  padding: 8px 14px;
+  border: 1px solid #0071e3;
+  background: #0071e3;
+  color: #ffffff;
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: 600;
+  font-family: inherit;
+  cursor: pointer;
+  transition: all 0.12s;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.pf-primary-btn:hover {
+  background: #0077ed;
+}
+
+.pf-danger-btn {
+  padding: 8px 14px;
+  border: 1px solid #ff3b30;
+  background: #ff3b30;
+  color: #ffffff;
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: 600;
+  font-family: inherit;
+  cursor: pointer;
+  transition: all 0.12s;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.pf-danger-btn:hover {
+  background: #ff544a;
+}
+
+.pf-select,
+.pf-input {
+  width: 100%;
+  padding: 10px 14px;
+  border: 1px solid #e8e8ed;
+  border-radius: 8px;
+  font-size: 13px;
+  font-family: inherit;
+  color: #1d1d1f;
+  background: #ffffff;
+  outline: none;
+  transition: all 0.15s;
+}
+
+.pf-select:focus,
+.pf-input:focus {
+  border-color: #0071e3;
+  box-shadow: 0 0 0 3px rgba(0, 113, 227, 0.08);
+}
+
+.pf-alert {
+  padding: 12px 14px;
+  border-radius: 10px;
+  border: 1px solid #f0f0f5;
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.pf-alert.warning {
+  background: #fff5e6;
+  border-color: #ff9500;
+  color: #b36800;
+}
+
+.pf-alert.success {
+  background: #eafbef;
+  border-color: #34c759;
+  color: #1b8a36;
+}
+
+.pf-alert.danger {
+  background: #ffefee;
+  border-color: #ff3b30;
+  color: #ff3b30;
+}
+
+.pf-muted {
+  color: #6e6e73;
+}
+</style><div class="css-g5y9jx r-1habvwh r-18u37iz r-f4gmv6 r-1wtj0ep r-1nxhmzv"><div class="css-g5y9jx r-13awgt0 r-bcqeeo"><div class="css-g5y9jx r-1d09ksm r-18u37iz r-1w6e6rj r-1cmwbt1"><div dir="auto" class="css-146c3p1 r-1ui81sj r-nzc9jp r-1ui5ee8 r-b88u0q r-icto9i">Siparişler</div><div dir="auto" class="css-146c3p1 r-1eoo425 r-nzc9jp r-adyw6z r-1kfrs79">237</div></div></div><div class="css-g5y9jx r-1q142lx"><div tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-2q69j6 r-1dzdj1l r-89sk8t r-18u37iz r-ojf8lh r-ytbthy r-u9wvl5"><div dir="auto" class="css-146c3p1 r-lrvibr" style="font-size: 16px; color: rgb(255, 255, 255); font-family: material-community; font-weight: normal; font-style: normal;">󰐕</div><div dir="auto" class="css-146c3p1 r-jwli3a r-nzc9jp r-1b43r93 r-1kfrs79">Yeni Sipariş</div></div></div></div><div class="css-g5y9jx r-18u37iz r-1i71y14 r-1nxhmzv"><div tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-14lw9ot r-w5i83l r-1q9bdsx r-rs99b7 r-13awgt0 r-1udh08x r-1la3zjv r-h0bjfv r-bnwqim" style="box-shadow: rgba(0, 0, 0, 0.06) 0px 1px 3px;"><div class="css-g5y9jx r-l5bh9y r-s2skl2 r-1p0dtai r-1d2f490 r-u8s1d r-ipm5af r-432wen" style="background-color: rgb(0, 113, 227);"></div><div dir="auto" class="css-146c3p1 r-dnmrzs r-1udh08x r-1udbk01 r-3s2u2q r-1iln25a r-wj0rgd r-nzc9jp r-1enofrn r-majxgm r-f1odvy">Üretimde</div><div class="css-g5y9jx r-1d09ksm r-18u37iz r-1cmwbt1"><div dir="auto" class="css-146c3p1 r-nzc9jp r-zz5t5d r-b88u0q r-icto9i r-37tt59" style="color: rgb(29, 29, 31);">218</div><div dir="auto" class="css-146c3p1 r-dnmrzs r-1udh08x r-1udbk01 r-3s2u2q r-1iln25a r-1eoo425 r-nzc9jp r-n6v787 r-majxgm" style="flex-shrink: 1;">Sipariş · 776 kalem</div></div></div><div tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-14lw9ot r-w5i83l r-1q9bdsx r-rs99b7 r-13awgt0 r-1udh08x r-1la3zjv r-h0bjfv r-bnwqim" style="box-shadow: rgba(0, 0, 0, 0.06) 0px 1px 3px;"><div class="css-g5y9jx r-l5bh9y r-s2skl2 r-1p0dtai r-1d2f490 r-u8s1d r-ipm5af r-432wen" style="background-color: rgb(255, 149, 0);"></div><div dir="auto" class="css-146c3p1 r-dnmrzs r-1udh08x r-1udbk01 r-3s2u2q r-1iln25a r-wj0rgd r-nzc9jp r-1enofrn r-majxgm r-f1odvy">Açık Kalem</div><div class="css-g5y9jx r-1d09ksm r-18u37iz r-1cmwbt1"><div dir="auto" class="css-146c3p1 r-nzc9jp r-zz5t5d r-b88u0q r-icto9i r-37tt59" style="color: rgb(255, 149, 0);">17</div><div dir="auto" class="css-146c3p1 r-dnmrzs r-1udh08x r-1udbk01 r-3s2u2q r-1iln25a r-1eoo425 r-nzc9jp r-n6v787 r-majxgm" style="flex-shrink: 1;">Sipariş · 86 kalem</div></div></div><div tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-14lw9ot r-w5i83l r-1q9bdsx r-rs99b7 r-13awgt0 r-1udh08x r-1la3zjv r-h0bjfv r-bnwqim" style="box-shadow: rgba(0, 0, 0, 0.06) 0px 1px 3px;"><div class="css-g5y9jx r-l5bh9y r-s2skl2 r-1p0dtai r-1d2f490 r-u8s1d r-ipm5af r-432wen" style="background-color: rgb(255, 59, 48);"></div><div dir="auto" class="css-146c3p1 r-dnmrzs r-1udh08x r-1udbk01 r-3s2u2q r-1iln25a r-wj0rgd r-nzc9jp r-1enofrn r-majxgm r-f1odvy">Geciken</div><div class="css-g5y9jx r-1d09ksm r-18u37iz r-1cmwbt1"><div dir="auto" class="css-146c3p1 r-nzc9jp r-zz5t5d r-b88u0q r-icto9i r-37tt59" style="color: rgb(255, 59, 48);">150</div><div dir="auto" class="css-146c3p1 r-dnmrzs r-1udh08x r-1udbk01 r-3s2u2q r-1iln25a r-1eoo425 r-nzc9jp r-n6v787 r-majxgm" style="flex-shrink: 1;">Sipariş · 356 kalem</div></div></div><div tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-14lw9ot r-w5i83l r-1q9bdsx r-rs99b7 r-13awgt0 r-1udh08x r-1la3zjv r-h0bjfv r-bnwqim" style="box-shadow: rgba(0, 0, 0, 0.06) 0px 1px 3px;"><div class="css-g5y9jx r-l5bh9y r-s2skl2 r-1p0dtai r-1d2f490 r-u8s1d r-ipm5af r-432wen" style="background-color: rgb(52, 199, 89);"></div><div dir="auto" class="css-146c3p1 r-dnmrzs r-1udh08x r-1udbk01 r-3s2u2q r-1iln25a r-wj0rgd r-nzc9jp r-1enofrn r-majxgm r-f1odvy">Tamamlanan</div><div class="css-g5y9jx r-1d09ksm r-18u37iz r-1cmwbt1"><div dir="auto" class="css-146c3p1 r-nzc9jp r-zz5t5d r-b88u0q r-icto9i r-37tt59" style="color: rgb(52, 199, 89);">2</div><div dir="auto" class="css-146c3p1 r-dnmrzs r-1udh08x r-1udbk01 r-3s2u2q r-1iln25a r-1eoo425 r-nzc9jp r-n6v787 r-majxgm" style="flex-shrink: 1;">Sipariş · 2 kalem</div></div></div></div><div class="css-g5y9jx r-1awozwy r-18u37iz r-uaa2di r-117bsoe" style="position: relative; z-index: 20;"><div class="css-g5y9jx r-13awgt0 r-bnwqim" style="z-index: 1;"><div dir="auto" class="css-146c3p1 r-lrvibr" style="font-size: 18px; color: rgb(174, 174, 178); position: absolute; left: 14px; top: 12px; z-index: 1; font-family: material-community; font-weight: normal; font-style: normal;">󰍉</div><input placeholder="Sipariş no, iş emri, PN veya firma ara…" autocapitalize="sentences" autocomplete="on" autocorrect="on" dir="auto" rows="1" spellcheck="true" virtualkeyboardpolicy="auto" class="css-11aywtz r-6taxm2 r-14lw9ot r-1lzagxa r-1dzdj1l r-rs99b7 r-1ui81sj r-nzc9jp r-1b43r93 r-1ny4l3l r-kritb0 r-fv37au r-i023vh r-13qz1uu" value="" style="--placeholderTextColor: #aeaeb2;"></div><div class="css-g5y9jx" style="position: relative; z-index: 3;"><div tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-14lw9ot r-1lzagxa r-1dzdj1l r-rs99b7 r-18u37iz r-580adz r-1s5swlz r-3pj75a"><div dir="auto" class="css-146c3p1 r-lrvibr" style="font-size: 14px; color: rgb(110, 110, 115); font-family: material-community; font-weight: normal; font-style: normal;">󰈶</div><div dir="auto" class="css-146c3p1 r-dnmrzs r-1udh08x r-1udbk01 r-3s2u2q r-1iln25a r-wj0rgd r-nzc9jp r-n6v787 r-majxgm">Durum</div></div></div><div class="css-g5y9jx" style="position: relative; z-index: 2;"><div tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-14lw9ot r-1lzagxa r-1dzdj1l r-rs99b7 r-18u37iz r-580adz r-1s5swlz r-3pj75a"><div dir="auto" class="css-146c3p1 r-lrvibr" style="font-size: 14px; color: rgb(110, 110, 115); font-family: material-community; font-weight: normal; font-style: normal;">󰭧</div><div dir="auto" class="css-146c3p1 r-dnmrzs r-1udh08x r-1udbk01 r-3s2u2q r-1iln25a r-wj0rgd r-nzc9jp r-n6v787 r-majxgm">Sipariş Tarihi</div></div></div><div class="css-g5y9jx" style="position: relative; z-index: 1;"><div tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-14lw9ot r-1lzagxa r-1dzdj1l r-rs99b7 r-18u37iz r-580adz r-1s5swlz r-3pj75a"><div dir="auto" class="css-146c3p1 r-lrvibr" style="font-size: 14px; color: rgb(110, 110, 115); font-family: material-community; font-weight: normal; font-style: normal;">󰒺</div><div dir="auto" class="css-146c3p1 r-dnmrzs r-1udh08x r-1udbk01 r-3s2u2q r-1iln25a r-wj0rgd r-nzc9jp r-n6v787 r-majxgm">Sırala</div></div></div></div><div class="css-g5y9jx r-14lw9ot r-w5i83l r-1q9bdsx r-rs99b7 r-gpivz r-13awgt0 r-bztko3 r-1w69j0z"><div class="css-g5y9jx r-150rngu r-eqz5dr r-16y2uox r-1wbh5a2 r-11yh6sk r-1rnoaur r-agouwx r-2eszeu"><div class="css-g5y9jx"><div class="css-g5y9jx" style="width: 100%;"><div class="css-g5y9jx r-1awozwy r-une907 r-1wl3a5g r-qklmqi r-chstv r-1nlznlq r-18u37iz"><div class="css-g5y9jx r-1ml3abn r-b5h31w r-9aemit r-1acpoxo"></div><div class="css-g5y9jx r-s7upil r-1ml3abn r-1ubuhtd"><div dir="auto" class="css-146c3p1 r-1eoo425 r-nzc9jp r-1gkfh8e r-1kfrs79 r-1smd7e2 r-tsynxw">SİPARİŞ</div></div><div class="css-g5y9jx r-jvujs6 r-1ml3abn r-1ubuhtd"><div dir="auto" class="css-146c3p1 r-1eoo425 r-nzc9jp r-1gkfh8e r-1kfrs79 r-1smd7e2 r-tsynxw">TARİH</div></div><div class="css-g5y9jx r-n4f97k r-1ml3abn r-1ubuhtd"><div dir="auto" class="css-146c3p1 r-1eoo425 r-nzc9jp r-1gkfh8e r-1kfrs79 r-1smd7e2 r-tsynxw" style="text-align: right;">TUTAR</div></div><div class="css-g5y9jx r-bztko3 r-1ml3abn r-1pyaxff r-rwqe4o"></div></div><div tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-wyxl0u r-qklmqi r-18u37iz"><div class="css-g5y9jx r-1ml3abn r-b5h31w r-9aemit r-1acpoxo" style="justify-content: center;"><div class="css-g5y9jx r-z2wwpe r-3da1kt r-1jg9483" style="box-shadow: rgba(255, 59, 48, 0.5) 0px 0px 4px; background-color: rgb(255, 59, 48);"></div></div><div class="css-g5y9jx r-s7upil r-1ml3abn r-1ubuhtd"><div dir="auto" class="css-146c3p1 r-nzc9jp r-1b43r93 r-1kfrs79 r-3ucsff">26Y030<span class="css-1jxf684" style="color: rgb(0, 113, 227); font-weight: 700;">1C13</span></div><div dir="auto" class="css-146c3p1 r-dnmrzs r-1udh08x r-1udbk01 r-3s2u2q r-1iln25a r-wj0rgd r-nzc9jp r-1enofrn r-1bymd8e">ASELSAN Elektronik Sanayi ve Ticaret A.Ş.</div></div><div class="css-g5y9jx r-jvujs6 r-1ml3abn r-1ubuhtd"><div dir="auto" class="css-146c3p1 r-1ui81sj r-nzc9jp r-n6v787 r-1kfrs79">3 Ara 2026</div><div dir="auto" class="css-146c3p1 r-1eoo425 r-nzc9jp r-1gkfh8e r-1bymd8e">Giriş: 3 Ara 2026</div></div><div class="css-g5y9jx r-n4f97k r-1ml3abn r-1ubuhtd" style="align-items: flex-end;"><div dir="auto" class="css-146c3p1 r-nzc9jp r-1b43r93 r-1kfrs79">31.040 <span class="css-1jxf684 r-1eoo425 r-1enofrn r-16dba41">USD</span></div></div><div class="css-g5y9jx r-bztko3 r-1ml3abn r-1pyaxff r-rwqe4o" style="align-items: center; justify-content: center;"><button aria-label="Sipariş işlemleri" role="button" tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-1xfd6ze r-mabqd8 r-1777fci r-1yvhtrz" type="button"><div dir="auto" class="css-146c3p1 r-lrvibr" style="font-size: 18px; color: rgb(174, 174, 178); font-family: material-community; font-weight: normal; font-style: normal;">󰇘</div></button></div></div><div tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-wyxl0u r-qklmqi r-18u37iz"><div class="css-g5y9jx r-1ml3abn r-b5h31w r-9aemit r-1acpoxo" style="justify-content: center;"><div class="css-g5y9jx r-z2wwpe r-3da1kt r-1jg9483" style="box-shadow: rgba(255, 149, 0, 0.5) 0px 0px 4px; background-color: rgb(255, 149, 0);"></div></div><div class="css-g5y9jx r-s7upil r-1ml3abn r-1ubuhtd"><div dir="auto" class="css-146c3p1 r-nzc9jp r-1b43r93 r-1kfrs79 r-3ucsff">26Y034<span class="css-1jxf684" style="color: rgb(0, 113, 227); font-weight: 700;">6B81</span></div><div dir="auto" class="css-146c3p1 r-dnmrzs r-1udh08x r-1udbk01 r-3s2u2q r-1iln25a r-wj0rgd r-nzc9jp r-1enofrn r-1bymd8e">ASELSAN Elektronik Sanayi ve Ticaret A.Ş.</div></div><div class="css-g5y9jx r-jvujs6 r-1ml3abn r-1ubuhtd"><div dir="auto" class="css-146c3p1 r-1ui81sj r-nzc9jp r-n6v787 r-1kfrs79">2 Ara 2026</div><div dir="auto" class="css-146c3p1 r-1eoo425 r-nzc9jp r-1gkfh8e r-1bymd8e">Giriş: 2 Ara 2026</div></div><div class="css-g5y9jx r-n4f97k r-1ml3abn r-1ubuhtd" style="align-items: flex-end;"><div dir="auto" class="css-146c3p1 r-nzc9jp r-1b43r93 r-1kfrs79">180 <span class="css-1jxf684 r-1eoo425 r-1enofrn r-16dba41">USD</span></div></div><div class="css-g5y9jx r-bztko3 r-1ml3abn r-1pyaxff r-rwqe4o" style="align-items: center; justify-content: center;"><button aria-label="Sipariş işlemleri" role="button" tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-1xfd6ze r-mabqd8 r-1777fci r-1yvhtrz" type="button"><div dir="auto" class="css-146c3p1 r-lrvibr" style="font-size: 18px; color: rgb(174, 174, 178); font-family: material-community; font-weight: normal; font-style: normal;">󰇘</div></button></div></div><div tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-wyxl0u r-qklmqi r-18u37iz"><div class="css-g5y9jx r-1ml3abn r-b5h31w r-9aemit r-1acpoxo" style="justify-content: center;"><div class="css-g5y9jx r-z2wwpe r-3da1kt r-1jg9483" style="box-shadow: rgba(255, 149, 0, 0.5) 0px 0px 4px; background-color: rgb(255, 149, 0);"></div></div><div class="css-g5y9jx r-s7upil r-1ml3abn r-1ubuhtd"><div dir="auto" class="css-146c3p1 r-nzc9jp r-1b43r93 r-1kfrs79 r-3ucsff">26Y034<span class="css-1jxf684" style="color: rgb(0, 113, 227); font-weight: 700;">5B84</span></div><div dir="auto" class="css-146c3p1 r-dnmrzs r-1udh08x r-1udbk01 r-3s2u2q r-1iln25a r-wj0rgd r-nzc9jp r-1enofrn r-1bymd8e">ASELSAN Elektronik Sanayi ve Ticaret A.Ş.</div></div><div class="css-g5y9jx r-jvujs6 r-1ml3abn r-1ubuhtd"><div dir="auto" class="css-146c3p1 r-1ui81sj r-nzc9jp r-n6v787 r-1kfrs79">30 Kas 2026</div><div dir="auto" class="css-146c3p1 r-1eoo425 r-nzc9jp r-1gkfh8e r-1bymd8e">Giriş: 30 Kas 2026</div></div><div class="css-g5y9jx r-n4f97k r-1ml3abn r-1ubuhtd" style="align-items: flex-end;"><div dir="auto" class="css-146c3p1 r-nzc9jp r-1b43r93 r-1kfrs79">66.990 <span class="css-1jxf684 r-1eoo425 r-1enofrn r-16dba41">USD</span></div></div><div class="css-g5y9jx r-bztko3 r-1ml3abn r-1pyaxff r-rwqe4o" style="align-items: center; justify-content: center;"><button aria-label="Sipariş işlemleri" role="button" tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-1xfd6ze r-mabqd8 r-1777fci r-1yvhtrz" type="button"><div dir="auto" class="css-146c3p1 r-lrvibr" style="font-size: 18px; color: rgb(174, 174, 178); font-family: material-community; font-weight: normal; font-style: normal;">󰇘</div></button></div></div><div tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-wyxl0u r-qklmqi r-18u37iz"><div class="css-g5y9jx r-1ml3abn r-b5h31w r-9aemit r-1acpoxo" style="justify-content: center;"><div class="css-g5y9jx r-z2wwpe r-3da1kt r-1jg9483" style="box-shadow: rgba(52, 199, 89, 0.5) 0px 0px 4px; background-color: rgb(52, 199, 89);"></div></div><div class="css-g5y9jx r-s7upil r-1ml3abn r-1ubuhtd"><div dir="auto" class="css-146c3p1 r-nzc9jp r-1b43r93 r-1kfrs79 r-3ucsff">TEST-12<span class="css-1jxf684" style="color: rgb(0, 113, 227); font-weight: 700;">3456</span></div><div dir="auto" class="css-146c3p1 r-dnmrzs r-1udh08x r-1udbk01 r-3s2u2q r-1iln25a r-wj0rgd r-nzc9jp r-1enofrn r-1bymd8e">ENG HAVACILIK</div></div><div class="css-g5y9jx r-jvujs6 r-1ml3abn r-1ubuhtd"><div dir="auto" class="css-146c3p1 r-1ui81sj r-nzc9jp r-n6v787 r-1kfrs79">30 Kas 2026</div><div dir="auto" class="css-146c3p1 r-1eoo425 r-nzc9jp r-1gkfh8e r-1bymd8e">Giriş: 30 Kas 2026</div></div><div class="css-g5y9jx r-n4f97k r-1ml3abn r-1ubuhtd" style="align-items: flex-end;"><div dir="auto" class="css-146c3p1 r-nzc9jp r-1b43r93 r-1kfrs79">0 <span class="css-1jxf684 r-1eoo425 r-1enofrn r-16dba41">USD</span></div></div><div class="css-g5y9jx r-bztko3 r-1ml3abn r-1pyaxff r-rwqe4o" style="align-items: center; justify-content: center;"><button aria-label="Sipariş işlemleri" role="button" tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-1xfd6ze r-mabqd8 r-1777fci r-1yvhtrz" type="button"><div dir="auto" class="css-146c3p1 r-lrvibr" style="font-size: 18px; color: rgb(174, 174, 178); font-family: material-community; font-weight: normal; font-style: normal;">󰇘</div></button></div></div><div tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-wyxl0u r-qklmqi r-18u37iz"><div class="css-g5y9jx r-1ml3abn r-b5h31w r-9aemit r-1acpoxo" style="justify-content: center;"><div class="css-g5y9jx r-z2wwpe r-3da1kt r-1jg9483" style="box-shadow: rgba(255, 149, 0, 0.5) 0px 0px 4px; background-color: rgb(255, 149, 0);"></div></div><div class="css-g5y9jx r-s7upil r-1ml3abn r-1ubuhtd"><div dir="auto" class="css-146c3p1 r-nzc9jp r-1b43r93 r-1kfrs79 r-3ucsff">TESTTE<span class="css-1jxf684" style="color: rgb(0, 113, 227); font-weight: 700;">ST12</span></div><div dir="auto" class="css-146c3p1 r-dnmrzs r-1udh08x r-1udbk01 r-3s2u2q r-1iln25a r-wj0rgd r-nzc9jp r-1enofrn r-1bymd8e">ENG HAVACILIK</div></div><div class="css-g5y9jx r-jvujs6 r-1ml3abn r-1ubuhtd"><div dir="auto" class="css-146c3p1 r-1ui81sj r-nzc9jp r-n6v787 r-1kfrs79">30 Kas 2026</div><div dir="auto" class="css-146c3p1 r-1eoo425 r-nzc9jp r-1gkfh8e r-1bymd8e">Giriş: 30 Kas 2026</div></div><div class="css-g5y9jx r-n4f97k r-1ml3abn r-1ubuhtd" style="align-items: flex-end;"><div dir="auto" class="css-146c3p1 r-nzc9jp r-1b43r93 r-1kfrs79">100 <span class="css-1jxf684 r-1eoo425 r-1enofrn r-16dba41">TRY</span></div></div><div class="css-g5y9jx r-bztko3 r-1ml3abn r-1pyaxff r-rwqe4o" style="align-items: center; justify-content: center;"><button aria-label="Sipariş işlemleri" role="button" tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-1xfd6ze r-mabqd8 r-1777fci r-1yvhtrz" type="button"><div dir="auto" class="css-146c3p1 r-lrvibr" style="font-size: 18px; color: rgb(174, 174, 178); font-family: material-community; font-weight: normal; font-style: normal;">󰇘</div></button></div></div><div tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-wyxl0u r-qklmqi r-18u37iz"><div class="css-g5y9jx r-1ml3abn r-b5h31w r-9aemit r-1acpoxo" style="justify-content: center;"><div class="css-g5y9jx r-z2wwpe r-3da1kt r-1jg9483" style="box-shadow: rgba(255, 149, 0, 0.5) 0px 0px 4px; background-color: rgb(255, 149, 0);"></div></div><div class="css-g5y9jx r-s7upil r-1ml3abn r-1ubuhtd"><div dir="auto" class="css-146c3p1 r-nzc9jp r-1b43r93 r-1kfrs79 r-3ucsff">12<span class="css-1jxf684" style="color: rgb(0, 113, 227); font-weight: 700;">3456</span></div><div dir="auto" class="css-146c3p1 r-dnmrzs r-1udh08x r-1udbk01 r-3s2u2q r-1iln25a r-wj0rgd r-nzc9jp r-1enofrn r-1bymd8e">ENG HAVACILIK</div></div><div class="css-g5y9jx r-jvujs6 r-1ml3abn r-1ubuhtd"><div dir="auto" class="css-146c3p1 r-1ui81sj r-nzc9jp r-n6v787 r-1kfrs79">30 Kas 2026</div><div dir="auto" class="css-146c3p1 r-1eoo425 r-nzc9jp r-1gkfh8e r-1bymd8e">Giriş: 30 Kas 2026</div></div><div class="css-g5y9jx r-n4f97k r-1ml3abn r-1ubuhtd" style="align-items: flex-end;"><div dir="auto" class="css-146c3p1 r-nzc9jp r-1b43r93 r-1kfrs79">12 <span class="css-1jxf684 r-1eoo425 r-1enofrn r-16dba41">USD</span></div></div><div class="css-g5y9jx r-bztko3 r-1ml3abn r-1pyaxff r-rwqe4o" style="align-items: center; justify-content: center;"><button aria-label="Sipariş işlemleri" role="button" tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-1xfd6ze r-mabqd8 r-1777fci r-1yvhtrz" type="button"><div dir="auto" class="css-146c3p1 r-lrvibr" style="font-size: 18px; color: rgb(174, 174, 178); font-family: material-community; font-weight: normal; font-style: normal;">󰇘</div></button></div></div><div tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-wyxl0u r-qklmqi r-18u37iz"><div class="css-g5y9jx r-1ml3abn r-b5h31w r-9aemit r-1acpoxo" style="justify-content: center;"><div class="css-g5y9jx r-z2wwpe r-3da1kt r-1jg9483" style="box-shadow: rgba(255, 149, 0, 0.5) 0px 0px 4px; background-color: rgb(255, 149, 0);"></div></div><div class="css-g5y9jx r-s7upil r-1ml3abn r-1ubuhtd"><div dir="auto" class="css-146c3p1 r-nzc9jp r-1b43r93 r-1kfrs79 r-3ucsff">26Y033<span class="css-1jxf684" style="color: rgb(0, 113, 227); font-weight: 700;">9B84</span></div><div dir="auto" class="css-146c3p1 r-dnmrzs r-1udh08x r-1udbk01 r-3s2u2q r-1iln25a r-wj0rgd r-nzc9jp r-1enofrn r-1bymd8e">ASELSAN Elektronik Sanayi ve Ticaret A.Ş.</div></div><div class="css-g5y9jx r-jvujs6 r-1ml3abn r-1ubuhtd"><div dir="auto" class="css-146c3p1 r-1ui81sj r-nzc9jp r-n6v787 r-1kfrs79">29 Kas 2026</div><div dir="auto" class="css-146c3p1 r-1eoo425 r-nzc9jp r-1gkfh8e r-1bymd8e">Giriş: 30 Kas 2026</div></div><div class="css-g5y9jx r-n4f97k r-1ml3abn r-1ubuhtd" style="align-items: flex-end;"><div dir="auto" class="css-146c3p1 r-nzc9jp r-1b43r93 r-1kfrs79">30.000 <span class="css-1jxf684 r-1eoo425 r-1enofrn r-16dba41">USD</span></div></div><div class="css-g5y9jx r-bztko3 r-1ml3abn r-1pyaxff r-rwqe4o" style="align-items: center; justify-content: center;"><button aria-label="Sipariş işlemleri" role="button" tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-1xfd6ze r-mabqd8 r-1777fci r-1yvhtrz" type="button"><div dir="auto" class="css-146c3p1 r-lrvibr" style="font-size: 18px; color: rgb(174, 174, 178); font-family: material-community; font-weight: normal; font-style: normal;">󰇘</div></button></div></div><div tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-wyxl0u r-qklmqi r-18u37iz"><div class="css-g5y9jx r-1ml3abn r-b5h31w r-9aemit r-1acpoxo" style="justify-content: center;"><div class="css-g5y9jx r-z2wwpe r-3da1kt r-1jg9483" style="box-shadow: rgba(255, 149, 0, 0.5) 0px 0px 4px; background-color: rgb(255, 149, 0);"></div></div><div class="css-g5y9jx r-s7upil r-1ml3abn r-1ubuhtd"><div dir="auto" class="css-146c3p1 r-nzc9jp r-1b43r93 r-1kfrs79 r-3ucsff">25Y023<span class="css-1jxf684" style="color: rgb(0, 113, 227); font-weight: 700;">2B38</span></div><div dir="auto" class="css-146c3p1 r-dnmrzs r-1udh08x r-1udbk01 r-3s2u2q r-1iln25a r-wj0rgd r-nzc9jp r-1enofrn r-1bymd8e">ASELSAN Elektronik Sanayi ve Ticaret A.Ş.</div></div><div class="css-g5y9jx r-jvujs6 r-1ml3abn r-1ubuhtd"><div dir="auto" class="css-146c3p1 r-1ui81sj r-nzc9jp r-n6v787 r-1kfrs79">26 Kas 2026</div><div dir="auto" class="css-146c3p1 r-1eoo425 r-nzc9jp r-1gkfh8e r-1bymd8e">Giriş: 2 Ara 2026</div></div><div class="css-g5y9jx r-n4f97k r-1ml3abn r-1ubuhtd" style="align-items: flex-end;"><div dir="auto" class="css-146c3p1 r-nzc9jp r-1b43r93 r-1kfrs79">0 <span class="css-1jxf684 r-1eoo425 r-1enofrn r-16dba41">USD</span></div></div><div class="css-g5y9jx r-bztko3 r-1ml3abn r-1pyaxff r-rwqe4o" style="align-items: center; justify-content: center;"><button aria-label="Sipariş işlemleri" role="button" tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-1xfd6ze r-mabqd8 r-1777fci r-1yvhtrz" type="button"><div dir="auto" class="css-146c3p1 r-lrvibr" style="font-size: 18px; color: rgb(174, 174, 178); font-family: material-community; font-weight: normal; font-style: normal;">󰇘</div></button></div></div><div tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-wyxl0u r-qklmqi r-18u37iz"><div class="css-g5y9jx r-1ml3abn r-b5h31w r-9aemit r-1acpoxo" style="justify-content: center;"><div class="css-g5y9jx r-z2wwpe r-3da1kt r-1jg9483" style="box-shadow: rgba(255, 149, 0, 0.5) 0px 0px 4px; background-color: rgb(255, 149, 0);"></div></div><div class="css-g5y9jx r-s7upil r-1ml3abn r-1ubuhtd"><div dir="auto" class="css-146c3p1 r-nzc9jp r-1b43r93 r-1kfrs79 r-3ucsff">TEST-KALITE-B<span class="css-1jxf684" style="color: rgb(0, 113, 227); font-weight: 700;">OLME</span></div><div dir="auto" class="css-146c3p1 r-dnmrzs r-1udh08x r-1udbk01 r-3s2u2q r-1iln25a r-wj0rgd r-nzc9jp r-1enofrn r-1bymd8e">ENG HAVACILIK</div></div><div class="css-g5y9jx r-jvujs6 r-1ml3abn r-1ubuhtd"><div dir="auto" class="css-146c3p1 r-1ui81sj r-nzc9jp r-n6v787 r-1kfrs79">26 Kas 2026</div><div dir="auto" class="css-146c3p1 r-1eoo425 r-nzc9jp r-1gkfh8e r-1bymd8e">Giriş: 26 Kas 2026</div></div><div class="css-g5y9jx r-n4f97k r-1ml3abn r-1ubuhtd" style="align-items: flex-end;"><div dir="auto" class="css-146c3p1 r-nzc9jp r-1b43r93 r-1kfrs79">800 <span class="css-1jxf684 r-1eoo425 r-1enofrn r-16dba41">USD</span></div></div><div class="css-g5y9jx r-bztko3 r-1ml3abn r-1pyaxff r-rwqe4o" style="align-items: center; justify-content: center;"><button aria-label="Sipariş işlemleri" role="button" tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-1xfd6ze r-mabqd8 r-1777fci r-1yvhtrz" type="button"><div dir="auto" class="css-146c3p1 r-lrvibr" style="font-size: 18px; color: rgb(174, 174, 178); font-family: material-community; font-weight: normal; font-style: normal;">󰇘</div></button></div></div><div tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-wyxl0u r-qklmqi r-18u37iz"><div class="css-g5y9jx r-1ml3abn r-b5h31w r-9aemit r-1acpoxo" style="justify-content: center;"><div class="css-g5y9jx r-z2wwpe r-3da1kt r-1jg9483" style="box-shadow: rgba(255, 59, 48, 0.5) 0px 0px 4px; background-color: rgb(255, 59, 48);"></div></div><div class="css-g5y9jx r-s7upil r-1ml3abn r-1ubuhtd"><div dir="auto" class="css-146c3p1 r-nzc9jp r-1b43r93 r-1kfrs79 r-3ucsff">TEST_TALEP_S<span class="css-1jxf684" style="color: rgb(0, 113, 227); font-weight: 700;">İLME</span></div><div dir="auto" class="css-146c3p1 r-dnmrzs r-1udh08x r-1udbk01 r-3s2u2q r-1iln25a r-wj0rgd r-nzc9jp r-1enofrn r-1bymd8e">ENG HAVACILIK</div></div><div class="css-g5y9jx r-jvujs6 r-1ml3abn r-1ubuhtd"><div dir="auto" class="css-146c3p1 r-1ui81sj r-nzc9jp r-n6v787 r-1kfrs79">26 Kas 2026</div><div dir="auto" class="css-146c3p1 r-1eoo425 r-nzc9jp r-1gkfh8e r-1bymd8e">Giriş: 26 Kas 2026</div></div><div class="css-g5y9jx r-n4f97k r-1ml3abn r-1ubuhtd" style="align-items: flex-end;"><div dir="auto" class="css-146c3p1 r-nzc9jp r-1b43r93 r-1kfrs79">1.600 <span class="css-1jxf684 r-1eoo425 r-1enofrn r-16dba41">USD</span></div></div><div class="css-g5y9jx r-bztko3 r-1ml3abn r-1pyaxff r-rwqe4o" style="align-items: center; justify-content: center;"><button aria-label="Sipariş işlemleri" role="button" tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-1xfd6ze r-mabqd8 r-1777fci r-1yvhtrz" type="button"><div dir="auto" class="css-146c3p1 r-lrvibr" style="font-size: 18px; color: rgb(174, 174, 178); font-family: material-community; font-weight: normal; font-style: normal;">󰇘</div></button></div></div><div tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-wyxl0u r-qklmqi r-18u37iz"><div class="css-g5y9jx r-1ml3abn r-b5h31w r-9aemit r-1acpoxo" style="justify-content: center;"><div class="css-g5y9jx r-z2wwpe r-3da1kt r-1jg9483" style="box-shadow: rgba(255, 149, 0, 0.5) 0px 0px 4px; background-color: rgb(255, 149, 0);"></div></div><div class="css-g5y9jx r-s7upil r-1ml3abn r-1ubuhtd"><div dir="auto" class="css-146c3p1 r-nzc9jp r-1b43r93 r-1kfrs79 r-3ucsff">SD-0018<span class="css-1jxf684" style="color: rgb(0, 113, 227); font-weight: 700;">5634</span></div><div dir="auto" class="css-146c3p1 r-dnmrzs r-1udh08x r-1udbk01 r-3s2u2q r-1iln25a r-wj0rgd r-nzc9jp r-1enofrn r-1bymd8e">Alp Havacılık Sanayi ve Ticaret A.Ş.</div></div><div class="css-g5y9jx r-jvujs6 r-1ml3abn r-1ubuhtd"><div dir="auto" class="css-146c3p1 r-1ui81sj r-nzc9jp r-n6v787 r-1kfrs79">25 Kas 2026</div><div dir="auto" class="css-146c3p1 r-1eoo425 r-nzc9jp r-1gkfh8e r-1bymd8e">Giriş: 26 Kas 2026</div></div><div class="css-g5y9jx r-n4f97k r-1ml3abn r-1ubuhtd" style="align-items: flex-end;"><div dir="auto" class="css-146c3p1 r-nzc9jp r-1b43r93 r-1kfrs79">1.176 <span class="css-1jxf684 r-1eoo425 r-1enofrn r-16dba41">USD</span></div></div><div class="css-g5y9jx r-bztko3 r-1ml3abn r-1pyaxff r-rwqe4o" style="align-items: center; justify-content: center;"><button aria-label="Sipariş işlemleri" role="button" tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-1xfd6ze r-mabqd8 r-1777fci r-1yvhtrz" type="button"><div dir="auto" class="css-146c3p1 r-lrvibr" style="font-size: 18px; color: rgb(174, 174, 178); font-family: material-community; font-weight: normal; font-style: normal;">󰇘</div></button></div></div><div tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-wyxl0u r-qklmqi r-18u37iz"><div class="css-g5y9jx r-1ml3abn r-b5h31w r-9aemit r-1acpoxo" style="justify-content: center;"><div class="css-g5y9jx r-z2wwpe r-3da1kt r-1jg9483" style="box-shadow: rgba(255, 149, 0, 0.5) 0px 0px 4px; background-color: rgb(255, 149, 0);"></div></div><div class="css-g5y9jx r-s7upil r-1ml3abn r-1ubuhtd"><div dir="auto" class="css-146c3p1 r-nzc9jp r-1b43r93 r-1kfrs79 r-3ucsff">SD-0018<span class="css-1jxf684" style="color: rgb(0, 113, 227); font-weight: 700;">5633</span></div><div dir="auto" class="css-146c3p1 r-dnmrzs r-1udh08x r-1udbk01 r-3s2u2q r-1iln25a r-wj0rgd r-nzc9jp r-1enofrn r-1bymd8e">Alp Havacılık Sanayi ve Ticaret A.Ş.</div></div><div class="css-g5y9jx r-jvujs6 r-1ml3abn r-1ubuhtd"><div dir="auto" class="css-146c3p1 r-1ui81sj r-nzc9jp r-n6v787 r-1kfrs79">25 Kas 2026</div><div dir="auto" class="css-146c3p1 r-1eoo425 r-nzc9jp r-1gkfh8e r-1bymd8e">Giriş: 26 Kas 2026</div></div><div class="css-g5y9jx r-n4f97k r-1ml3abn r-1ubuhtd" style="align-items: flex-end;"><div dir="auto" class="css-146c3p1 r-nzc9jp r-1b43r93 r-1kfrs79">4.752 <span class="css-1jxf684 r-1eoo425 r-1enofrn r-16dba41">TRY</span></div></div><div class="css-g5y9jx r-bztko3 r-1ml3abn r-1pyaxff r-rwqe4o" style="align-items: center; justify-content: center;"><button aria-label="Sipariş işlemleri" role="button" tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-1xfd6ze r-mabqd8 r-1777fci r-1yvhtrz" type="button"><div dir="auto" class="css-146c3p1 r-lrvibr" style="font-size: 18px; color: rgb(174, 174, 178); font-family: material-community; font-weight: normal; font-style: normal;">󰇘</div></button></div></div><div tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-wyxl0u r-qklmqi r-18u37iz"><div class="css-g5y9jx r-1ml3abn r-b5h31w r-9aemit r-1acpoxo" style="justify-content: center;"><div class="css-g5y9jx r-z2wwpe r-3da1kt r-1jg9483" style="box-shadow: rgba(255, 149, 0, 0.5) 0px 0px 4px; background-color: rgb(255, 149, 0);"></div></div><div class="css-g5y9jx r-s7upil r-1ml3abn r-1ubuhtd"><div dir="auto" class="css-146c3p1 r-nzc9jp r-1b43r93 r-1kfrs79 r-3ucsff">PO40<span class="css-1jxf684" style="color: rgb(0, 113, 227); font-weight: 700;">3015</span></div><div dir="auto" class="css-146c3p1 r-dnmrzs r-1udh08x r-1udbk01 r-3s2u2q r-1iln25a r-wj0rgd r-nzc9jp r-1enofrn r-1bymd8e">ROKETSAN Roket Sanayii ve Ticaret A.Ş.</div></div><div class="css-g5y9jx r-jvujs6 r-1ml3abn r-1ubuhtd"><div dir="auto" class="css-146c3p1 r-1ui81sj r-nzc9jp r-n6v787 r-1kfrs79">25 Kas 2026</div><div dir="auto" class="css-146c3p1 r-1eoo425 r-nzc9jp r-1gkfh8e r-1bymd8e">Giriş: 26 Kas 2026</div></div><div class="css-g5y9jx r-n4f97k r-1ml3abn r-1ubuhtd" style="align-items: flex-end;"><div dir="auto" class="css-146c3p1 r-nzc9jp r-1b43r93 r-1kfrs79">607.500 <span class="css-1jxf684 r-1eoo425 r-1enofrn r-16dba41">USD</span></div></div><div class="css-g5y9jx r-bztko3 r-1ml3abn r-1pyaxff r-rwqe4o" style="align-items: center; justify-content: center;"><button aria-label="Sipariş işlemleri" role="button" tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-1xfd6ze r-mabqd8 r-1777fci r-1yvhtrz" type="button"><div dir="auto" class="css-146c3p1 r-lrvibr" style="font-size: 18px; color: rgb(174, 174, 178); font-family: material-community; font-weight: normal; font-style: normal;">󰇘</div></button></div></div><div tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-wyxl0u r-qklmqi r-18u37iz"><div class="css-g5y9jx r-1ml3abn r-b5h31w r-9aemit r-1acpoxo" style="justify-content: center;"><div class="css-g5y9jx r-z2wwpe r-3da1kt r-1jg9483" style="box-shadow: rgba(255, 149, 0, 0.5) 0px 0px 4px; background-color: rgb(255, 149, 0);"></div></div><div class="css-g5y9jx r-s7upil r-1ml3abn r-1ubuhtd"><div dir="auto" class="css-146c3p1 r-nzc9jp r-1b43r93 r-1kfrs79 r-3ucsff">26Y030<span class="css-1jxf684" style="color: rgb(0, 113, 227); font-weight: 700;">0B38</span></div><div dir="auto" class="css-146c3p1 r-dnmrzs r-1udh08x r-1udbk01 r-3s2u2q r-1iln25a r-wj0rgd r-nzc9jp r-1enofrn r-1bymd8e">ASELSAN Elektronik Sanayi ve Ticaret A.Ş.</div></div><div class="css-g5y9jx r-jvujs6 r-1ml3abn r-1ubuhtd"><div dir="auto" class="css-146c3p1 r-1ui81sj r-nzc9jp r-n6v787 r-1kfrs79">25 Kas 2026</div><div dir="auto" class="css-146c3p1 r-1eoo425 r-nzc9jp r-1gkfh8e r-1bymd8e">Giriş: 26 Kas 2026</div></div><div class="css-g5y9jx r-n4f97k r-1ml3abn r-1ubuhtd" style="align-items: flex-end;"><div dir="auto" class="css-146c3p1 r-nzc9jp r-1b43r93 r-1kfrs79">3.285 <span class="css-1jxf684 r-1eoo425 r-1enofrn r-16dba41">USD</span></div></div><div class="css-g5y9jx r-bztko3 r-1ml3abn r-1pyaxff r-rwqe4o" style="align-items: center; justify-content: center;"><button aria-label="Sipariş işlemleri" role="button" tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-1xfd6ze r-mabqd8 r-1777fci r-1yvhtrz" type="button"><div dir="auto" class="css-146c3p1 r-lrvibr" style="font-size: 18px; color: rgb(174, 174, 178); font-family: material-community; font-weight: normal; font-style: normal;">󰇘</div></button></div></div><div tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-wyxl0u r-qklmqi r-18u37iz" style="background-color: rgb(255, 239, 238);"><div class="css-g5y9jx r-1ml3abn r-b5h31w r-9aemit r-1acpoxo" style="justify-content: center;"><div class="css-g5y9jx r-z2wwpe r-3da1kt r-1jg9483" style="box-shadow: rgba(255, 59, 48, 0.5) 0px 0px 4px; background-color: rgb(255, 59, 48);"></div></div><div class="css-g5y9jx r-s7upil r-1ml3abn r-1ubuhtd"><div dir="auto" class="css-146c3p1 r-nzc9jp r-1b43r93 r-1kfrs79 r-3ucsff">TEST-SABAH-VAR<span class="css-1jxf684" style="color: rgb(0, 113, 227); font-weight: 700;">DIYA</span></div><div dir="auto" class="css-146c3p1 r-dnmrzs r-1udh08x r-1udbk01 r-3s2u2q r-1iln25a r-wj0rgd r-nzc9jp r-1enofrn r-1bymd8e">ENG HAVACILIK</div></div><div class="css-g5y9jx r-jvujs6 r-1ml3abn r-1ubuhtd"><div dir="auto" class="css-146c3p1 r-1ui81sj r-nzc9jp r-n6v787 r-1kfrs79">23 Kas 2026</div><div dir="auto" class="css-146c3p1 r-1eoo425 r-nzc9jp r-1gkfh8e r-1bymd8e">Giriş: 23 Kas 2026</div></div><div class="css-g5y9jx r-n4f97k r-1ml3abn r-1ubuhtd" style="align-items: flex-end;"><div dir="auto" class="css-146c3p1 r-nzc9jp r-1b43r93 r-1kfrs79">0 <span class="css-1jxf684 r-1eoo425 r-1enofrn r-16dba41">USD</span></div></div><div class="css-g5y9jx r-bztko3 r-1ml3abn r-1pyaxff r-rwqe4o" style="align-items: center; justify-content: center;"><button aria-label="Sipariş işlemleri" role="button" tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-1xfd6ze r-mabqd8 r-1777fci r-1yvhtrz" type="button"><div dir="auto" class="css-146c3p1 r-lrvibr" style="font-size: 18px; color: rgb(174, 174, 178); font-family: material-community; font-weight: normal; font-style: normal;">󰇘</div></button></div></div><div tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-wyxl0u r-qklmqi r-18u37iz" style="background-color: rgb(255, 239, 238);"><div class="css-g5y9jx r-1ml3abn r-b5h31w r-9aemit r-1acpoxo" style="justify-content: center;"><div class="css-g5y9jx r-z2wwpe r-3da1kt r-1jg9483" style="box-shadow: rgba(255, 59, 48, 0.5) 0px 0px 4px; background-color: rgb(255, 59, 48);"></div></div><div class="css-g5y9jx r-s7upil r-1ml3abn r-1ubuhtd"><div dir="auto" class="css-146c3p1 r-nzc9jp r-1b43r93 r-1kfrs79 r-3ucsff">SD-0018<span class="css-1jxf684" style="color: rgb(0, 113, 227); font-weight: 700;">4895</span></div><div dir="auto" class="css-146c3p1 r-dnmrzs r-1udh08x r-1udbk01 r-3s2u2q r-1iln25a r-wj0rgd r-nzc9jp r-1enofrn r-1bymd8e">Alp Havacılık Sanayi ve Ticaret A.Ş.</div></div><div class="css-g5y9jx r-jvujs6 r-1ml3abn r-1ubuhtd"><div dir="auto" class="css-146c3p1 r-1ui81sj r-nzc9jp r-n6v787 r-1kfrs79">18 Kas 2026</div><div dir="auto" class="css-146c3p1 r-1eoo425 r-nzc9jp r-1gkfh8e r-1bymd8e">Giriş: 23 Kas 2026</div></div><div class="css-g5y9jx r-n4f97k r-1ml3abn r-1ubuhtd" style="align-items: flex-end;"><div dir="auto" class="css-146c3p1 r-nzc9jp r-1b43r93 r-1kfrs79">2.240 <span class="css-1jxf684 r-1eoo425 r-1enofrn r-16dba41">USD</span></div></div><div class="css-g5y9jx r-bztko3 r-1ml3abn r-1pyaxff r-rwqe4o" style="align-items: center; justify-content: center;"><button aria-label="Sipariş işlemleri" role="button" tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-1xfd6ze r-mabqd8 r-1777fci r-1yvhtrz" type="button"><div dir="auto" class="css-146c3p1 r-lrvibr" style="font-size: 18px; color: rgb(174, 174, 178); font-family: material-community; font-weight: normal; font-style: normal;">󰇘</div></button></div></div><div tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-wyxl0u r-qklmqi r-18u37iz"><div class="css-g5y9jx r-1ml3abn r-b5h31w r-9aemit r-1acpoxo" style="justify-content: center;"><div class="css-g5y9jx r-z2wwpe r-3da1kt r-1jg9483" style="box-shadow: rgba(255, 149, 0, 0.5) 0px 0px 4px; background-color: rgb(255, 149, 0);"></div></div><div class="css-g5y9jx r-s7upil r-1ml3abn r-1ubuhtd"><div dir="auto" class="css-146c3p1 r-nzc9jp r-1b43r93 r-1kfrs79 r-3ucsff">26Y022<span class="css-1jxf684" style="color: rgb(0, 113, 227); font-weight: 700;">5C28</span></div><div dir="auto" class="css-146c3p1 r-dnmrzs r-1udh08x r-1udbk01 r-3s2u2q r-1iln25a r-wj0rgd r-nzc9jp r-1enofrn r-1bymd8e">ASELSAN Elektronik Sanayi ve Ticaret A.Ş.</div></div><div class="css-g5y9jx r-jvujs6 r-1ml3abn r-1ubuhtd"><div dir="auto" class="css-146c3p1 r-1ui81sj r-nzc9jp r-n6v787 r-1kfrs79">17 Kas 2026</div><div dir="auto" class="css-146c3p1 r-1eoo425 r-nzc9jp r-1gkfh8e r-1bymd8e">Giriş: 18 Kas 2026</div></div><div class="css-g5y9jx r-n4f97k r-1ml3abn r-1ubuhtd" style="align-items: flex-end;"><div dir="auto" class="css-146c3p1 r-nzc9jp r-1b43r93 r-1kfrs79">13.744 <span class="css-1jxf684 r-1eoo425 r-1enofrn r-16dba41">USD</span></div></div><div class="css-g5y9jx r-bztko3 r-1ml3abn r-1pyaxff r-rwqe4o" style="align-items: center; justify-content: center;"><button aria-label="Sipariş işlemleri" role="button" tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-1xfd6ze r-mabqd8 r-1777fci r-1yvhtrz" type="button"><div dir="auto" class="css-146c3p1 r-lrvibr" style="font-size: 18px; color: rgb(174, 174, 178); font-family: material-community; font-weight: normal; font-style: normal;">󰇘</div></button></div></div><div tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-wyxl0u r-qklmqi r-18u37iz"><div class="css-g5y9jx r-1ml3abn r-b5h31w r-9aemit r-1acpoxo" style="justify-content: center;"><div class="css-g5y9jx r-z2wwpe r-3da1kt r-1jg9483" style="box-shadow: rgba(255, 149, 0, 0.5) 0px 0px 4px; background-color: rgb(255, 149, 0);"></div></div><div class="css-g5y9jx r-s7upil r-1ml3abn r-1ubuhtd"><div dir="auto" class="css-146c3p1 r-nzc9jp r-1b43r93 r-1kfrs79 r-3ucsff">26Y034<span class="css-1jxf684" style="color: rgb(0, 113, 227); font-weight: 700;">0B84</span></div><div dir="auto" class="css-146c3p1 r-dnmrzs r-1udh08x r-1udbk01 r-3s2u2q r-1iln25a r-wj0rgd r-nzc9jp r-1enofrn r-1bymd8e">ASELSAN Elektronik Sanayi ve Ticaret A.Ş.</div></div><div class="css-g5y9jx r-jvujs6 r-1ml3abn r-1ubuhtd"><div dir="auto" class="css-146c3p1 r-1ui81sj r-nzc9jp r-n6v787 r-1kfrs79">17 Kas 2026</div><div dir="auto" class="css-146c3p1 r-1eoo425 r-nzc9jp r-1gkfh8e r-1bymd8e">Giriş: 18 Kas 2026</div></div><div class="css-g5y9jx r-n4f97k r-1ml3abn r-1ubuhtd" style="align-items: flex-end;"><div dir="auto" class="css-146c3p1 r-nzc9jp r-1b43r93 r-1kfrs79">67.760 <span class="css-1jxf684 r-1eoo425 r-1enofrn r-16dba41">USD</span></div></div><div class="css-g5y9jx r-bztko3 r-1ml3abn r-1pyaxff r-rwqe4o" style="align-items: center; justify-content: center;"><button aria-label="Sipariş işlemleri" role="button" tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-1xfd6ze r-mabqd8 r-1777fci r-1yvhtrz" type="button"><div dir="auto" class="css-146c3p1 r-lrvibr" style="font-size: 18px; color: rgb(174, 174, 178); font-family: material-community; font-weight: normal; font-style: normal;">󰇘</div></button></div></div><div tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-wyxl0u r-qklmqi r-18u37iz"><div class="css-g5y9jx r-1ml3abn r-b5h31w r-9aemit r-1acpoxo" style="justify-content: center;"><div class="css-g5y9jx r-z2wwpe r-3da1kt r-1jg9483" style="box-shadow: rgba(255, 149, 0, 0.5) 0px 0px 4px; background-color: rgb(255, 149, 0);"></div></div><div class="css-g5y9jx r-s7upil r-1ml3abn r-1ubuhtd"><div dir="auto" class="css-146c3p1 r-nzc9jp r-1b43r93 r-1kfrs79 r-3ucsff">TEST-ENG-<span class="css-1jxf684" style="color: rgb(0, 113, 227); font-weight: 700;">TEST</span></div><div dir="auto" class="css-146c3p1 r-dnmrzs r-1udh08x r-1udbk01 r-3s2u2q r-1iln25a r-wj0rgd r-nzc9jp r-1enofrn r-1bymd8e">ENG HAVACILIK</div></div><div class="css-g5y9jx r-jvujs6 r-1ml3abn r-1ubuhtd"><div dir="auto" class="css-146c3p1 r-1ui81sj r-nzc9jp r-n6v787 r-1kfrs79">17 Kas 2026</div><div dir="auto" class="css-146c3p1 r-1eoo425 r-nzc9jp r-1gkfh8e r-1bymd8e">Giriş: 17 Kas 2026</div></div><div class="css-g5y9jx r-n4f97k r-1ml3abn r-1ubuhtd" style="align-items: flex-end;"><div dir="auto" class="css-146c3p1 r-nzc9jp r-1b43r93 r-1kfrs79">1.750 <span class="css-1jxf684 r-1eoo425 r-1enofrn r-16dba41">USD</span></div></div><div class="css-g5y9jx r-bztko3 r-1ml3abn r-1pyaxff r-rwqe4o" style="align-items: center; justify-content: center;"><button aria-label="Sipariş işlemleri" role="button" tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-1xfd6ze r-mabqd8 r-1777fci r-1yvhtrz" type="button"><div dir="auto" class="css-146c3p1 r-lrvibr" style="font-size: 18px; color: rgb(174, 174, 178); font-family: material-community; font-weight: normal; font-style: normal;">󰇘</div></button></div></div><div tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-wyxl0u r-qklmqi r-18u37iz"><div class="css-g5y9jx r-1ml3abn r-b5h31w r-9aemit r-1acpoxo" style="justify-content: center;"><div class="css-g5y9jx r-z2wwpe r-3da1kt r-1jg9483" style="box-shadow: rgba(52, 199, 89, 0.5) 0px 0px 4px; background-color: rgb(52, 199, 89);"></div></div><div class="css-g5y9jx r-s7upil r-1ml3abn r-1ubuhtd"><div dir="auto" class="css-146c3p1 r-nzc9jp r-1b43r93 r-1kfrs79 r-3ucsff">TEST-ENG-B<span class="css-1jxf684" style="color: rgb(0, 113, 227); font-weight: 700;">ELGE</span></div><div dir="auto" class="css-146c3p1 r-dnmrzs r-1udh08x r-1udbk01 r-3s2u2q r-1iln25a r-wj0rgd r-nzc9jp r-1enofrn r-1bymd8e">ENG HAVACILIK</div></div><div class="css-g5y9jx r-jvujs6 r-1ml3abn r-1ubuhtd"><div dir="auto" class="css-146c3p1 r-1ui81sj r-nzc9jp r-n6v787 r-1kfrs79">17 Kas 2026</div><div dir="auto" class="css-146c3p1 r-1eoo425 r-nzc9jp r-1gkfh8e r-1bymd8e">Giriş: 17 Kas 2026</div></div><div class="css-g5y9jx r-n4f97k r-1ml3abn r-1ubuhtd" style="align-items: flex-end;"><div dir="auto" class="css-146c3p1 r-nzc9jp r-1b43r93 r-1kfrs79">0 <span class="css-1jxf684 r-1eoo425 r-1enofrn r-16dba41">TRY</span></div></div><div class="css-g5y9jx r-bztko3 r-1ml3abn r-1pyaxff r-rwqe4o" style="align-items: center; justify-content: center;"><button aria-label="Sipariş işlemleri" role="button" tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-1xfd6ze r-mabqd8 r-1777fci r-1yvhtrz" type="button"><div dir="auto" class="css-146c3p1 r-lrvibr" style="font-size: 18px; color: rgb(174, 174, 178); font-family: material-community; font-weight: normal; font-style: normal;">󰇘</div></button></div></div><div tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-wyxl0u r-qklmqi r-18u37iz"><div class="css-g5y9jx r-1ml3abn r-b5h31w r-9aemit r-1acpoxo" style="justify-content: center;"><div class="css-g5y9jx r-z2wwpe r-3da1kt r-1jg9483" style="box-shadow: rgba(255, 149, 0, 0.5) 0px 0px 4px; background-color: rgb(255, 149, 0);"></div></div><div class="css-g5y9jx r-s7upil r-1ml3abn r-1ubuhtd"><div dir="auto" class="css-146c3p1 r-nzc9jp r-1b43r93 r-1kfrs79 r-3ucsff">YS-R2611<span class="css-1jxf684" style="color: rgb(0, 113, 227); font-weight: 700;">0670</span></div><div dir="auto" class="css-146c3p1 r-dnmrzs r-1udh08x r-1udbk01 r-3s2u2q r-1iln25a r-wj0rgd r-nzc9jp r-1enofrn r-1bymd8e">Alp Havacılık Sanayi ve Ticaret A.Ş.</div></div><div class="css-g5y9jx r-jvujs6 r-1ml3abn r-1ubuhtd"><div dir="auto" class="css-146c3p1 r-1ui81sj r-nzc9jp r-n6v787 r-1kfrs79">16 Kas 2026</div><div dir="auto" class="css-146c3p1 r-1eoo425 r-nzc9jp r-1gkfh8e r-1bymd8e">Giriş: 16 Kas 2026</div></div><div class="css-g5y9jx r-n4f97k r-1ml3abn r-1ubuhtd" style="align-items: flex-end;"><div dir="auto" class="css-146c3p1 r-nzc9jp r-1b43r93 r-1kfrs79">174 <span class="css-1jxf684 r-1eoo425 r-1enofrn r-16dba41">USD</span></div></div><div class="css-g5y9jx r-bztko3 r-1ml3abn r-1pyaxff r-rwqe4o" style="align-items: center; justify-content: center;"><button aria-label="Sipariş işlemleri" role="button" tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-1xfd6ze r-mabqd8 r-1777fci r-1yvhtrz" type="button"><div dir="auto" class="css-146c3p1 r-lrvibr" style="font-size: 18px; color: rgb(174, 174, 178); font-family: material-community; font-weight: normal; font-style: normal;">󰇘</div></button></div></div><div tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-wyxl0u r-qklmqi r-18u37iz"><div class="css-g5y9jx r-1ml3abn r-b5h31w r-9aemit r-1acpoxo" style="justify-content: center;"><div class="css-g5y9jx r-z2wwpe r-3da1kt r-1jg9483" style="box-shadow: rgba(255, 149, 0, 0.5) 0px 0px 4px; background-color: rgb(255, 149, 0);"></div></div><div class="css-g5y9jx r-s7upil r-1ml3abn r-1ubuhtd"><div dir="auto" class="css-146c3p1 r-nzc9jp r-1b43r93 r-1kfrs79 r-3ucsff">YS-R2611<span class="css-1jxf684" style="color: rgb(0, 113, 227); font-weight: 700;">0550</span></div><div dir="auto" class="css-146c3p1 r-dnmrzs r-1udh08x r-1udbk01 r-3s2u2q r-1iln25a r-wj0rgd r-nzc9jp r-1enofrn r-1bymd8e">Alp Havacılık Sanayi ve Ticaret A.Ş.</div></div><div class="css-g5y9jx r-jvujs6 r-1ml3abn r-1ubuhtd"><div dir="auto" class="css-146c3p1 r-1ui81sj r-nzc9jp r-n6v787 r-1kfrs79">16 Kas 2026</div><div dir="auto" class="css-146c3p1 r-1eoo425 r-nzc9jp r-1gkfh8e r-1bymd8e">Giriş: 16 Kas 2026</div></div><div class="css-g5y9jx r-n4f97k r-1ml3abn r-1ubuhtd" style="align-items: flex-end;"><div dir="auto" class="css-146c3p1 r-nzc9jp r-1b43r93 r-1kfrs79">4.800 <span class="css-1jxf684 r-1eoo425 r-1enofrn r-16dba41">USD</span></div></div><div class="css-g5y9jx r-bztko3 r-1ml3abn r-1pyaxff r-rwqe4o" style="align-items: center; justify-content: center;"><button aria-label="Sipariş işlemleri" role="button" tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-1xfd6ze r-mabqd8 r-1777fci r-1yvhtrz" type="button"><div dir="auto" class="css-146c3p1 r-lrvibr" style="font-size: 18px; color: rgb(174, 174, 178); font-family: material-community; font-weight: normal; font-style: normal;">󰇘</div></button></div></div><div tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-wyxl0u r-qklmqi r-18u37iz"><div class="css-g5y9jx r-1ml3abn r-b5h31w r-9aemit r-1acpoxo" style="justify-content: center;"><div class="css-g5y9jx r-z2wwpe r-3da1kt r-1jg9483" style="box-shadow: rgba(255, 149, 0, 0.5) 0px 0px 4px; background-color: rgb(255, 149, 0);"></div></div><div class="css-g5y9jx r-s7upil r-1ml3abn r-1ubuhtd"><div dir="auto" class="css-146c3p1 r-nzc9jp r-1b43r93 r-1kfrs79 r-3ucsff">26Y010<span class="css-1jxf684" style="color: rgb(0, 113, 227); font-weight: 700;">7C35</span></div><div dir="auto" class="css-146c3p1 r-dnmrzs r-1udh08x r-1udbk01 r-3s2u2q r-1iln25a r-wj0rgd r-nzc9jp r-1enofrn r-1bymd8e">ASELSAN Elektronik Sanayi ve Ticaret A.Ş.</div></div><div class="css-g5y9jx r-jvujs6 r-1ml3abn r-1ubuhtd"><div dir="auto" class="css-146c3p1 r-1ui81sj r-nzc9jp r-n6v787 r-1kfrs79">14 Kas 2026</div><div dir="auto" class="css-146c3p1 r-1eoo425 r-nzc9jp r-1gkfh8e r-1bymd8e">Giriş: 18 Kas 2026</div></div><div class="css-g5y9jx r-n4f97k r-1ml3abn r-1ubuhtd" style="align-items: flex-end;"><div dir="auto" class="css-146c3p1 r-nzc9jp r-1b43r93 r-1kfrs79">592.000 <span class="css-1jxf684 r-1eoo425 r-1enofrn r-16dba41">USD</span></div></div><div class="css-g5y9jx r-bztko3 r-1ml3abn r-1pyaxff r-rwqe4o" style="align-items: center; justify-content: center;"><button aria-label="Sipariş işlemleri" role="button" tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-1xfd6ze r-mabqd8 r-1777fci r-1yvhtrz" type="button"><div dir="auto" class="css-146c3p1 r-lrvibr" style="font-size: 18px; color: rgb(174, 174, 178); font-family: material-community; font-weight: normal; font-style: normal;">󰇘</div></button></div></div><div tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-wyxl0u r-qklmqi r-18u37iz"><div class="css-g5y9jx r-1ml3abn r-b5h31w r-9aemit r-1acpoxo" style="justify-content: center;"><div class="css-g5y9jx r-z2wwpe r-3da1kt r-1jg9483" style="box-shadow: rgba(255, 149, 0, 0.5) 0px 0px 4px; background-color: rgb(255, 149, 0);"></div></div><div class="css-g5y9jx r-s7upil r-1ml3abn r-1ubuhtd"><div dir="auto" class="css-146c3p1 r-nzc9jp r-1b43r93 r-1kfrs79 r-3ucsff">26Y027<span class="css-1jxf684" style="color: rgb(0, 113, 227); font-weight: 700;">3B38</span></div><div dir="auto" class="css-146c3p1 r-dnmrzs r-1udh08x r-1udbk01 r-3s2u2q r-1iln25a r-wj0rgd r-nzc9jp r-1enofrn r-1bymd8e">ASELSAN Elektronik Sanayi ve Ticaret A.Ş.</div></div><div class="css-g5y9jx r-jvujs6 r-1ml3abn r-1ubuhtd"><div dir="auto" class="css-146c3p1 r-1ui81sj r-nzc9jp r-n6v787 r-1kfrs79">12 Kas 2026</div><div dir="auto" class="css-146c3p1 r-1eoo425 r-nzc9jp r-1gkfh8e r-1bymd8e">Giriş: 19 Kas 2026</div></div><div class="css-g5y9jx r-n4f97k r-1ml3abn r-1ubuhtd" style="align-items: flex-end;"><div dir="auto" class="css-146c3p1 r-nzc9jp r-1b43r93 r-1kfrs79">117.600 <span class="css-1jxf684 r-1eoo425 r-1enofrn r-16dba41">USD</span></div></div><div class="css-g5y9jx r-bztko3 r-1ml3abn r-1pyaxff r-rwqe4o" style="align-items: center; justify-content: center;"><button aria-label="Sipariş işlemleri" role="button" tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-1xfd6ze r-mabqd8 r-1777fci r-1yvhtrz" type="button"><div dir="auto" class="css-146c3p1 r-lrvibr" style="font-size: 18px; color: rgb(174, 174, 178); font-family: material-community; font-weight: normal; font-style: normal;">󰇘</div></button></div></div><div tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-wyxl0u r-qklmqi r-18u37iz"><div class="css-g5y9jx r-1ml3abn r-b5h31w r-9aemit r-1acpoxo" style="justify-content: center;"><div class="css-g5y9jx r-z2wwpe r-3da1kt r-1jg9483" style="box-shadow: rgba(255, 149, 0, 0.5) 0px 0px 4px; background-color: rgb(255, 149, 0);"></div></div><div class="css-g5y9jx r-s7upil r-1ml3abn r-1ubuhtd"><div dir="auto" class="css-146c3p1 r-nzc9jp r-1b43r93 r-1kfrs79 r-3ucsff">SD-0018<span class="css-1jxf684" style="color: rgb(0, 113, 227); font-weight: 700;">4203</span></div><div dir="auto" class="css-146c3p1 r-dnmrzs r-1udh08x r-1udbk01 r-3s2u2q r-1iln25a r-wj0rgd r-nzc9jp r-1enofrn r-1bymd8e">Alp Havacılık Sanayi ve Ticaret A.Ş.</div></div><div class="css-g5y9jx r-jvujs6 r-1ml3abn r-1ubuhtd"><div dir="auto" class="css-146c3p1 r-1ui81sj r-nzc9jp r-n6v787 r-1kfrs79">12 Kas 2026</div><div dir="auto" class="css-146c3p1 r-1eoo425 r-nzc9jp r-1gkfh8e r-1bymd8e">Giriş: 16 Kas 2026</div></div><div class="css-g5y9jx r-n4f97k r-1ml3abn r-1ubuhtd" style="align-items: flex-end;"><div dir="auto" class="css-146c3p1 r-nzc9jp r-1b43r93 r-1kfrs79">1.192 <span class="css-1jxf684 r-1eoo425 r-1enofrn r-16dba41">USD</span></div></div><div class="css-g5y9jx r-bztko3 r-1ml3abn r-1pyaxff r-rwqe4o" style="align-items: center; justify-content: center;"><button aria-label="Sipariş işlemleri" role="button" tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-1xfd6ze r-mabqd8 r-1777fci r-1yvhtrz" type="button"><div dir="auto" class="css-146c3p1 r-lrvibr" style="font-size: 18px; color: rgb(174, 174, 178); font-family: material-community; font-weight: normal; font-style: normal;">󰇘</div></button></div></div></div></div></div><div class="css-g5y9jx r-1awozwy r-tv996b r-5kkj8d r-18u37iz r-1wtj0ep r-1mmae3n r-u9wvl5"><div class="css-g5y9jx" style="flex-direction: row; align-items: center; gap: 6px;"><div dir="auto" class="css-146c3p1" style="font-size: 13px; color: rgb(110, 110, 115);">Sayfa başına</div><div tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73" style="padding: 4px 8px; border-width: 1px; border-color: rgb(232, 232, 237); border-radius: 6px;"><div dir="auto" class="css-146c3p1" style="font-size: 13px; color: rgb(29, 29, 31);">25</div></div></div><div class="css-g5y9jx" style="flex-direction: row; align-items: center; gap: 4px;"><div dir="auto" class="css-146c3p1" style="font-size: 13px; color: rgb(110, 110, 115); margin-right: 12px;">1–25 / 237</div><div aria-disabled="true" tabindex="-1" class="css-g5y9jx r-12vffkv r-1awozwy r-1xfd6ze r-mabqd8 r-1777fci r-4wgw6l r-is05cd" style="opacity: 0.3;"><div dir="auto" class="css-146c3p1 r-lrvibr" style="font-size: 16px; color: rgb(110, 110, 115); font-family: material-community; font-weight: normal; font-style: normal;">󰅁</div></div><div tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-1xfd6ze r-mabqd8 r-1777fci r-4wgw6l r-is05cd r-2q69j6"><div dir="auto" class="css-146c3p1 r-nzc9jp r-n6v787" style="color: rgb(255, 255, 255); font-weight: 600;">1</div></div><div tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-1xfd6ze r-mabqd8 r-1777fci r-4wgw6l r-is05cd"><div dir="auto" class="css-146c3p1 r-wj0rgd r-nzc9jp r-n6v787 r-majxgm">2</div></div><div tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-1xfd6ze r-mabqd8 r-1777fci r-4wgw6l r-is05cd"><div dir="auto" class="css-146c3p1 r-wj0rgd r-nzc9jp r-n6v787 r-majxgm">3</div></div><div tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-1xfd6ze r-mabqd8 r-1777fci r-4wgw6l r-is05cd"><div dir="auto" class="css-146c3p1 r-wj0rgd r-nzc9jp r-n6v787 r-majxgm">4</div></div><div tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-1xfd6ze r-mabqd8 r-1777fci r-4wgw6l r-is05cd"><div dir="auto" class="css-146c3p1 r-wj0rgd r-nzc9jp r-n6v787 r-majxgm">5</div></div><div tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-1xfd6ze r-mabqd8 r-1777fci r-4wgw6l r-is05cd"><div dir="auto" class="css-146c3p1 r-lrvibr" style="font-size: 16px; color: rgb(110, 110, 115); font-family: material-community; font-weight: normal; font-style: normal;">󰅂</div></div></div></div></div></div></div></div></div><div tabindex="0" class="css-g5y9jx r-1i6wzkk r-lrvibr r-1loqt21 r-1otgn73 r-1awozwy r-1llaxt6 r-1u8kdu r-6agvqa r-uvuy5l r-1777fci r-u8s1d r-yj30ev r-cfp7ip r-1sg8ghl" style="background-color: rgb(72, 73, 245); transition-duration: 0s;"><svg width="32" height="32" viewBox="0 0 75 60" fill="none"><defs><linearGradient x1="0%" y1="0%" x2="100%" y2="100%" id="gGradientFlowApp"><stop offset="0%" stop-color="#ffffff" stop-opacity="1"></stop><stop offset="100%" stop-color="#E0E7FF" stop-opacity="1"></stop></linearGradient></defs><path fill-rule="evenodd" clip-rule="evenodd" d="M62 3C65.5 2.96 69 3 72.5 3.15C68.3 5.1 64.6 7.8 61.3 11.5C58.2 8.1 54.5 5.5 50 3.6C54 3.4 58 3.2 62 3Z" fill="url(#gGradientFlowApp)"></path><path fill-rule="evenodd" clip-rule="evenodd" d="M48 8.5C48.6 8.46 49.2 8.5 49.8 8.62C50.05 8.87 50.05 9.12 49.8 9.37C35.2 13.3 23.1 20.2 13.5 30.5C10.5 33.7 8.8 37.2 8.3 39.1C7.8 41 8.3 42.5 9.8 43.6C10.9 44.4 11.8 44.9 13.3 45.2C18.2 46.3 22.9 45.6 27.7 44.5C37.5 41.9 46.4 37.8 54.7 32C55.3 31.4 56.3 30.7 56.3 29.9C56.3 29.4 55.9 28.9 55.3 28.8C51.5 28.5 47.7 28.2 43.9 27.9C48.5 27.4 53.1 27.3 57.7 27.5C60.1 27.6 60.5 29 59.5 30.9C59.1 31.5 58.6 32.1 58 32.6C47 41.2 34.4 46.6 20.1 48.3C14.9 49 7.5 48.1 5 45.7C2.4 43.2 1.8 40.4 3 36.9C5 32.6 8 29 11.7 26C21.8 18 33.3 12.3 48 8.5Z" fill="url(#gGradientFlowApp)"></path></svg><div class="css-g5y9jx r-1awozwy r-14lw9ot r-1mxhqmb r-1swv7u1 r-18yzcnr r-1777fci r-u8s1d r-1c7ggc8 r-8jfcpp r-yc9v9c"><div dir="auto" class="css-146c3p1 r-1ois7e2 r-1enofrn r-1vr29t4">P</div></div></div></div></div></div></div></div></div>
+  <script src="/_expo/static/js/web/AppEntry-555d08cfa545f416c96f8aa98c5e118f.js" defer=""></script>
+
+
+<div style="position: fixed; left: 0px; top: 0px; width: 0px; height: 0px; z-index: -1; overflow: hidden; visibility: hidden; transition-duration: 0.05s; transition-property: padding; transition-delay: 0s; padding-top: env(safe-area-inset-top); padding-bottom: env(safe-area-inset-bottom); padding-left: env(safe-area-inset-left); padding-right: env(safe-area-inset-right);"></div><div data-pf-bildirim-katmani="top right" role="region" aria-label="Bildirimler" style="position: fixed; z-index: 2147483000; display: flex; flex-direction: column; gap: 8px; pointer-events: none; max-width: calc(-32px + 100vw); top: 16px; right: 16px; align-items: flex-end;"></div><div></div></body></html>
+<body data-theme-id="light">
+    <!-- Use static rendering with Expo Router to support running without JavaScript. -->
+    <noscript>
+      You need to enable JavaScript to run this app.
+    </noscript>
+    <!-- The root element for your Expo app. -->
+    <div id="root"><div class="css-g5y9jx" style="flex: 1 1 0%;"><div class="css-g5y9jx r-13awgt0"><div class="css-g5y9jx r-13awgt0"><div class="css-g5y9jx r-13awgt0 r-12vffkv"><div class="css-g5y9jx r-1fvujvx r-13awgt0 r-18u37iz r-1udh08x r-bnwqim"><div class="css-g5y9jx" style="background-color: rgb(255, 255, 255); border-right-width: 1px; border-right-color: rgb(240, 240, 245); flex-shrink: 0; height: 100%; z-index: 60; overflow: hidden; width: 220px; transition-property: width; transition-duration: 0.24s; transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);"><div class="css-g5y9jx r-13awgt0" style="width: 220px;"><div class="css-g5y9jx r-1awozwy r-wyxl0u r-qklmqi r-18u37iz r-1q142lx r-uaa2di r-10gryf7 r-3pj75a"><div tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-1dzdj1l r-13awgt0 r-18u37iz r-uaa2di r-ytbthy"><div class="css-g5y9jx r-1awozwy r-1niwhzg r-t23y2h r-h0d30l r-1777fci r-1iww7jx"><svg width="28" height="28" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" stroke="#0071e3" stroke-width="2.5"></circle><path d="M8 12L11 15L16 10" stroke="#0071e3" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"></path></svg></div><div dir="auto" class="css-146c3p1 r-1ui81sj r-nzc9jp r-1inkyih r-b88u0q r-12sm5po">ENG Flow</div></div><div tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-14lw9ot r-1lzagxa r-1xfd6ze r-rs99b7 r-h0d30l r-1777fci r-1iww7jx"><div dir="auto" class="css-146c3p1 r-lrvibr" style="font-size: 16px; color: rgb(110, 110, 115); font-family: material-community; font-weight: normal; font-style: normal;">󰅁</div></div></div><div class="css-g5y9jx r-150rngu r-eqz5dr r-16y2uox r-1wbh5a2 r-11yh6sk r-1rnoaur r-agouwx r-13awgt0 r-2eszeu"><div class="css-g5y9jx r-bztko3 r-11f147o r-is05cd"><div class="css-g5y9jx r-f1odvy r-bztko3"><div tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-1xfd6ze r-18u37iz r-uaa2di r-1nrc83j r-1s5swlz r-3o4zer r-bnwqim r-15zivkp"><div dir="auto" class="css-146c3p1 r-q4m81j r-12ym1je r-lrvibr" style="font-size: 18px; color: rgb(110, 110, 115); font-family: material-community; font-weight: normal; font-style: normal;">󰨝</div><div dir="auto" class="css-146c3p1 r-dnmrzs r-1udh08x r-1udbk01 r-3s2u2q r-1iln25a r-wj0rgd r-13awgt0 r-nzc9jp r-n6v787 r-majxgm">Dashboard</div></div></div><div class="css-g5y9jx r-1td86yu r-109y4c4 r-ws14 r-jusfrs"></div><div class="css-g5y9jx r-f1odvy r-bztko3"><div dir="auto" class="css-146c3p1 r-1eoo425 r-nzc9jp r-10x49cs r-b88u0q r-1smd7e2 r-vuvdlw r-3o4zer">ÜRETİM</div><div tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-1xfd6ze r-18u37iz r-uaa2di r-zl2h9q r-1nrc83j r-1s5swlz r-3o4zer r-bnwqim r-1yp23be"><div dir="auto" class="css-146c3p1 r-q4m81j r-12ym1je r-lrvibr" style="font-size: 18px; color: rgb(0, 113, 227); font-family: material-community; font-weight: normal; font-style: normal;">󰧮</div><div dir="auto" class="css-146c3p1 r-dnmrzs r-1udh08x r-1udbk01 r-3s2u2q r-1iln25a r-13awgt0 r-nzc9jp r-n6v787 r-1mei8pz r-1kfrs79">Siparişler</div><div dir="auto" class="css-146c3p1 r-1eoo425 r-nzc9jp r-1gkfh8e r-1kfrs79 r-1jj8364">237</div></div><div tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-1xfd6ze r-18u37iz r-uaa2di r-zl2h9q r-1nrc83j r-1s5swlz r-3o4zer r-bnwqim"><div dir="auto" class="css-146c3p1 r-q4m81j r-12ym1je r-lrvibr" style="font-size: 18px; color: rgb(110, 110, 115); font-family: material-community; font-weight: normal; font-style: normal;">󰺓</div><div dir="auto" class="css-146c3p1 r-dnmrzs r-1udh08x r-1udbk01 r-3s2u2q r-1iln25a r-wj0rgd r-13awgt0 r-nzc9jp r-n6v787 r-majxgm">Sipariş Takip</div></div><div tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-1xfd6ze r-18u37iz r-uaa2di r-zl2h9q r-1nrc83j r-1s5swlz r-3o4zer r-bnwqim"><div dir="auto" class="css-146c3p1 r-q4m81j r-12ym1je r-lrvibr" style="font-size: 18px; color: rgb(110, 110, 115); font-family: material-community; font-weight: normal; font-style: normal;">󰓱</div><div dir="auto" class="css-146c3p1 r-dnmrzs r-1udh08x r-1udbk01 r-3s2u2q r-1iln25a r-wj0rgd r-13awgt0 r-nzc9jp r-n6v787 r-majxgm">Sipariş Tabloları</div></div><div tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-1xfd6ze r-18u37iz r-uaa2di r-zl2h9q r-1nrc83j r-1s5swlz r-3o4zer r-bnwqim"><div dir="auto" class="css-146c3p1 r-q4m81j r-12ym1je r-lrvibr" style="font-size: 18px; color: rgb(110, 110, 115); font-family: material-community; font-weight: normal; font-style: normal;">󱄗</div><div dir="auto" class="css-146c3p1 r-dnmrzs r-1udh08x r-1udbk01 r-3s2u2q r-1iln25a r-wj0rgd r-13awgt0 r-nzc9jp r-n6v787 r-majxgm">İş Planlama</div></div><div tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-1xfd6ze r-18u37iz r-uaa2di r-zl2h9q r-1nrc83j r-1s5swlz r-3o4zer r-bnwqim"><div dir="auto" class="css-146c3p1 r-q4m81j r-12ym1je r-lrvibr" style="font-size: 18px; color: rgb(110, 110, 115); font-family: material-community; font-weight: normal; font-style: normal;">󱁜</div><div dir="auto" class="css-146c3p1 r-dnmrzs r-1udh08x r-1udbk01 r-3s2u2q r-1iln25a r-wj0rgd r-13awgt0 r-nzc9jp r-n6v787 r-majxgm">Operasyonlar</div></div><div tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-1xfd6ze r-18u37iz r-uaa2di r-zl2h9q r-1nrc83j r-1s5swlz r-3o4zer r-bnwqim"><div dir="auto" class="css-146c3p1 r-q4m81j r-12ym1je r-lrvibr" style="font-size: 18px; color: rgb(110, 110, 115); font-family: material-community; font-weight: normal; font-style: normal;">󰉕</div><div dir="auto" class="css-146c3p1 r-dnmrzs r-1udh08x r-1udbk01 r-3s2u2q r-1iln25a r-wj0rgd r-13awgt0 r-nzc9jp r-n6v787 r-majxgm">Dosya Yönetimi</div></div><div tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-1xfd6ze r-18u37iz r-uaa2di r-zl2h9q r-1nrc83j r-1s5swlz r-3o4zer r-bnwqim"><div dir="auto" class="css-146c3p1 r-q4m81j r-12ym1je r-lrvibr" style="font-size: 18px; color: rgb(110, 110, 115); font-family: material-community; font-weight: normal; font-style: normal;">󰨇</div><div dir="auto" class="css-146c3p1 r-dnmrzs r-1udh08x r-1udbk01 r-3s2u2q r-1iln25a r-wj0rgd r-13awgt0 r-nzc9jp r-n6v787 r-majxgm">Tezgahlar</div></div><div tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-1xfd6ze r-18u37iz r-uaa2di r-zl2h9q r-1nrc83j r-1s5swlz r-3o4zer r-bnwqim"><div dir="auto" class="css-146c3p1 r-q4m81j r-12ym1je r-lrvibr" style="font-size: 18px; color: rgb(110, 110, 115); font-family: material-community; font-weight: normal; font-style: normal;">󱣺</div><div dir="auto" class="css-146c3p1 r-dnmrzs r-1udh08x r-1udbk01 r-3s2u2q r-1iln25a r-wj0rgd r-13awgt0 r-nzc9jp r-n6v787 r-majxgm">Tezgah Logları</div></div><div tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-1xfd6ze r-18u37iz r-uaa2di r-zl2h9q r-1nrc83j r-1s5swlz r-3o4zer r-bnwqim"><div dir="auto" class="css-146c3p1 r-q4m81j r-12ym1je r-lrvibr" style="font-size: 18px; color: rgb(110, 110, 115); font-family: material-community; font-weight: normal; font-style: normal;">󰾁</div><div dir="auto" class="css-146c3p1 r-dnmrzs r-1udh08x r-1udbk01 r-3s2u2q r-1iln25a r-wj0rgd r-13awgt0 r-nzc9jp r-n6v787 r-majxgm">Üretim Holleri</div></div><div tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-1xfd6ze r-18u37iz r-uaa2di r-zl2h9q r-1nrc83j r-1s5swlz r-3o4zer r-bnwqim"><div dir="auto" class="css-146c3p1 r-q4m81j r-12ym1je r-lrvibr" style="font-size: 18px; color: rgb(110, 110, 115); font-family: material-community; font-weight: normal; font-style: normal;">󱥊</div><div dir="auto" class="css-146c3p1 r-dnmrzs r-1udh08x r-1udbk01 r-3s2u2q r-1iln25a r-wj0rgd r-13awgt0 r-nzc9jp r-n6v787 r-majxgm">Üst Yükleniciler</div></div><div tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-1xfd6ze r-18u37iz r-uaa2di r-zl2h9q r-1nrc83j r-1s5swlz r-3o4zer r-bnwqim"><div dir="auto" class="css-146c3p1 r-q4m81j r-12ym1je r-lrvibr" style="font-size: 18px; color: rgb(110, 110, 115); font-family: material-community; font-weight: normal; font-style: normal;">󱊛</div><div dir="auto" class="css-146c3p1 r-dnmrzs r-1udh08x r-1udbk01 r-3s2u2q r-1iln25a r-wj0rgd r-13awgt0 r-nzc9jp r-n6v787 r-majxgm">Alt Yükleniciler</div></div><div class="css-g5y9jx r-1td86yu r-109y4c4 r-ws14 r-jusfrs"></div></div><div class="css-g5y9jx r-f1odvy r-bztko3"><div dir="auto" class="css-146c3p1 r-1eoo425 r-nzc9jp r-10x49cs r-b88u0q r-1smd7e2 r-vuvdlw r-3o4zer">KAYNAKLAR</div><div tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-1xfd6ze r-18u37iz r-uaa2di r-zl2h9q r-1nrc83j r-1s5swlz r-3o4zer r-bnwqim"><div dir="auto" class="css-146c3p1 r-q4m81j r-12ym1je r-lrvibr" style="font-size: 18px; color: rgb(110, 110, 115); font-family: material-community; font-weight: normal; font-style: normal;">󰭘</div><div dir="auto" class="css-146c3p1 r-dnmrzs r-1udh08x r-1udbk01 r-3s2u2q r-1iln25a r-wj0rgd r-13awgt0 r-nzc9jp r-n6v787 r-majxgm">Personel &amp; Kullanıcılar</div></div><div tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-1xfd6ze r-18u37iz r-uaa2di r-zl2h9q r-1nrc83j r-1s5swlz r-3o4zer r-bnwqim"><div dir="auto" class="css-146c3p1 r-q4m81j r-12ym1je r-lrvibr" style="font-size: 18px; color: rgb(110, 110, 115); font-family: material-community; font-weight: normal; font-style: normal;">󰺀</div><div dir="auto" class="css-146c3p1 r-dnmrzs r-1udh08x r-1udbk01 r-3s2u2q r-1iln25a r-wj0rgd r-13awgt0 r-nzc9jp r-n6v787 r-majxgm">Departmanlar</div></div><div tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-1xfd6ze r-18u37iz r-uaa2di r-zl2h9q r-1nrc83j r-1s5swlz r-3o4zer r-bnwqim"><div dir="auto" class="css-146c3p1 r-q4m81j r-12ym1je r-lrvibr" style="font-size: 18px; color: rgb(110, 110, 115); font-family: material-community; font-weight: normal; font-style: normal;">󰆧</div><div dir="auto" class="css-146c3p1 r-dnmrzs r-1udh08x r-1udbk01 r-3s2u2q r-1iln25a r-wj0rgd r-13awgt0 r-nzc9jp r-n6v787 r-majxgm">Hammadde &amp; Stok</div></div><div class="css-g5y9jx r-1td86yu r-109y4c4 r-ws14 r-jusfrs"></div></div><div class="css-g5y9jx r-f1odvy r-bztko3"><div dir="auto" class="css-146c3p1 r-1eoo425 r-nzc9jp r-10x49cs r-b88u0q r-1smd7e2 r-vuvdlw r-3o4zer">TEDARİK</div><div tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-1xfd6ze r-18u37iz r-uaa2di r-zl2h9q r-1nrc83j r-1s5swlz r-3o4zer r-bnwqim"><div dir="auto" class="css-146c3p1 r-q4m81j r-12ym1je r-lrvibr" style="font-size: 18px; color: rgb(110, 110, 115); font-family: material-community; font-weight: normal; font-style: normal;">󰄑</div><div dir="auto" class="css-146c3p1 r-dnmrzs r-1udh08x r-1udbk01 r-3s2u2q r-1iln25a r-wj0rgd r-13awgt0 r-nzc9jp r-n6v787 r-majxgm">Satın Alma</div><div dir="auto" class="css-146c3p1 r-1eoo425 r-nzc9jp r-1gkfh8e r-1kfrs79 r-1jj8364">101</div></div><div tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-1xfd6ze r-18u37iz r-uaa2di r-zl2h9q r-1nrc83j r-1s5swlz r-3o4zer r-bnwqim"><div dir="auto" class="css-146c3p1 r-q4m81j r-12ym1je r-lrvibr" style="font-size: 18px; color: rgb(110, 110, 115); font-family: material-community; font-weight: normal; font-style: normal;">󱊛</div><div dir="auto" class="css-146c3p1 r-dnmrzs r-1udh08x r-1udbk01 r-3s2u2q r-1iln25a r-wj0rgd r-13awgt0 r-nzc9jp r-n6v787 r-majxgm">Hammadde Tedarikçileri</div></div><div class="css-g5y9jx r-1td86yu r-109y4c4 r-ws14 r-jusfrs"></div></div><div class="css-g5y9jx r-f1odvy r-bztko3"><div dir="auto" class="css-146c3p1 r-1eoo425 r-nzc9jp r-10x49cs r-b88u0q r-1smd7e2 r-vuvdlw r-3o4zer">KALİTE</div><div tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-1xfd6ze r-18u37iz r-uaa2di r-zl2h9q r-1nrc83j r-1s5swlz r-3o4zer r-bnwqim"><div dir="auto" class="css-146c3p1 r-q4m81j r-12ym1je r-lrvibr" style="font-size: 18px; color: rgb(110, 110, 115); font-family: material-community; font-weight: normal; font-style: normal;">󰢨</div><div dir="auto" class="css-146c3p1 r-dnmrzs r-1udh08x r-1udbk01 r-3s2u2q r-1iln25a r-wj0rgd r-13awgt0 r-nzc9jp r-n6v787 r-majxgm">Üretim Kalite Kontrol</div><div dir="auto" class="css-146c3p1 r-1eoo425 r-nzc9jp r-1gkfh8e r-1kfrs79 r-1jj8364">40</div></div><div tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-1xfd6ze r-18u37iz r-uaa2di r-zl2h9q r-1nrc83j r-1s5swlz r-3o4zer r-bnwqim"><div dir="auto" class="css-146c3p1 r-q4m81j r-12ym1je r-lrvibr" style="font-size: 18px; color: rgb(110, 110, 115); font-family: material-community; font-weight: normal; font-style: normal;">󰗡</div><div dir="auto" class="css-146c3p1 r-dnmrzs r-1udh08x r-1udbk01 r-3s2u2q r-1iln25a r-wj0rgd r-13awgt0 r-nzc9jp r-n6v787 r-majxgm">Giriş Kalite Kontrol</div><div dir="auto" class="css-146c3p1 r-1eoo425 r-nzc9jp r-1gkfh8e r-1kfrs79 r-1jj8364">20</div></div><div class="css-g5y9jx r-1td86yu r-109y4c4 r-ws14 r-jusfrs"></div></div><div class="css-g5y9jx r-f1odvy r-bztko3"><div dir="auto" class="css-146c3p1 r-1eoo425 r-nzc9jp r-10x49cs r-b88u0q r-1smd7e2 r-vuvdlw r-3o4zer">SEVKİYAT</div><div tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-1xfd6ze r-18u37iz r-uaa2di r-zl2h9q r-1nrc83j r-1s5swlz r-3o4zer r-bnwqim"><div dir="auto" class="css-146c3p1 r-q4m81j r-12ym1je r-lrvibr" style="font-size: 18px; color: rgb(110, 110, 115); font-family: material-community; font-weight: normal; font-style: normal;">󱊝</div><div dir="auto" class="css-146c3p1 r-dnmrzs r-1udh08x r-1udbk01 r-3s2u2q r-1iln25a r-wj0rgd r-13awgt0 r-nzc9jp r-n6v787 r-majxgm">Sevkiyat</div><div dir="auto" class="css-146c3p1 r-1eoo425 r-nzc9jp r-1gkfh8e r-1kfrs79 r-1jj8364">112</div></div><div class="css-g5y9jx r-1td86yu r-109y4c4 r-ws14 r-jusfrs"></div></div><div class="css-g5y9jx r-f1odvy r-bztko3"><div dir="auto" class="css-146c3p1 r-1eoo425 r-nzc9jp r-10x49cs r-b88u0q r-1smd7e2 r-vuvdlw r-3o4zer">SİSTEM</div><div tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-1xfd6ze r-18u37iz r-uaa2di r-zl2h9q r-1nrc83j r-1s5swlz r-3o4zer r-bnwqim"><div dir="auto" class="css-146c3p1 r-q4m81j r-12ym1je r-lrvibr" style="font-size: 18px; color: rgb(110, 110, 115); font-family: material-community; font-weight: normal; font-style: normal;">󰋚</div><div dir="auto" class="css-146c3p1 r-dnmrzs r-1udh08x r-1udbk01 r-3s2u2q r-1iln25a r-wj0rgd r-13awgt0 r-nzc9jp r-n6v787 r-majxgm">Aktivite Logları</div></div><div tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-1xfd6ze r-18u37iz r-uaa2di r-zl2h9q r-1nrc83j r-1s5swlz r-3o4zer r-bnwqim"><div dir="auto" class="css-146c3p1 r-q4m81j r-12ym1je r-lrvibr" style="font-size: 18px; color: rgb(110, 110, 115); font-family: material-community; font-weight: normal; font-style: normal;">󰢻</div><div dir="auto" class="css-146c3p1 r-dnmrzs r-1udh08x r-1udbk01 r-3s2u2q r-1iln25a r-wj0rgd r-13awgt0 r-nzc9jp r-n6v787 r-majxgm">Operasyon Tanımları</div></div><div class="css-g5y9jx r-1td86yu r-109y4c4 r-ws14 r-jusfrs"></div></div></div></div><div class="css-g5y9jx r-tv996b r-5kkj8d r-1q142lx r-bztko3 r-1mmae3n r-3pj75a r-bnwqim"><div tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-1dzdj1l r-18u37iz r-uaa2di r-tuq35u"><div class="css-g5y9jx r-1awozwy r-2q69j6 r-1867qdf r-1q142lx r-mabqd8 r-1777fci r-1yvhtrz"><div dir="auto" class="css-146c3p1 r-jwli3a r-nzc9jp r-1enofrn r-b88u0q">İE</div></div><div class="css-g5y9jx r-13awgt0 r-bcqeeo"><div dir="auto" class="css-146c3p1 r-dnmrzs r-1udh08x r-1udbk01 r-3s2u2q r-1iln25a r-1ui81sj r-nzc9jp r-1enofrn r-1kfrs79">İlyas Enes Sepetci</div><div dir="auto" class="css-146c3p1 r-dnmrzs r-1udh08x r-1udbk01 r-3s2u2q r-1iln25a r-1eoo425 r-nzc9jp r-10x49cs">test_stajyer</div></div></div></div></div></div><div class="css-g5y9jx r-1fvujvx r-13awgt0 r-1pi2tsx r-bcqeeo"><div class="css-g5y9jx r-1awozwy r-14lw9ot r-wyxl0u r-qklmqi r-18u37iz r-f4gmv6 r-10gryf7 r-ytbthy r-cxgwc0 r-tmojj0"><div class="css-g5y9jx r-1awozwy r-18u37iz r-qtfnoi"><div class="css-g5y9jx r-1awozwy r-18u37iz r-ojf8lh"><div dir="auto" class="css-146c3p1 r-1eoo425 r-nzc9jp r-1enofrn">Sipariş &amp; Üretim</div><div dir="auto" class="css-146c3p1 r-lrvibr" style="font-size: 14px; color: rgb(174, 174, 178); font-family: material-community; font-weight: normal; font-style: normal;">󰅂</div><div dir="auto" class="css-146c3p1 r-1ui81sj r-nzc9jp r-1enofrn r-1kfrs79">Siparişler</div></div></div><div class="css-g5y9jx r-1awozwy r-13awgt0"><div tabindex="0" class="css-g5y9jx r-1i6wzkk r-lrvibr r-1otgn73 r-1awozwy r-1fvujvx r-1lzagxa r-1xfd6ze r-rs99b7 r-1loqt21 r-18u37iz r-1cmwbt1 r-1ces89m r-1yd117h r-3o4zer r-13qz1uu" style="transition-duration: 0s;"><div dir="auto" class="css-146c3p1 r-lrvibr" style="font-size: 20px; color: rgb(156, 163, 175); font-family: material-community; font-weight: normal; font-style: normal;">󰍉</div><div dir="auto" class="css-146c3p1 r-1eoo425 r-13awgt0 r-nzc9jp r-n6v787 r-majxgm">Sipariş, iş emri, tedarikçi, tezgah ara...</div><div class="css-g5y9jx r-1awozwy r-14lw9ot r-kdyh1x r-18u37iz r-9aw3ui r-xjggfu r-is05cd"><div dir="auto" class="css-146c3p1 r-wj0rgd r-nzc9jp r-1gkfh8e r-1kfrs79">⌘</div><div dir="auto" class="css-146c3p1 r-wj0rgd r-nzc9jp r-1gkfh8e r-1kfrs79">K</div></div></div></div><div class="css-g5y9jx r-1awozwy r-18u37iz r-1cmwbt1 r-17s6mgv r-1yab2pn"><div tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-1xfd6ze r-1r8g8re r-1777fci r-bnwqim r-1acpoxo"><div dir="auto" class="css-146c3p1 r-lrvibr" style="font-size: 20px; color: rgb(110, 110, 115); font-family: material-community; font-weight: normal; font-style: normal;">󰇰</div></div><div class="css-g5y9jx r-bnwqim"><div tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-1xfd6ze r-1r8g8re r-1777fci r-bnwqim r-1acpoxo"><div dir="auto" class="css-146c3p1 r-lrvibr" style="font-size: 20px; color: rgb(0, 113, 227); font-family: material-community; font-weight: normal; font-style: normal;">󰅸</div><div class="css-g5y9jx r-7vzf1b r-11mg6pl r-z2wwpe r-d045u9 r-3da1kt r-u8s1d r-13nqf9o r-1677hl4 r-1jg9483"></div></div></div></div></div><div style="display: contents;"><div class="css-g5y9jx r-1fvujvx r-13awgt0 r-1udh08x" style="overflow: hidden auto;"><div class="css-g5y9jx r-1fvujvx r-13awgt0" style="padding: 28px 32px 40px;"><style>
+.pf-modal-shell {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.pf-modal-body {
+  flex: 1;
+  overflow-y: auto;
+  padding: 24px 28px;
+}
+
+.pf-modal-footer {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 8px;
+  padding: 14px 28px;
+  background: #ffffff;
+  border-top: 1px solid #f0f0f5;
+  flex-shrink: 0;
+}
+
+.pf-section {
+  margin-bottom: 24px;
+}
+
+.pf-section-title {
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.7px;
+  color: #aeaeb2;
+  margin-bottom: 12px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.pf-meta-card {
+  background: #ffffff;
+  border: 1px solid #f0f0f5;
+  border-radius: 10px;
+  padding: 16px 18px;
+}
+
+.pf-meta-label {
+  font-size: 10px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+  color: #aeaeb2;
+  margin-bottom: 4px;
+}
+
+.pf-meta-value {
+  font-size: 14px;
+  font-weight: 600;
+  color: #1d1d1f;
+}
+
+.pf-summary-card {
+  background: #fafafc;
+  border: 1px solid #f0f0f5;
+  border-radius: 10px;
+  padding: 16px;
+}
+
+.pf-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 4px 10px;
+  border-radius: 980px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.2px;
+}
+
+.pf-card-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.pf-item-card {
+  background: #ffffff;
+  border: 1px solid #f0f0f5;
+  border-radius: 10px;
+  padding: 16px 18px;
+}
+
+.pf-item-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 10px;
+}
+
+.pf-item-title {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.pf-item-code {
+  font-size: 14px;
+  font-weight: 700;
+  color: #1d1d1f;
+}
+
+.pf-item-subtitle {
+  font-size: 12px;
+  color: #6e6e73;
+  margin-top: 2px;
+}
+
+.pf-item-meta {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.pf-item-note {
+  margin-top: 12px;
+  padding: 10px 12px;
+  background: #fafafc;
+  border-radius: 8px;
+  font-size: 12px;
+  color: #6e6e73;
+}
+
+.pf-inline-actions {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.pf-soft-btn {
+  padding: 8px 14px;
+  border: 1px solid #e8e8ed;
+  background: #ffffff;
+  color: #6e6e73;
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: 600;
+  font-family: inherit;
+  cursor: pointer;
+  transition: all 0.12s;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.pf-soft-btn:hover {
+  border-color: #0071e3;
+  color: #0071e3;
+}
+
+.pf-primary-btn {
+  padding: 8px 14px;
+  border: 1px solid #0071e3;
+  background: #0071e3;
+  color: #ffffff;
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: 600;
+  font-family: inherit;
+  cursor: pointer;
+  transition: all 0.12s;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.pf-primary-btn:hover {
+  background: #0077ed;
+}
+
+.pf-danger-btn {
+  padding: 8px 14px;
+  border: 1px solid #ff3b30;
+  background: #ff3b30;
+  color: #ffffff;
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: 600;
+  font-family: inherit;
+  cursor: pointer;
+  transition: all 0.12s;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.pf-danger-btn:hover {
+  background: #ff544a;
+}
+
+.pf-select,
+.pf-input {
+  width: 100%;
+  padding: 10px 14px;
+  border: 1px solid #e8e8ed;
+  border-radius: 8px;
+  font-size: 13px;
+  font-family: inherit;
+  color: #1d1d1f;
+  background: #ffffff;
+  outline: none;
+  transition: all 0.15s;
+}
+
+.pf-select:focus,
+.pf-input:focus {
+  border-color: #0071e3;
+  box-shadow: 0 0 0 3px rgba(0, 113, 227, 0.08);
+}
+
+.pf-alert {
+  padding: 12px 14px;
+  border-radius: 10px;
+  border: 1px solid #f0f0f5;
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.pf-alert.warning {
+  background: #fff5e6;
+  border-color: #ff9500;
+  color: #b36800;
+}
+
+.pf-alert.success {
+  background: #eafbef;
+  border-color: #34c759;
+  color: #1b8a36;
+}
+
+.pf-alert.danger {
+  background: #ffefee;
+  border-color: #ff3b30;
+  color: #ff3b30;
+}
+
+.pf-muted {
+  color: #6e6e73;
+}
+</style><div class="css-g5y9jx r-1habvwh r-18u37iz r-f4gmv6 r-1wtj0ep r-1nxhmzv"><div class="css-g5y9jx r-13awgt0 r-bcqeeo"><div class="css-g5y9jx r-1d09ksm r-18u37iz r-1w6e6rj r-1cmwbt1"><div dir="auto" class="css-146c3p1 r-1ui81sj r-nzc9jp r-1ui5ee8 r-b88u0q r-icto9i">Siparişler</div><div dir="auto" class="css-146c3p1 r-1eoo425 r-nzc9jp r-adyw6z r-1kfrs79">237</div></div></div><div class="css-g5y9jx r-1q142lx"><div tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-2q69j6 r-1dzdj1l r-89sk8t r-18u37iz r-ojf8lh r-ytbthy r-u9wvl5"><div dir="auto" class="css-146c3p1 r-lrvibr" style="font-size: 16px; color: rgb(255, 255, 255); font-family: material-community; font-weight: normal; font-style: normal;">󰐕</div><div dir="auto" class="css-146c3p1 r-jwli3a r-nzc9jp r-1b43r93 r-1kfrs79">Yeni Sipariş</div></div></div></div><div class="css-g5y9jx r-18u37iz r-1i71y14 r-1nxhmzv"><div tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-14lw9ot r-w5i83l r-1q9bdsx r-rs99b7 r-13awgt0 r-1udh08x r-1la3zjv r-h0bjfv r-bnwqim" style="box-shadow: rgba(0, 0, 0, 0.06) 0px 1px 3px;"><div class="css-g5y9jx r-l5bh9y r-s2skl2 r-1p0dtai r-1d2f490 r-u8s1d r-ipm5af r-432wen" style="background-color: rgb(0, 113, 227);"></div><div dir="auto" class="css-146c3p1 r-dnmrzs r-1udh08x r-1udbk01 r-3s2u2q r-1iln25a r-wj0rgd r-nzc9jp r-1enofrn r-majxgm r-f1odvy">Üretimde</div><div class="css-g5y9jx r-1d09ksm r-18u37iz r-1cmwbt1"><div dir="auto" class="css-146c3p1 r-nzc9jp r-zz5t5d r-b88u0q r-icto9i r-37tt59" style="color: rgb(29, 29, 31);">218</div><div dir="auto" class="css-146c3p1 r-dnmrzs r-1udh08x r-1udbk01 r-3s2u2q r-1iln25a r-1eoo425 r-nzc9jp r-n6v787 r-majxgm" style="flex-shrink: 1;">Sipariş · 776 kalem</div></div></div><div tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-14lw9ot r-w5i83l r-1q9bdsx r-rs99b7 r-13awgt0 r-1udh08x r-1la3zjv r-h0bjfv r-bnwqim" style="box-shadow: rgba(0, 0, 0, 0.06) 0px 1px 3px;"><div class="css-g5y9jx r-l5bh9y r-s2skl2 r-1p0dtai r-1d2f490 r-u8s1d r-ipm5af r-432wen" style="background-color: rgb(255, 149, 0);"></div><div dir="auto" class="css-146c3p1 r-dnmrzs r-1udh08x r-1udbk01 r-3s2u2q r-1iln25a r-wj0rgd r-nzc9jp r-1enofrn r-majxgm r-f1odvy">Açık Kalem</div><div class="css-g5y9jx r-1d09ksm r-18u37iz r-1cmwbt1"><div dir="auto" class="css-146c3p1 r-nzc9jp r-zz5t5d r-b88u0q r-icto9i r-37tt59" style="color: rgb(255, 149, 0);">17</div><div dir="auto" class="css-146c3p1 r-dnmrzs r-1udh08x r-1udbk01 r-3s2u2q r-1iln25a r-1eoo425 r-nzc9jp r-n6v787 r-majxgm" style="flex-shrink: 1;">Sipariş · 86 kalem</div></div></div><div tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-14lw9ot r-w5i83l r-1q9bdsx r-rs99b7 r-13awgt0 r-1udh08x r-1la3zjv r-h0bjfv r-bnwqim" style="box-shadow: rgba(0, 0, 0, 0.06) 0px 1px 3px;"><div class="css-g5y9jx r-l5bh9y r-s2skl2 r-1p0dtai r-1d2f490 r-u8s1d r-ipm5af r-432wen" style="background-color: rgb(255, 59, 48);"></div><div dir="auto" class="css-146c3p1 r-dnmrzs r-1udh08x r-1udbk01 r-3s2u2q r-1iln25a r-wj0rgd r-nzc9jp r-1enofrn r-majxgm r-f1odvy">Geciken</div><div class="css-g5y9jx r-1d09ksm r-18u37iz r-1cmwbt1"><div dir="auto" class="css-146c3p1 r-nzc9jp r-zz5t5d r-b88u0q r-icto9i r-37tt59" style="color: rgb(255, 59, 48);">150</div><div dir="auto" class="css-146c3p1 r-dnmrzs r-1udh08x r-1udbk01 r-3s2u2q r-1iln25a r-1eoo425 r-nzc9jp r-n6v787 r-majxgm" style="flex-shrink: 1;">Sipariş · 356 kalem</div></div></div><div tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-14lw9ot r-w5i83l r-1q9bdsx r-rs99b7 r-13awgt0 r-1udh08x r-1la3zjv r-h0bjfv r-bnwqim" style="box-shadow: rgba(0, 0, 0, 0.06) 0px 1px 3px;"><div class="css-g5y9jx r-l5bh9y r-s2skl2 r-1p0dtai r-1d2f490 r-u8s1d r-ipm5af r-432wen" style="background-color: rgb(52, 199, 89);"></div><div dir="auto" class="css-146c3p1 r-dnmrzs r-1udh08x r-1udbk01 r-3s2u2q r-1iln25a r-wj0rgd r-nzc9jp r-1enofrn r-majxgm r-f1odvy">Tamamlanan</div><div class="css-g5y9jx r-1d09ksm r-18u37iz r-1cmwbt1"><div dir="auto" class="css-146c3p1 r-nzc9jp r-zz5t5d r-b88u0q r-icto9i r-37tt59" style="color: rgb(52, 199, 89);">2</div><div dir="auto" class="css-146c3p1 r-dnmrzs r-1udh08x r-1udbk01 r-3s2u2q r-1iln25a r-1eoo425 r-nzc9jp r-n6v787 r-majxgm" style="flex-shrink: 1;">Sipariş · 2 kalem</div></div></div></div><div class="css-g5y9jx r-1awozwy r-18u37iz r-uaa2di r-117bsoe" style="position: relative; z-index: 20;"><div class="css-g5y9jx r-13awgt0 r-bnwqim" style="z-index: 1;"><div dir="auto" class="css-146c3p1 r-lrvibr" style="font-size: 18px; color: rgb(174, 174, 178); position: absolute; left: 14px; top: 12px; z-index: 1; font-family: material-community; font-weight: normal; font-style: normal;">󰍉</div><input placeholder="Sipariş no, iş emri, PN veya firma ara…" autocapitalize="sentences" autocomplete="on" autocorrect="on" dir="auto" rows="1" spellcheck="true" virtualkeyboardpolicy="auto" class="css-11aywtz r-6taxm2 r-14lw9ot r-1lzagxa r-1dzdj1l r-rs99b7 r-1ui81sj r-nzc9jp r-1b43r93 r-1ny4l3l r-kritb0 r-fv37au r-i023vh r-13qz1uu" value="" style="--placeholderTextColor: #aeaeb2;"></div><div class="css-g5y9jx" style="position: relative; z-index: 3;"><div tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-14lw9ot r-1lzagxa r-1dzdj1l r-rs99b7 r-18u37iz r-580adz r-1s5swlz r-3pj75a"><div dir="auto" class="css-146c3p1 r-lrvibr" style="font-size: 14px; color: rgb(110, 110, 115); font-family: material-community; font-weight: normal; font-style: normal;">󰈶</div><div dir="auto" class="css-146c3p1 r-dnmrzs r-1udh08x r-1udbk01 r-3s2u2q r-1iln25a r-wj0rgd r-nzc9jp r-n6v787 r-majxgm">Durum</div></div></div><div class="css-g5y9jx" style="position: relative; z-index: 2;"><div tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-14lw9ot r-1lzagxa r-1dzdj1l r-rs99b7 r-18u37iz r-580adz r-1s5swlz r-3pj75a"><div dir="auto" class="css-146c3p1 r-lrvibr" style="font-size: 14px; color: rgb(110, 110, 115); font-family: material-community; font-weight: normal; font-style: normal;">󰭧</div><div dir="auto" class="css-146c3p1 r-dnmrzs r-1udh08x r-1udbk01 r-3s2u2q r-1iln25a r-wj0rgd r-nzc9jp r-n6v787 r-majxgm">Sipariş Tarihi</div></div></div><div class="css-g5y9jx" style="position: relative; z-index: 1;"><div tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-14lw9ot r-1lzagxa r-1dzdj1l r-rs99b7 r-18u37iz r-580adz r-1s5swlz r-3pj75a"><div dir="auto" class="css-146c3p1 r-lrvibr" style="font-size: 14px; color: rgb(110, 110, 115); font-family: material-community; font-weight: normal; font-style: normal;">󰒺</div><div dir="auto" class="css-146c3p1 r-dnmrzs r-1udh08x r-1udbk01 r-3s2u2q r-1iln25a r-wj0rgd r-nzc9jp r-n6v787 r-majxgm">Sırala</div></div></div></div><div class="css-g5y9jx r-14lw9ot r-w5i83l r-1q9bdsx r-rs99b7 r-gpivz r-13awgt0 r-bztko3 r-1w69j0z"><div class="css-g5y9jx r-150rngu r-eqz5dr r-16y2uox r-1wbh5a2 r-11yh6sk r-1rnoaur r-agouwx r-2eszeu"><div class="css-g5y9jx"><div class="css-g5y9jx" style="width: 100%;"><div class="css-g5y9jx r-1awozwy r-une907 r-1wl3a5g r-qklmqi r-chstv r-1nlznlq r-18u37iz"><div class="css-g5y9jx r-1ml3abn r-b5h31w r-9aemit r-1acpoxo"></div><div class="css-g5y9jx r-s7upil r-1ml3abn r-1ubuhtd"><div dir="auto" class="css-146c3p1 r-1eoo425 r-nzc9jp r-1gkfh8e r-1kfrs79 r-1smd7e2 r-tsynxw">SİPARİŞ</div></div><div class="css-g5y9jx r-jvujs6 r-1ml3abn r-1ubuhtd"><div dir="auto" class="css-146c3p1 r-1eoo425 r-nzc9jp r-1gkfh8e r-1kfrs79 r-1smd7e2 r-tsynxw">TARİH</div></div><div class="css-g5y9jx r-n4f97k r-1ml3abn r-1ubuhtd"><div dir="auto" class="css-146c3p1 r-1eoo425 r-nzc9jp r-1gkfh8e r-1kfrs79 r-1smd7e2 r-tsynxw" style="text-align: right;">TUTAR</div></div><div class="css-g5y9jx r-bztko3 r-1ml3abn r-1pyaxff r-rwqe4o"></div></div><div tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-wyxl0u r-qklmqi r-18u37iz"><div class="css-g5y9jx r-1ml3abn r-b5h31w r-9aemit r-1acpoxo" style="justify-content: center;"><div class="css-g5y9jx r-z2wwpe r-3da1kt r-1jg9483" style="box-shadow: rgba(255, 59, 48, 0.5) 0px 0px 4px; background-color: rgb(255, 59, 48);"></div></div><div class="css-g5y9jx r-s7upil r-1ml3abn r-1ubuhtd"><div dir="auto" class="css-146c3p1 r-nzc9jp r-1b43r93 r-1kfrs79 r-3ucsff">26Y030<span class="css-1jxf684" style="color: rgb(0, 113, 227); font-weight: 700;">1C13</span></div><div dir="auto" class="css-146c3p1 r-dnmrzs r-1udh08x r-1udbk01 r-3s2u2q r-1iln25a r-wj0rgd r-nzc9jp r-1enofrn r-1bymd8e">ASELSAN Elektronik Sanayi ve Ticaret A.Ş.</div></div><div class="css-g5y9jx r-jvujs6 r-1ml3abn r-1ubuhtd"><div dir="auto" class="css-146c3p1 r-1ui81sj r-nzc9jp r-n6v787 r-1kfrs79">3 Ara 2026</div><div dir="auto" class="css-146c3p1 r-1eoo425 r-nzc9jp r-1gkfh8e r-1bymd8e">Giriş: 3 Ara 2026</div></div><div class="css-g5y9jx r-n4f97k r-1ml3abn r-1ubuhtd" style="align-items: flex-end;"><div dir="auto" class="css-146c3p1 r-nzc9jp r-1b43r93 r-1kfrs79">31.040 <span class="css-1jxf684 r-1eoo425 r-1enofrn r-16dba41">USD</span></div></div><div class="css-g5y9jx r-bztko3 r-1ml3abn r-1pyaxff r-rwqe4o" style="align-items: center; justify-content: center;"><button aria-label="Sipariş işlemleri" role="button" tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-1xfd6ze r-mabqd8 r-1777fci r-1yvhtrz" type="button"><div dir="auto" class="css-146c3p1 r-lrvibr" style="font-size: 18px; color: rgb(174, 174, 178); font-family: material-community; font-weight: normal; font-style: normal;">󰇘</div></button></div></div><div tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-wyxl0u r-qklmqi r-18u37iz"><div class="css-g5y9jx r-1ml3abn r-b5h31w r-9aemit r-1acpoxo" style="justify-content: center;"><div class="css-g5y9jx r-z2wwpe r-3da1kt r-1jg9483" style="box-shadow: rgba(255, 149, 0, 0.5) 0px 0px 4px; background-color: rgb(255, 149, 0);"></div></div><div class="css-g5y9jx r-s7upil r-1ml3abn r-1ubuhtd"><div dir="auto" class="css-146c3p1 r-nzc9jp r-1b43r93 r-1kfrs79 r-3ucsff">26Y034<span class="css-1jxf684" style="color: rgb(0, 113, 227); font-weight: 700;">6B81</span></div><div dir="auto" class="css-146c3p1 r-dnmrzs r-1udh08x r-1udbk01 r-3s2u2q r-1iln25a r-wj0rgd r-nzc9jp r-1enofrn r-1bymd8e">ASELSAN Elektronik Sanayi ve Ticaret A.Ş.</div></div><div class="css-g5y9jx r-jvujs6 r-1ml3abn r-1ubuhtd"><div dir="auto" class="css-146c3p1 r-1ui81sj r-nzc9jp r-n6v787 r-1kfrs79">2 Ara 2026</div><div dir="auto" class="css-146c3p1 r-1eoo425 r-nzc9jp r-1gkfh8e r-1bymd8e">Giriş: 2 Ara 2026</div></div><div class="css-g5y9jx r-n4f97k r-1ml3abn r-1ubuhtd" style="align-items: flex-end;"><div dir="auto" class="css-146c3p1 r-nzc9jp r-1b43r93 r-1kfrs79">180 <span class="css-1jxf684 r-1eoo425 r-1enofrn r-16dba41">USD</span></div></div><div class="css-g5y9jx r-bztko3 r-1ml3abn r-1pyaxff r-rwqe4o" style="align-items: center; justify-content: center;"><button aria-label="Sipariş işlemleri" role="button" tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-1xfd6ze r-mabqd8 r-1777fci r-1yvhtrz" type="button"><div dir="auto" class="css-146c3p1 r-lrvibr" style="font-size: 18px; color: rgb(174, 174, 178); font-family: material-community; font-weight: normal; font-style: normal;">󰇘</div></button></div></div><div tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-wyxl0u r-qklmqi r-18u37iz"><div class="css-g5y9jx r-1ml3abn r-b5h31w r-9aemit r-1acpoxo" style="justify-content: center;"><div class="css-g5y9jx r-z2wwpe r-3da1kt r-1jg9483" style="box-shadow: rgba(255, 149, 0, 0.5) 0px 0px 4px; background-color: rgb(255, 149, 0);"></div></div><div class="css-g5y9jx r-s7upil r-1ml3abn r-1ubuhtd"><div dir="auto" class="css-146c3p1 r-nzc9jp r-1b43r93 r-1kfrs79 r-3ucsff">26Y034<span class="css-1jxf684" style="color: rgb(0, 113, 227); font-weight: 700;">5B84</span></div><div dir="auto" class="css-146c3p1 r-dnmrzs r-1udh08x r-1udbk01 r-3s2u2q r-1iln25a r-wj0rgd r-nzc9jp r-1enofrn r-1bymd8e">ASELSAN Elektronik Sanayi ve Ticaret A.Ş.</div></div><div class="css-g5y9jx r-jvujs6 r-1ml3abn r-1ubuhtd"><div dir="auto" class="css-146c3p1 r-1ui81sj r-nzc9jp r-n6v787 r-1kfrs79">30 Kas 2026</div><div dir="auto" class="css-146c3p1 r-1eoo425 r-nzc9jp r-1gkfh8e r-1bymd8e">Giriş: 30 Kas 2026</div></div><div class="css-g5y9jx r-n4f97k r-1ml3abn r-1ubuhtd" style="align-items: flex-end;"><div dir="auto" class="css-146c3p1 r-nzc9jp r-1b43r93 r-1kfrs79">66.990 <span class="css-1jxf684 r-1eoo425 r-1enofrn r-16dba41">USD</span></div></div><div class="css-g5y9jx r-bztko3 r-1ml3abn r-1pyaxff r-rwqe4o" style="align-items: center; justify-content: center;"><button aria-label="Sipariş işlemleri" role="button" tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-1xfd6ze r-mabqd8 r-1777fci r-1yvhtrz" type="button"><div dir="auto" class="css-146c3p1 r-lrvibr" style="font-size: 18px; color: rgb(174, 174, 178); font-family: material-community; font-weight: normal; font-style: normal;">󰇘</div></button></div></div><div tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-wyxl0u r-qklmqi r-18u37iz"><div class="css-g5y9jx r-1ml3abn r-b5h31w r-9aemit r-1acpoxo" style="justify-content: center;"><div class="css-g5y9jx r-z2wwpe r-3da1kt r-1jg9483" style="box-shadow: rgba(52, 199, 89, 0.5) 0px 0px 4px; background-color: rgb(52, 199, 89);"></div></div><div class="css-g5y9jx r-s7upil r-1ml3abn r-1ubuhtd"><div dir="auto" class="css-146c3p1 r-nzc9jp r-1b43r93 r-1kfrs79 r-3ucsff">TEST-12<span class="css-1jxf684" style="color: rgb(0, 113, 227); font-weight: 700;">3456</span></div><div dir="auto" class="css-146c3p1 r-dnmrzs r-1udh08x r-1udbk01 r-3s2u2q r-1iln25a r-wj0rgd r-nzc9jp r-1enofrn r-1bymd8e">ENG HAVACILIK</div></div><div class="css-g5y9jx r-jvujs6 r-1ml3abn r-1ubuhtd"><div dir="auto" class="css-146c3p1 r-1ui81sj r-nzc9jp r-n6v787 r-1kfrs79">30 Kas 2026</div><div dir="auto" class="css-146c3p1 r-1eoo425 r-nzc9jp r-1gkfh8e r-1bymd8e">Giriş: 30 Kas 2026</div></div><div class="css-g5y9jx r-n4f97k r-1ml3abn r-1ubuhtd" style="align-items: flex-end;"><div dir="auto" class="css-146c3p1 r-nzc9jp r-1b43r93 r-1kfrs79">0 <span class="css-1jxf684 r-1eoo425 r-1enofrn r-16dba41">USD</span></div></div><div class="css-g5y9jx r-bztko3 r-1ml3abn r-1pyaxff r-rwqe4o" style="align-items: center; justify-content: center;"><button aria-label="Sipariş işlemleri" role="button" tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-1xfd6ze r-mabqd8 r-1777fci r-1yvhtrz" type="button"><div dir="auto" class="css-146c3p1 r-lrvibr" style="font-size: 18px; color: rgb(174, 174, 178); font-family: material-community; font-weight: normal; font-style: normal;">󰇘</div></button></div></div><div tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-wyxl0u r-qklmqi r-18u37iz"><div class="css-g5y9jx r-1ml3abn r-b5h31w r-9aemit r-1acpoxo" style="justify-content: center;"><div class="css-g5y9jx r-z2wwpe r-3da1kt r-1jg9483" style="box-shadow: rgba(255, 149, 0, 0.5) 0px 0px 4px; background-color: rgb(255, 149, 0);"></div></div><div class="css-g5y9jx r-s7upil r-1ml3abn r-1ubuhtd"><div dir="auto" class="css-146c3p1 r-nzc9jp r-1b43r93 r-1kfrs79 r-3ucsff">TESTTE<span class="css-1jxf684" style="color: rgb(0, 113, 227); font-weight: 700;">ST12</span></div><div dir="auto" class="css-146c3p1 r-dnmrzs r-1udh08x r-1udbk01 r-3s2u2q r-1iln25a r-wj0rgd r-nzc9jp r-1enofrn r-1bymd8e">ENG HAVACILIK</div></div><div class="css-g5y9jx r-jvujs6 r-1ml3abn r-1ubuhtd"><div dir="auto" class="css-146c3p1 r-1ui81sj r-nzc9jp r-n6v787 r-1kfrs79">30 Kas 2026</div><div dir="auto" class="css-146c3p1 r-1eoo425 r-nzc9jp r-1gkfh8e r-1bymd8e">Giriş: 30 Kas 2026</div></div><div class="css-g5y9jx r-n4f97k r-1ml3abn r-1ubuhtd" style="align-items: flex-end;"><div dir="auto" class="css-146c3p1 r-nzc9jp r-1b43r93 r-1kfrs79">100 <span class="css-1jxf684 r-1eoo425 r-1enofrn r-16dba41">TRY</span></div></div><div class="css-g5y9jx r-bztko3 r-1ml3abn r-1pyaxff r-rwqe4o" style="align-items: center; justify-content: center;"><button aria-label="Sipariş işlemleri" role="button" tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-1xfd6ze r-mabqd8 r-1777fci r-1yvhtrz" type="button"><div dir="auto" class="css-146c3p1 r-lrvibr" style="font-size: 18px; color: rgb(174, 174, 178); font-family: material-community; font-weight: normal; font-style: normal;">󰇘</div></button></div></div><div tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-wyxl0u r-qklmqi r-18u37iz"><div class="css-g5y9jx r-1ml3abn r-b5h31w r-9aemit r-1acpoxo" style="justify-content: center;"><div class="css-g5y9jx r-z2wwpe r-3da1kt r-1jg9483" style="box-shadow: rgba(255, 149, 0, 0.5) 0px 0px 4px; background-color: rgb(255, 149, 0);"></div></div><div class="css-g5y9jx r-s7upil r-1ml3abn r-1ubuhtd"><div dir="auto" class="css-146c3p1 r-nzc9jp r-1b43r93 r-1kfrs79 r-3ucsff">12<span class="css-1jxf684" style="color: rgb(0, 113, 227); font-weight: 700;">3456</span></div><div dir="auto" class="css-146c3p1 r-dnmrzs r-1udh08x r-1udbk01 r-3s2u2q r-1iln25a r-wj0rgd r-nzc9jp r-1enofrn r-1bymd8e">ENG HAVACILIK</div></div><div class="css-g5y9jx r-jvujs6 r-1ml3abn r-1ubuhtd"><div dir="auto" class="css-146c3p1 r-1ui81sj r-nzc9jp r-n6v787 r-1kfrs79">30 Kas 2026</div><div dir="auto" class="css-146c3p1 r-1eoo425 r-nzc9jp r-1gkfh8e r-1bymd8e">Giriş: 30 Kas 2026</div></div><div class="css-g5y9jx r-n4f97k r-1ml3abn r-1ubuhtd" style="align-items: flex-end;"><div dir="auto" class="css-146c3p1 r-nzc9jp r-1b43r93 r-1kfrs79">12 <span class="css-1jxf684 r-1eoo425 r-1enofrn r-16dba41">USD</span></div></div><div class="css-g5y9jx r-bztko3 r-1ml3abn r-1pyaxff r-rwqe4o" style="align-items: center; justify-content: center;"><button aria-label="Sipariş işlemleri" role="button" tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-1xfd6ze r-mabqd8 r-1777fci r-1yvhtrz" type="button"><div dir="auto" class="css-146c3p1 r-lrvibr" style="font-size: 18px; color: rgb(174, 174, 178); font-family: material-community; font-weight: normal; font-style: normal;">󰇘</div></button></div></div><div tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-wyxl0u r-qklmqi r-18u37iz"><div class="css-g5y9jx r-1ml3abn r-b5h31w r-9aemit r-1acpoxo" style="justify-content: center;"><div class="css-g5y9jx r-z2wwpe r-3da1kt r-1jg9483" style="box-shadow: rgba(255, 149, 0, 0.5) 0px 0px 4px; background-color: rgb(255, 149, 0);"></div></div><div class="css-g5y9jx r-s7upil r-1ml3abn r-1ubuhtd"><div dir="auto" class="css-146c3p1 r-nzc9jp r-1b43r93 r-1kfrs79 r-3ucsff">26Y033<span class="css-1jxf684" style="color: rgb(0, 113, 227); font-weight: 700;">9B84</span></div><div dir="auto" class="css-146c3p1 r-dnmrzs r-1udh08x r-1udbk01 r-3s2u2q r-1iln25a r-wj0rgd r-nzc9jp r-1enofrn r-1bymd8e">ASELSAN Elektronik Sanayi ve Ticaret A.Ş.</div></div><div class="css-g5y9jx r-jvujs6 r-1ml3abn r-1ubuhtd"><div dir="auto" class="css-146c3p1 r-1ui81sj r-nzc9jp r-n6v787 r-1kfrs79">29 Kas 2026</div><div dir="auto" class="css-146c3p1 r-1eoo425 r-nzc9jp r-1gkfh8e r-1bymd8e">Giriş: 30 Kas 2026</div></div><div class="css-g5y9jx r-n4f97k r-1ml3abn r-1ubuhtd" style="align-items: flex-end;"><div dir="auto" class="css-146c3p1 r-nzc9jp r-1b43r93 r-1kfrs79">30.000 <span class="css-1jxf684 r-1eoo425 r-1enofrn r-16dba41">USD</span></div></div><div class="css-g5y9jx r-bztko3 r-1ml3abn r-1pyaxff r-rwqe4o" style="align-items: center; justify-content: center;"><button aria-label="Sipariş işlemleri" role="button" tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-1xfd6ze r-mabqd8 r-1777fci r-1yvhtrz" type="button"><div dir="auto" class="css-146c3p1 r-lrvibr" style="font-size: 18px; color: rgb(174, 174, 178); font-family: material-community; font-weight: normal; font-style: normal;">󰇘</div></button></div></div><div tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-wyxl0u r-qklmqi r-18u37iz"><div class="css-g5y9jx r-1ml3abn r-b5h31w r-9aemit r-1acpoxo" style="justify-content: center;"><div class="css-g5y9jx r-z2wwpe r-3da1kt r-1jg9483" style="box-shadow: rgba(255, 149, 0, 0.5) 0px 0px 4px; background-color: rgb(255, 149, 0);"></div></div><div class="css-g5y9jx r-s7upil r-1ml3abn r-1ubuhtd"><div dir="auto" class="css-146c3p1 r-nzc9jp r-1b43r93 r-1kfrs79 r-3ucsff">25Y023<span class="css-1jxf684" style="color: rgb(0, 113, 227); font-weight: 700;">2B38</span></div><div dir="auto" class="css-146c3p1 r-dnmrzs r-1udh08x r-1udbk01 r-3s2u2q r-1iln25a r-wj0rgd r-nzc9jp r-1enofrn r-1bymd8e">ASELSAN Elektronik Sanayi ve Ticaret A.Ş.</div></div><div class="css-g5y9jx r-jvujs6 r-1ml3abn r-1ubuhtd"><div dir="auto" class="css-146c3p1 r-1ui81sj r-nzc9jp r-n6v787 r-1kfrs79">26 Kas 2026</div><div dir="auto" class="css-146c3p1 r-1eoo425 r-nzc9jp r-1gkfh8e r-1bymd8e">Giriş: 2 Ara 2026</div></div><div class="css-g5y9jx r-n4f97k r-1ml3abn r-1ubuhtd" style="align-items: flex-end;"><div dir="auto" class="css-146c3p1 r-nzc9jp r-1b43r93 r-1kfrs79">0 <span class="css-1jxf684 r-1eoo425 r-1enofrn r-16dba41">USD</span></div></div><div class="css-g5y9jx r-bztko3 r-1ml3abn r-1pyaxff r-rwqe4o" style="align-items: center; justify-content: center;"><button aria-label="Sipariş işlemleri" role="button" tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-1xfd6ze r-mabqd8 r-1777fci r-1yvhtrz" type="button"><div dir="auto" class="css-146c3p1 r-lrvibr" style="font-size: 18px; color: rgb(174, 174, 178); font-family: material-community; font-weight: normal; font-style: normal;">󰇘</div></button></div></div><div tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-wyxl0u r-qklmqi r-18u37iz"><div class="css-g5y9jx r-1ml3abn r-b5h31w r-9aemit r-1acpoxo" style="justify-content: center;"><div class="css-g5y9jx r-z2wwpe r-3da1kt r-1jg9483" style="box-shadow: rgba(255, 149, 0, 0.5) 0px 0px 4px; background-color: rgb(255, 149, 0);"></div></div><div class="css-g5y9jx r-s7upil r-1ml3abn r-1ubuhtd"><div dir="auto" class="css-146c3p1 r-nzc9jp r-1b43r93 r-1kfrs79 r-3ucsff">TEST-KALITE-B<span class="css-1jxf684" style="color: rgb(0, 113, 227); font-weight: 700;">OLME</span></div><div dir="auto" class="css-146c3p1 r-dnmrzs r-1udh08x r-1udbk01 r-3s2u2q r-1iln25a r-wj0rgd r-nzc9jp r-1enofrn r-1bymd8e">ENG HAVACILIK</div></div><div class="css-g5y9jx r-jvujs6 r-1ml3abn r-1ubuhtd"><div dir="auto" class="css-146c3p1 r-1ui81sj r-nzc9jp r-n6v787 r-1kfrs79">26 Kas 2026</div><div dir="auto" class="css-146c3p1 r-1eoo425 r-nzc9jp r-1gkfh8e r-1bymd8e">Giriş: 26 Kas 2026</div></div><div class="css-g5y9jx r-n4f97k r-1ml3abn r-1ubuhtd" style="align-items: flex-end;"><div dir="auto" class="css-146c3p1 r-nzc9jp r-1b43r93 r-1kfrs79">800 <span class="css-1jxf684 r-1eoo425 r-1enofrn r-16dba41">USD</span></div></div><div class="css-g5y9jx r-bztko3 r-1ml3abn r-1pyaxff r-rwqe4o" style="align-items: center; justify-content: center;"><button aria-label="Sipariş işlemleri" role="button" tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-1xfd6ze r-mabqd8 r-1777fci r-1yvhtrz" type="button"><div dir="auto" class="css-146c3p1 r-lrvibr" style="font-size: 18px; color: rgb(174, 174, 178); font-family: material-community; font-weight: normal; font-style: normal;">󰇘</div></button></div></div><div tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-wyxl0u r-qklmqi r-18u37iz"><div class="css-g5y9jx r-1ml3abn r-b5h31w r-9aemit r-1acpoxo" style="justify-content: center;"><div class="css-g5y9jx r-z2wwpe r-3da1kt r-1jg9483" style="box-shadow: rgba(255, 59, 48, 0.5) 0px 0px 4px; background-color: rgb(255, 59, 48);"></div></div><div class="css-g5y9jx r-s7upil r-1ml3abn r-1ubuhtd"><div dir="auto" class="css-146c3p1 r-nzc9jp r-1b43r93 r-1kfrs79 r-3ucsff">TEST_TALEP_S<span class="css-1jxf684" style="color: rgb(0, 113, 227); font-weight: 700;">İLME</span></div><div dir="auto" class="css-146c3p1 r-dnmrzs r-1udh08x r-1udbk01 r-3s2u2q r-1iln25a r-wj0rgd r-nzc9jp r-1enofrn r-1bymd8e">ENG HAVACILIK</div></div><div class="css-g5y9jx r-jvujs6 r-1ml3abn r-1ubuhtd"><div dir="auto" class="css-146c3p1 r-1ui81sj r-nzc9jp r-n6v787 r-1kfrs79">26 Kas 2026</div><div dir="auto" class="css-146c3p1 r-1eoo425 r-nzc9jp r-1gkfh8e r-1bymd8e">Giriş: 26 Kas 2026</div></div><div class="css-g5y9jx r-n4f97k r-1ml3abn r-1ubuhtd" style="align-items: flex-end;"><div dir="auto" class="css-146c3p1 r-nzc9jp r-1b43r93 r-1kfrs79">1.600 <span class="css-1jxf684 r-1eoo425 r-1enofrn r-16dba41">USD</span></div></div><div class="css-g5y9jx r-bztko3 r-1ml3abn r-1pyaxff r-rwqe4o" style="align-items: center; justify-content: center;"><button aria-label="Sipariş işlemleri" role="button" tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-1xfd6ze r-mabqd8 r-1777fci r-1yvhtrz" type="button"><div dir="auto" class="css-146c3p1 r-lrvibr" style="font-size: 18px; color: rgb(174, 174, 178); font-family: material-community; font-weight: normal; font-style: normal;">󰇘</div></button></div></div><div tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-wyxl0u r-qklmqi r-18u37iz"><div class="css-g5y9jx r-1ml3abn r-b5h31w r-9aemit r-1acpoxo" style="justify-content: center;"><div class="css-g5y9jx r-z2wwpe r-3da1kt r-1jg9483" style="box-shadow: rgba(255, 149, 0, 0.5) 0px 0px 4px; background-color: rgb(255, 149, 0);"></div></div><div class="css-g5y9jx r-s7upil r-1ml3abn r-1ubuhtd"><div dir="auto" class="css-146c3p1 r-nzc9jp r-1b43r93 r-1kfrs79 r-3ucsff">SD-0018<span class="css-1jxf684" style="color: rgb(0, 113, 227); font-weight: 700;">5634</span></div><div dir="auto" class="css-146c3p1 r-dnmrzs r-1udh08x r-1udbk01 r-3s2u2q r-1iln25a r-wj0rgd r-nzc9jp r-1enofrn r-1bymd8e">Alp Havacılık Sanayi ve Ticaret A.Ş.</div></div><div class="css-g5y9jx r-jvujs6 r-1ml3abn r-1ubuhtd"><div dir="auto" class="css-146c3p1 r-1ui81sj r-nzc9jp r-n6v787 r-1kfrs79">25 Kas 2026</div><div dir="auto" class="css-146c3p1 r-1eoo425 r-nzc9jp r-1gkfh8e r-1bymd8e">Giriş: 26 Kas 2026</div></div><div class="css-g5y9jx r-n4f97k r-1ml3abn r-1ubuhtd" style="align-items: flex-end;"><div dir="auto" class="css-146c3p1 r-nzc9jp r-1b43r93 r-1kfrs79">1.176 <span class="css-1jxf684 r-1eoo425 r-1enofrn r-16dba41">USD</span></div></div><div class="css-g5y9jx r-bztko3 r-1ml3abn r-1pyaxff r-rwqe4o" style="align-items: center; justify-content: center;"><button aria-label="Sipariş işlemleri" role="button" tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-1xfd6ze r-mabqd8 r-1777fci r-1yvhtrz" type="button"><div dir="auto" class="css-146c3p1 r-lrvibr" style="font-size: 18px; color: rgb(174, 174, 178); font-family: material-community; font-weight: normal; font-style: normal;">󰇘</div></button></div></div><div tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-wyxl0u r-qklmqi r-18u37iz"><div class="css-g5y9jx r-1ml3abn r-b5h31w r-9aemit r-1acpoxo" style="justify-content: center;"><div class="css-g5y9jx r-z2wwpe r-3da1kt r-1jg9483" style="box-shadow: rgba(255, 149, 0, 0.5) 0px 0px 4px; background-color: rgb(255, 149, 0);"></div></div><div class="css-g5y9jx r-s7upil r-1ml3abn r-1ubuhtd"><div dir="auto" class="css-146c3p1 r-nzc9jp r-1b43r93 r-1kfrs79 r-3ucsff">SD-0018<span class="css-1jxf684" style="color: rgb(0, 113, 227); font-weight: 700;">5633</span></div><div dir="auto" class="css-146c3p1 r-dnmrzs r-1udh08x r-1udbk01 r-3s2u2q r-1iln25a r-wj0rgd r-nzc9jp r-1enofrn r-1bymd8e">Alp Havacılık Sanayi ve Ticaret A.Ş.</div></div><div class="css-g5y9jx r-jvujs6 r-1ml3abn r-1ubuhtd"><div dir="auto" class="css-146c3p1 r-1ui81sj r-nzc9jp r-n6v787 r-1kfrs79">25 Kas 2026</div><div dir="auto" class="css-146c3p1 r-1eoo425 r-nzc9jp r-1gkfh8e r-1bymd8e">Giriş: 26 Kas 2026</div></div><div class="css-g5y9jx r-n4f97k r-1ml3abn r-1ubuhtd" style="align-items: flex-end;"><div dir="auto" class="css-146c3p1 r-nzc9jp r-1b43r93 r-1kfrs79">4.752 <span class="css-1jxf684 r-1eoo425 r-1enofrn r-16dba41">TRY</span></div></div><div class="css-g5y9jx r-bztko3 r-1ml3abn r-1pyaxff r-rwqe4o" style="align-items: center; justify-content: center;"><button aria-label="Sipariş işlemleri" role="button" tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-1xfd6ze r-mabqd8 r-1777fci r-1yvhtrz" type="button"><div dir="auto" class="css-146c3p1 r-lrvibr" style="font-size: 18px; color: rgb(174, 174, 178); font-family: material-community; font-weight: normal; font-style: normal;">󰇘</div></button></div></div><div tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-wyxl0u r-qklmqi r-18u37iz"><div class="css-g5y9jx r-1ml3abn r-b5h31w r-9aemit r-1acpoxo" style="justify-content: center;"><div class="css-g5y9jx r-z2wwpe r-3da1kt r-1jg9483" style="box-shadow: rgba(255, 149, 0, 0.5) 0px 0px 4px; background-color: rgb(255, 149, 0);"></div></div><div class="css-g5y9jx r-s7upil r-1ml3abn r-1ubuhtd"><div dir="auto" class="css-146c3p1 r-nzc9jp r-1b43r93 r-1kfrs79 r-3ucsff">PO40<span class="css-1jxf684" style="color: rgb(0, 113, 227); font-weight: 700;">3015</span></div><div dir="auto" class="css-146c3p1 r-dnmrzs r-1udh08x r-1udbk01 r-3s2u2q r-1iln25a r-wj0rgd r-nzc9jp r-1enofrn r-1bymd8e">ROKETSAN Roket Sanayii ve Ticaret A.Ş.</div></div><div class="css-g5y9jx r-jvujs6 r-1ml3abn r-1ubuhtd"><div dir="auto" class="css-146c3p1 r-1ui81sj r-nzc9jp r-n6v787 r-1kfrs79">25 Kas 2026</div><div dir="auto" class="css-146c3p1 r-1eoo425 r-nzc9jp r-1gkfh8e r-1bymd8e">Giriş: 26 Kas 2026</div></div><div class="css-g5y9jx r-n4f97k r-1ml3abn r-1ubuhtd" style="align-items: flex-end;"><div dir="auto" class="css-146c3p1 r-nzc9jp r-1b43r93 r-1kfrs79">607.500 <span class="css-1jxf684 r-1eoo425 r-1enofrn r-16dba41">USD</span></div></div><div class="css-g5y9jx r-bztko3 r-1ml3abn r-1pyaxff r-rwqe4o" style="align-items: center; justify-content: center;"><button aria-label="Sipariş işlemleri" role="button" tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-1xfd6ze r-mabqd8 r-1777fci r-1yvhtrz" type="button"><div dir="auto" class="css-146c3p1 r-lrvibr" style="font-size: 18px; color: rgb(174, 174, 178); font-family: material-community; font-weight: normal; font-style: normal;">󰇘</div></button></div></div><div tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-wyxl0u r-qklmqi r-18u37iz"><div class="css-g5y9jx r-1ml3abn r-b5h31w r-9aemit r-1acpoxo" style="justify-content: center;"><div class="css-g5y9jx r-z2wwpe r-3da1kt r-1jg9483" style="box-shadow: rgba(255, 149, 0, 0.5) 0px 0px 4px; background-color: rgb(255, 149, 0);"></div></div><div class="css-g5y9jx r-s7upil r-1ml3abn r-1ubuhtd"><div dir="auto" class="css-146c3p1 r-nzc9jp r-1b43r93 r-1kfrs79 r-3ucsff">26Y030<span class="css-1jxf684" style="color: rgb(0, 113, 227); font-weight: 700;">0B38</span></div><div dir="auto" class="css-146c3p1 r-dnmrzs r-1udh08x r-1udbk01 r-3s2u2q r-1iln25a r-wj0rgd r-nzc9jp r-1enofrn r-1bymd8e">ASELSAN Elektronik Sanayi ve Ticaret A.Ş.</div></div><div class="css-g5y9jx r-jvujs6 r-1ml3abn r-1ubuhtd"><div dir="auto" class="css-146c3p1 r-1ui81sj r-nzc9jp r-n6v787 r-1kfrs79">25 Kas 2026</div><div dir="auto" class="css-146c3p1 r-1eoo425 r-nzc9jp r-1gkfh8e r-1bymd8e">Giriş: 26 Kas 2026</div></div><div class="css-g5y9jx r-n4f97k r-1ml3abn r-1ubuhtd" style="align-items: flex-end;"><div dir="auto" class="css-146c3p1 r-nzc9jp r-1b43r93 r-1kfrs79">3.285 <span class="css-1jxf684 r-1eoo425 r-1enofrn r-16dba41">USD</span></div></div><div class="css-g5y9jx r-bztko3 r-1ml3abn r-1pyaxff r-rwqe4o" style="align-items: center; justify-content: center;"><button aria-label="Sipariş işlemleri" role="button" tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-1xfd6ze r-mabqd8 r-1777fci r-1yvhtrz" type="button"><div dir="auto" class="css-146c3p1 r-lrvibr" style="font-size: 18px; color: rgb(174, 174, 178); font-family: material-community; font-weight: normal; font-style: normal;">󰇘</div></button></div></div><div tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-wyxl0u r-qklmqi r-18u37iz" style="background-color: rgb(255, 239, 238);"><div class="css-g5y9jx r-1ml3abn r-b5h31w r-9aemit r-1acpoxo" style="justify-content: center;"><div class="css-g5y9jx r-z2wwpe r-3da1kt r-1jg9483" style="box-shadow: rgba(255, 59, 48, 0.5) 0px 0px 4px; background-color: rgb(255, 59, 48);"></div></div><div class="css-g5y9jx r-s7upil r-1ml3abn r-1ubuhtd"><div dir="auto" class="css-146c3p1 r-nzc9jp r-1b43r93 r-1kfrs79 r-3ucsff">TEST-SABAH-VAR<span class="css-1jxf684" style="color: rgb(0, 113, 227); font-weight: 700;">DIYA</span></div><div dir="auto" class="css-146c3p1 r-dnmrzs r-1udh08x r-1udbk01 r-3s2u2q r-1iln25a r-wj0rgd r-nzc9jp r-1enofrn r-1bymd8e">ENG HAVACILIK</div></div><div class="css-g5y9jx r-jvujs6 r-1ml3abn r-1ubuhtd"><div dir="auto" class="css-146c3p1 r-1ui81sj r-nzc9jp r-n6v787 r-1kfrs79">23 Kas 2026</div><div dir="auto" class="css-146c3p1 r-1eoo425 r-nzc9jp r-1gkfh8e r-1bymd8e">Giriş: 23 Kas 2026</div></div><div class="css-g5y9jx r-n4f97k r-1ml3abn r-1ubuhtd" style="align-items: flex-end;"><div dir="auto" class="css-146c3p1 r-nzc9jp r-1b43r93 r-1kfrs79">0 <span class="css-1jxf684 r-1eoo425 r-1enofrn r-16dba41">USD</span></div></div><div class="css-g5y9jx r-bztko3 r-1ml3abn r-1pyaxff r-rwqe4o" style="align-items: center; justify-content: center;"><button aria-label="Sipariş işlemleri" role="button" tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-1xfd6ze r-mabqd8 r-1777fci r-1yvhtrz" type="button"><div dir="auto" class="css-146c3p1 r-lrvibr" style="font-size: 18px; color: rgb(174, 174, 178); font-family: material-community; font-weight: normal; font-style: normal;">󰇘</div></button></div></div><div tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-wyxl0u r-qklmqi r-18u37iz" style="background-color: rgb(255, 239, 238);"><div class="css-g5y9jx r-1ml3abn r-b5h31w r-9aemit r-1acpoxo" style="justify-content: center;"><div class="css-g5y9jx r-z2wwpe r-3da1kt r-1jg9483" style="box-shadow: rgba(255, 59, 48, 0.5) 0px 0px 4px; background-color: rgb(255, 59, 48);"></div></div><div class="css-g5y9jx r-s7upil r-1ml3abn r-1ubuhtd"><div dir="auto" class="css-146c3p1 r-nzc9jp r-1b43r93 r-1kfrs79 r-3ucsff">SD-0018<span class="css-1jxf684" style="color: rgb(0, 113, 227); font-weight: 700;">4895</span></div><div dir="auto" class="css-146c3p1 r-dnmrzs r-1udh08x r-1udbk01 r-3s2u2q r-1iln25a r-wj0rgd r-nzc9jp r-1enofrn r-1bymd8e">Alp Havacılık Sanayi ve Ticaret A.Ş.</div></div><div class="css-g5y9jx r-jvujs6 r-1ml3abn r-1ubuhtd"><div dir="auto" class="css-146c3p1 r-1ui81sj r-nzc9jp r-n6v787 r-1kfrs79">18 Kas 2026</div><div dir="auto" class="css-146c3p1 r-1eoo425 r-nzc9jp r-1gkfh8e r-1bymd8e">Giriş: 23 Kas 2026</div></div><div class="css-g5y9jx r-n4f97k r-1ml3abn r-1ubuhtd" style="align-items: flex-end;"><div dir="auto" class="css-146c3p1 r-nzc9jp r-1b43r93 r-1kfrs79">2.240 <span class="css-1jxf684 r-1eoo425 r-1enofrn r-16dba41">USD</span></div></div><div class="css-g5y9jx r-bztko3 r-1ml3abn r-1pyaxff r-rwqe4o" style="align-items: center; justify-content: center;"><button aria-label="Sipariş işlemleri" role="button" tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-1xfd6ze r-mabqd8 r-1777fci r-1yvhtrz" type="button"><div dir="auto" class="css-146c3p1 r-lrvibr" style="font-size: 18px; color: rgb(174, 174, 178); font-family: material-community; font-weight: normal; font-style: normal;">󰇘</div></button></div></div><div tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-wyxl0u r-qklmqi r-18u37iz"><div class="css-g5y9jx r-1ml3abn r-b5h31w r-9aemit r-1acpoxo" style="justify-content: center;"><div class="css-g5y9jx r-z2wwpe r-3da1kt r-1jg9483" style="box-shadow: rgba(255, 149, 0, 0.5) 0px 0px 4px; background-color: rgb(255, 149, 0);"></div></div><div class="css-g5y9jx r-s7upil r-1ml3abn r-1ubuhtd"><div dir="auto" class="css-146c3p1 r-nzc9jp r-1b43r93 r-1kfrs79 r-3ucsff">26Y022<span class="css-1jxf684" style="color: rgb(0, 113, 227); font-weight: 700;">5C28</span></div><div dir="auto" class="css-146c3p1 r-dnmrzs r-1udh08x r-1udbk01 r-3s2u2q r-1iln25a r-wj0rgd r-nzc9jp r-1enofrn r-1bymd8e">ASELSAN Elektronik Sanayi ve Ticaret A.Ş.</div></div><div class="css-g5y9jx r-jvujs6 r-1ml3abn r-1ubuhtd"><div dir="auto" class="css-146c3p1 r-1ui81sj r-nzc9jp r-n6v787 r-1kfrs79">17 Kas 2026</div><div dir="auto" class="css-146c3p1 r-1eoo425 r-nzc9jp r-1gkfh8e r-1bymd8e">Giriş: 18 Kas 2026</div></div><div class="css-g5y9jx r-n4f97k r-1ml3abn r-1ubuhtd" style="align-items: flex-end;"><div dir="auto" class="css-146c3p1 r-nzc9jp r-1b43r93 r-1kfrs79">13.744 <span class="css-1jxf684 r-1eoo425 r-1enofrn r-16dba41">USD</span></div></div><div class="css-g5y9jx r-bztko3 r-1ml3abn r-1pyaxff r-rwqe4o" style="align-items: center; justify-content: center;"><button aria-label="Sipariş işlemleri" role="button" tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-1xfd6ze r-mabqd8 r-1777fci r-1yvhtrz" type="button"><div dir="auto" class="css-146c3p1 r-lrvibr" style="font-size: 18px; color: rgb(174, 174, 178); font-family: material-community; font-weight: normal; font-style: normal;">󰇘</div></button></div></div><div tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-wyxl0u r-qklmqi r-18u37iz"><div class="css-g5y9jx r-1ml3abn r-b5h31w r-9aemit r-1acpoxo" style="justify-content: center;"><div class="css-g5y9jx r-z2wwpe r-3da1kt r-1jg9483" style="box-shadow: rgba(255, 149, 0, 0.5) 0px 0px 4px; background-color: rgb(255, 149, 0);"></div></div><div class="css-g5y9jx r-s7upil r-1ml3abn r-1ubuhtd"><div dir="auto" class="css-146c3p1 r-nzc9jp r-1b43r93 r-1kfrs79 r-3ucsff">26Y034<span class="css-1jxf684" style="color: rgb(0, 113, 227); font-weight: 700;">0B84</span></div><div dir="auto" class="css-146c3p1 r-dnmrzs r-1udh08x r-1udbk01 r-3s2u2q r-1iln25a r-wj0rgd r-nzc9jp r-1enofrn r-1bymd8e">ASELSAN Elektronik Sanayi ve Ticaret A.Ş.</div></div><div class="css-g5y9jx r-jvujs6 r-1ml3abn r-1ubuhtd"><div dir="auto" class="css-146c3p1 r-1ui81sj r-nzc9jp r-n6v787 r-1kfrs79">17 Kas 2026</div><div dir="auto" class="css-146c3p1 r-1eoo425 r-nzc9jp r-1gkfh8e r-1bymd8e">Giriş: 18 Kas 2026</div></div><div class="css-g5y9jx r-n4f97k r-1ml3abn r-1ubuhtd" style="align-items: flex-end;"><div dir="auto" class="css-146c3p1 r-nzc9jp r-1b43r93 r-1kfrs79">67.760 <span class="css-1jxf684 r-1eoo425 r-1enofrn r-16dba41">USD</span></div></div><div class="css-g5y9jx r-bztko3 r-1ml3abn r-1pyaxff r-rwqe4o" style="align-items: center; justify-content: center;"><button aria-label="Sipariş işlemleri" role="button" tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-1xfd6ze r-mabqd8 r-1777fci r-1yvhtrz" type="button"><div dir="auto" class="css-146c3p1 r-lrvibr" style="font-size: 18px; color: rgb(174, 174, 178); font-family: material-community; font-weight: normal; font-style: normal;">󰇘</div></button></div></div><div tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-wyxl0u r-qklmqi r-18u37iz"><div class="css-g5y9jx r-1ml3abn r-b5h31w r-9aemit r-1acpoxo" style="justify-content: center;"><div class="css-g5y9jx r-z2wwpe r-3da1kt r-1jg9483" style="box-shadow: rgba(255, 149, 0, 0.5) 0px 0px 4px; background-color: rgb(255, 149, 0);"></div></div><div class="css-g5y9jx r-s7upil r-1ml3abn r-1ubuhtd"><div dir="auto" class="css-146c3p1 r-nzc9jp r-1b43r93 r-1kfrs79 r-3ucsff">TEST-ENG-<span class="css-1jxf684" style="color: rgb(0, 113, 227); font-weight: 700;">TEST</span></div><div dir="auto" class="css-146c3p1 r-dnmrzs r-1udh08x r-1udbk01 r-3s2u2q r-1iln25a r-wj0rgd r-nzc9jp r-1enofrn r-1bymd8e">ENG HAVACILIK</div></div><div class="css-g5y9jx r-jvujs6 r-1ml3abn r-1ubuhtd"><div dir="auto" class="css-146c3p1 r-1ui81sj r-nzc9jp r-n6v787 r-1kfrs79">17 Kas 2026</div><div dir="auto" class="css-146c3p1 r-1eoo425 r-nzc9jp r-1gkfh8e r-1bymd8e">Giriş: 17 Kas 2026</div></div><div class="css-g5y9jx r-n4f97k r-1ml3abn r-1ubuhtd" style="align-items: flex-end;"><div dir="auto" class="css-146c3p1 r-nzc9jp r-1b43r93 r-1kfrs79">1.750 <span class="css-1jxf684 r-1eoo425 r-1enofrn r-16dba41">USD</span></div></div><div class="css-g5y9jx r-bztko3 r-1ml3abn r-1pyaxff r-rwqe4o" style="align-items: center; justify-content: center;"><button aria-label="Sipariş işlemleri" role="button" tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-1xfd6ze r-mabqd8 r-1777fci r-1yvhtrz" type="button"><div dir="auto" class="css-146c3p1 r-lrvibr" style="font-size: 18px; color: rgb(174, 174, 178); font-family: material-community; font-weight: normal; font-style: normal;">󰇘</div></button></div></div><div tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-wyxl0u r-qklmqi r-18u37iz"><div class="css-g5y9jx r-1ml3abn r-b5h31w r-9aemit r-1acpoxo" style="justify-content: center;"><div class="css-g5y9jx r-z2wwpe r-3da1kt r-1jg9483" style="box-shadow: rgba(52, 199, 89, 0.5) 0px 0px 4px; background-color: rgb(52, 199, 89);"></div></div><div class="css-g5y9jx r-s7upil r-1ml3abn r-1ubuhtd"><div dir="auto" class="css-146c3p1 r-nzc9jp r-1b43r93 r-1kfrs79 r-3ucsff">TEST-ENG-B<span class="css-1jxf684" style="color: rgb(0, 113, 227); font-weight: 700;">ELGE</span></div><div dir="auto" class="css-146c3p1 r-dnmrzs r-1udh08x r-1udbk01 r-3s2u2q r-1iln25a r-wj0rgd r-nzc9jp r-1enofrn r-1bymd8e">ENG HAVACILIK</div></div><div class="css-g5y9jx r-jvujs6 r-1ml3abn r-1ubuhtd"><div dir="auto" class="css-146c3p1 r-1ui81sj r-nzc9jp r-n6v787 r-1kfrs79">17 Kas 2026</div><div dir="auto" class="css-146c3p1 r-1eoo425 r-nzc9jp r-1gkfh8e r-1bymd8e">Giriş: 17 Kas 2026</div></div><div class="css-g5y9jx r-n4f97k r-1ml3abn r-1ubuhtd" style="align-items: flex-end;"><div dir="auto" class="css-146c3p1 r-nzc9jp r-1b43r93 r-1kfrs79">0 <span class="css-1jxf684 r-1eoo425 r-1enofrn r-16dba41">TRY</span></div></div><div class="css-g5y9jx r-bztko3 r-1ml3abn r-1pyaxff r-rwqe4o" style="align-items: center; justify-content: center;"><button aria-label="Sipariş işlemleri" role="button" tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-1xfd6ze r-mabqd8 r-1777fci r-1yvhtrz" type="button"><div dir="auto" class="css-146c3p1 r-lrvibr" style="font-size: 18px; color: rgb(174, 174, 178); font-family: material-community; font-weight: normal; font-style: normal;">󰇘</div></button></div></div><div tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-wyxl0u r-qklmqi r-18u37iz"><div class="css-g5y9jx r-1ml3abn r-b5h31w r-9aemit r-1acpoxo" style="justify-content: center;"><div class="css-g5y9jx r-z2wwpe r-3da1kt r-1jg9483" style="box-shadow: rgba(255, 149, 0, 0.5) 0px 0px 4px; background-color: rgb(255, 149, 0);"></div></div><div class="css-g5y9jx r-s7upil r-1ml3abn r-1ubuhtd"><div dir="auto" class="css-146c3p1 r-nzc9jp r-1b43r93 r-1kfrs79 r-3ucsff">YS-R2611<span class="css-1jxf684" style="color: rgb(0, 113, 227); font-weight: 700;">0670</span></div><div dir="auto" class="css-146c3p1 r-dnmrzs r-1udh08x r-1udbk01 r-3s2u2q r-1iln25a r-wj0rgd r-nzc9jp r-1enofrn r-1bymd8e">Alp Havacılık Sanayi ve Ticaret A.Ş.</div></div><div class="css-g5y9jx r-jvujs6 r-1ml3abn r-1ubuhtd"><div dir="auto" class="css-146c3p1 r-1ui81sj r-nzc9jp r-n6v787 r-1kfrs79">16 Kas 2026</div><div dir="auto" class="css-146c3p1 r-1eoo425 r-nzc9jp r-1gkfh8e r-1bymd8e">Giriş: 16 Kas 2026</div></div><div class="css-g5y9jx r-n4f97k r-1ml3abn r-1ubuhtd" style="align-items: flex-end;"><div dir="auto" class="css-146c3p1 r-nzc9jp r-1b43r93 r-1kfrs79">174 <span class="css-1jxf684 r-1eoo425 r-1enofrn r-16dba41">USD</span></div></div><div class="css-g5y9jx r-bztko3 r-1ml3abn r-1pyaxff r-rwqe4o" style="align-items: center; justify-content: center;"><button aria-label="Sipariş işlemleri" role="button" tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-1xfd6ze r-mabqd8 r-1777fci r-1yvhtrz" type="button"><div dir="auto" class="css-146c3p1 r-lrvibr" style="font-size: 18px; color: rgb(174, 174, 178); font-family: material-community; font-weight: normal; font-style: normal;">󰇘</div></button></div></div><div tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-wyxl0u r-qklmqi r-18u37iz"><div class="css-g5y9jx r-1ml3abn r-b5h31w r-9aemit r-1acpoxo" style="justify-content: center;"><div class="css-g5y9jx r-z2wwpe r-3da1kt r-1jg9483" style="box-shadow: rgba(255, 149, 0, 0.5) 0px 0px 4px; background-color: rgb(255, 149, 0);"></div></div><div class="css-g5y9jx r-s7upil r-1ml3abn r-1ubuhtd"><div dir="auto" class="css-146c3p1 r-nzc9jp r-1b43r93 r-1kfrs79 r-3ucsff">YS-R2611<span class="css-1jxf684" style="color: rgb(0, 113, 227); font-weight: 700;">0550</span></div><div dir="auto" class="css-146c3p1 r-dnmrzs r-1udh08x r-1udbk01 r-3s2u2q r-1iln25a r-wj0rgd r-nzc9jp r-1enofrn r-1bymd8e">Alp Havacılık Sanayi ve Ticaret A.Ş.</div></div><div class="css-g5y9jx r-jvujs6 r-1ml3abn r-1ubuhtd"><div dir="auto" class="css-146c3p1 r-1ui81sj r-nzc9jp r-n6v787 r-1kfrs79">16 Kas 2026</div><div dir="auto" class="css-146c3p1 r-1eoo425 r-nzc9jp r-1gkfh8e r-1bymd8e">Giriş: 16 Kas 2026</div></div><div class="css-g5y9jx r-n4f97k r-1ml3abn r-1ubuhtd" style="align-items: flex-end;"><div dir="auto" class="css-146c3p1 r-nzc9jp r-1b43r93 r-1kfrs79">4.800 <span class="css-1jxf684 r-1eoo425 r-1enofrn r-16dba41">USD</span></div></div><div class="css-g5y9jx r-bztko3 r-1ml3abn r-1pyaxff r-rwqe4o" style="align-items: center; justify-content: center;"><button aria-label="Sipariş işlemleri" role="button" tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-1xfd6ze r-mabqd8 r-1777fci r-1yvhtrz" type="button"><div dir="auto" class="css-146c3p1 r-lrvibr" style="font-size: 18px; color: rgb(174, 174, 178); font-family: material-community; font-weight: normal; font-style: normal;">󰇘</div></button></div></div><div tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-wyxl0u r-qklmqi r-18u37iz"><div class="css-g5y9jx r-1ml3abn r-b5h31w r-9aemit r-1acpoxo" style="justify-content: center;"><div class="css-g5y9jx r-z2wwpe r-3da1kt r-1jg9483" style="box-shadow: rgba(255, 149, 0, 0.5) 0px 0px 4px; background-color: rgb(255, 149, 0);"></div></div><div class="css-g5y9jx r-s7upil r-1ml3abn r-1ubuhtd"><div dir="auto" class="css-146c3p1 r-nzc9jp r-1b43r93 r-1kfrs79 r-3ucsff">26Y010<span class="css-1jxf684" style="color: rgb(0, 113, 227); font-weight: 700;">7C35</span></div><div dir="auto" class="css-146c3p1 r-dnmrzs r-1udh08x r-1udbk01 r-3s2u2q r-1iln25a r-wj0rgd r-nzc9jp r-1enofrn r-1bymd8e">ASELSAN Elektronik Sanayi ve Ticaret A.Ş.</div></div><div class="css-g5y9jx r-jvujs6 r-1ml3abn r-1ubuhtd"><div dir="auto" class="css-146c3p1 r-1ui81sj r-nzc9jp r-n6v787 r-1kfrs79">14 Kas 2026</div><div dir="auto" class="css-146c3p1 r-1eoo425 r-nzc9jp r-1gkfh8e r-1bymd8e">Giriş: 18 Kas 2026</div></div><div class="css-g5y9jx r-n4f97k r-1ml3abn r-1ubuhtd" style="align-items: flex-end;"><div dir="auto" class="css-146c3p1 r-nzc9jp r-1b43r93 r-1kfrs79">592.000 <span class="css-1jxf684 r-1eoo425 r-1enofrn r-16dba41">USD</span></div></div><div class="css-g5y9jx r-bztko3 r-1ml3abn r-1pyaxff r-rwqe4o" style="align-items: center; justify-content: center;"><button aria-label="Sipariş işlemleri" role="button" tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-1xfd6ze r-mabqd8 r-1777fci r-1yvhtrz" type="button"><div dir="auto" class="css-146c3p1 r-lrvibr" style="font-size: 18px; color: rgb(174, 174, 178); font-family: material-community; font-weight: normal; font-style: normal;">󰇘</div></button></div></div><div tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-wyxl0u r-qklmqi r-18u37iz"><div class="css-g5y9jx r-1ml3abn r-b5h31w r-9aemit r-1acpoxo" style="justify-content: center;"><div class="css-g5y9jx r-z2wwpe r-3da1kt r-1jg9483" style="box-shadow: rgba(255, 149, 0, 0.5) 0px 0px 4px; background-color: rgb(255, 149, 0);"></div></div><div class="css-g5y9jx r-s7upil r-1ml3abn r-1ubuhtd"><div dir="auto" class="css-146c3p1 r-nzc9jp r-1b43r93 r-1kfrs79 r-3ucsff">26Y027<span class="css-1jxf684" style="color: rgb(0, 113, 227); font-weight: 700;">3B38</span></div><div dir="auto" class="css-146c3p1 r-dnmrzs r-1udh08x r-1udbk01 r-3s2u2q r-1iln25a r-wj0rgd r-nzc9jp r-1enofrn r-1bymd8e">ASELSAN Elektronik Sanayi ve Ticaret A.Ş.</div></div><div class="css-g5y9jx r-jvujs6 r-1ml3abn r-1ubuhtd"><div dir="auto" class="css-146c3p1 r-1ui81sj r-nzc9jp r-n6v787 r-1kfrs79">12 Kas 2026</div><div dir="auto" class="css-146c3p1 r-1eoo425 r-nzc9jp r-1gkfh8e r-1bymd8e">Giriş: 19 Kas 2026</div></div><div class="css-g5y9jx r-n4f97k r-1ml3abn r-1ubuhtd" style="align-items: flex-end;"><div dir="auto" class="css-146c3p1 r-nzc9jp r-1b43r93 r-1kfrs79">117.600 <span class="css-1jxf684 r-1eoo425 r-1enofrn r-16dba41">USD</span></div></div><div class="css-g5y9jx r-bztko3 r-1ml3abn r-1pyaxff r-rwqe4o" style="align-items: center; justify-content: center;"><button aria-label="Sipariş işlemleri" role="button" tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-1xfd6ze r-mabqd8 r-1777fci r-1yvhtrz" type="button"><div dir="auto" class="css-146c3p1 r-lrvibr" style="font-size: 18px; color: rgb(174, 174, 178); font-family: material-community; font-weight: normal; font-style: normal;">󰇘</div></button></div></div><div tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-wyxl0u r-qklmqi r-18u37iz"><div class="css-g5y9jx r-1ml3abn r-b5h31w r-9aemit r-1acpoxo" style="justify-content: center;"><div class="css-g5y9jx r-z2wwpe r-3da1kt r-1jg9483" style="box-shadow: rgba(255, 149, 0, 0.5) 0px 0px 4px; background-color: rgb(255, 149, 0);"></div></div><div class="css-g5y9jx r-s7upil r-1ml3abn r-1ubuhtd"><div dir="auto" class="css-146c3p1 r-nzc9jp r-1b43r93 r-1kfrs79 r-3ucsff">SD-0018<span class="css-1jxf684" style="color: rgb(0, 113, 227); font-weight: 700;">4203</span></div><div dir="auto" class="css-146c3p1 r-dnmrzs r-1udh08x r-1udbk01 r-3s2u2q r-1iln25a r-wj0rgd r-nzc9jp r-1enofrn r-1bymd8e">Alp Havacılık Sanayi ve Ticaret A.Ş.</div></div><div class="css-g5y9jx r-jvujs6 r-1ml3abn r-1ubuhtd"><div dir="auto" class="css-146c3p1 r-1ui81sj r-nzc9jp r-n6v787 r-1kfrs79">12 Kas 2026</div><div dir="auto" class="css-146c3p1 r-1eoo425 r-nzc9jp r-1gkfh8e r-1bymd8e">Giriş: 16 Kas 2026</div></div><div class="css-g5y9jx r-n4f97k r-1ml3abn r-1ubuhtd" style="align-items: flex-end;"><div dir="auto" class="css-146c3p1 r-nzc9jp r-1b43r93 r-1kfrs79">1.192 <span class="css-1jxf684 r-1eoo425 r-1enofrn r-16dba41">USD</span></div></div><div class="css-g5y9jx r-bztko3 r-1ml3abn r-1pyaxff r-rwqe4o" style="align-items: center; justify-content: center;"><button aria-label="Sipariş işlemleri" role="button" tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-1xfd6ze r-mabqd8 r-1777fci r-1yvhtrz" type="button"><div dir="auto" class="css-146c3p1 r-lrvibr" style="font-size: 18px; color: rgb(174, 174, 178); font-family: material-community; font-weight: normal; font-style: normal;">󰇘</div></button></div></div></div></div></div><div class="css-g5y9jx r-1awozwy r-tv996b r-5kkj8d r-18u37iz r-1wtj0ep r-1mmae3n r-u9wvl5"><div class="css-g5y9jx" style="flex-direction: row; align-items: center; gap: 6px;"><div dir="auto" class="css-146c3p1" style="font-size: 13px; color: rgb(110, 110, 115);">Sayfa başına</div><div tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73" style="padding: 4px 8px; border-width: 1px; border-color: rgb(232, 232, 237); border-radius: 6px;"><div dir="auto" class="css-146c3p1" style="font-size: 13px; color: rgb(29, 29, 31);">25</div></div></div><div class="css-g5y9jx" style="flex-direction: row; align-items: center; gap: 4px;"><div dir="auto" class="css-146c3p1" style="font-size: 13px; color: rgb(110, 110, 115); margin-right: 12px;">1–25 / 237</div><div aria-disabled="true" tabindex="-1" class="css-g5y9jx r-12vffkv r-1awozwy r-1xfd6ze r-mabqd8 r-1777fci r-4wgw6l r-is05cd" style="opacity: 0.3;"><div dir="auto" class="css-146c3p1 r-lrvibr" style="font-size: 16px; color: rgb(110, 110, 115); font-family: material-community; font-weight: normal; font-style: normal;">󰅁</div></div><div tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-1xfd6ze r-mabqd8 r-1777fci r-4wgw6l r-is05cd r-2q69j6"><div dir="auto" class="css-146c3p1 r-nzc9jp r-n6v787" style="color: rgb(255, 255, 255); font-weight: 600;">1</div></div><div tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-1xfd6ze r-mabqd8 r-1777fci r-4wgw6l r-is05cd"><div dir="auto" class="css-146c3p1 r-wj0rgd r-nzc9jp r-n6v787 r-majxgm">2</div></div><div tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-1xfd6ze r-mabqd8 r-1777fci r-4wgw6l r-is05cd"><div dir="auto" class="css-146c3p1 r-wj0rgd r-nzc9jp r-n6v787 r-majxgm">3</div></div><div tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-1xfd6ze r-mabqd8 r-1777fci r-4wgw6l r-is05cd"><div dir="auto" class="css-146c3p1 r-wj0rgd r-nzc9jp r-n6v787 r-majxgm">4</div></div><div tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-1xfd6ze r-mabqd8 r-1777fci r-4wgw6l r-is05cd"><div dir="auto" class="css-146c3p1 r-wj0rgd r-nzc9jp r-n6v787 r-majxgm">5</div></div><div tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-1xfd6ze r-mabqd8 r-1777fci r-4wgw6l r-is05cd"><div dir="auto" class="css-146c3p1 r-lrvibr" style="font-size: 16px; color: rgb(110, 110, 115); font-family: material-community; font-weight: normal; font-style: normal;">󰅂</div></div></div></div></div></div></div></div></div><div tabindex="0" class="css-g5y9jx r-1i6wzkk r-lrvibr r-1loqt21 r-1otgn73 r-1awozwy r-1llaxt6 r-1u8kdu r-6agvqa r-uvuy5l r-1777fci r-u8s1d r-yj30ev r-cfp7ip r-1sg8ghl" style="background-color: rgb(72, 73, 245); transition-duration: 0s;"><svg width="32" height="32" viewBox="0 0 75 60" fill="none"><defs><linearGradient x1="0%" y1="0%" x2="100%" y2="100%" id="gGradientFlowApp"><stop offset="0%" stop-color="#ffffff" stop-opacity="1"></stop><stop offset="100%" stop-color="#E0E7FF" stop-opacity="1"></stop></linearGradient></defs><path fill-rule="evenodd" clip-rule="evenodd" d="M62 3C65.5 2.96 69 3 72.5 3.15C68.3 5.1 64.6 7.8 61.3 11.5C58.2 8.1 54.5 5.5 50 3.6C54 3.4 58 3.2 62 3Z" fill="url(#gGradientFlowApp)"></path><path fill-rule="evenodd" clip-rule="evenodd" d="M48 8.5C48.6 8.46 49.2 8.5 49.8 8.62C50.05 8.87 50.05 9.12 49.8 9.37C35.2 13.3 23.1 20.2 13.5 30.5C10.5 33.7 8.8 37.2 8.3 39.1C7.8 41 8.3 42.5 9.8 43.6C10.9 44.4 11.8 44.9 13.3 45.2C18.2 46.3 22.9 45.6 27.7 44.5C37.5 41.9 46.4 37.8 54.7 32C55.3 31.4 56.3 30.7 56.3 29.9C56.3 29.4 55.9 28.9 55.3 28.8C51.5 28.5 47.7 28.2 43.9 27.9C48.5 27.4 53.1 27.3 57.7 27.5C60.1 27.6 60.5 29 59.5 30.9C59.1 31.5 58.6 32.1 58 32.6C47 41.2 34.4 46.6 20.1 48.3C14.9 49 7.5 48.1 5 45.7C2.4 43.2 1.8 40.4 3 36.9C5 32.6 8 29 11.7 26C21.8 18 33.3 12.3 48 8.5Z" fill="url(#gGradientFlowApp)"></path></svg><div class="css-g5y9jx r-1awozwy r-14lw9ot r-1mxhqmb r-1swv7u1 r-18yzcnr r-1777fci r-u8s1d r-1c7ggc8 r-8jfcpp r-yc9v9c"><div dir="auto" class="css-146c3p1 r-1ois7e2 r-1enofrn r-1vr29t4">P</div></div></div></div></div></div></div></div></div>
+  <script src="/_expo/static/js/web/AppEntry-555d08cfa545f416c96f8aa98c5e118f.js" defer=""></script>
+
+
+<div style="position: fixed; left: 0px; top: 0px; width: 0px; height: 0px; z-index: -1; overflow: hidden; visibility: hidden; transition-duration: 0.05s; transition-property: padding; transition-delay: 0s; padding-top: env(safe-area-inset-top); padding-bottom: env(safe-area-inset-bottom); padding-left: env(safe-area-inset-left); padding-right: env(safe-area-inset-right);"></div><div data-pf-bildirim-katmani="top right" role="region" aria-label="Bildirimler" style="position: fixed; z-index: 2147483000; display: flex; flex-direction: column; gap: 8px; pointer-events: none; max-width: calc(-32px + 100vw); top: 16px; right: 16px; align-items: flex-end;"></div><div></div></body>
