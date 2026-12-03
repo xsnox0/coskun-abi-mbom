@@ -8,7 +8,7 @@ Tasarım orijinal PlanFlow tablosuyla aynıdır; ek kutu, çubuk ya da renk yokt
 - **# kolonunda, kalem numarasının altında:** montaj kalemlerinde yalnızca ok simgesi: › (kapalı) / ⌄ (açık, mavi). Üzerine gelince "Bağlı siparişleri aç (n)" ipucu çıkar.
 - **Alt kalemler:** parça no ve tanım her seviyede 32 px içeride; düğme yazısı "Alt İş Emri Ekle". İşlevi normal "İş Emri Ekle" ile aynıdır
   (aynı miktar penceresi, aynı form). Bağlayıcı iş emri aktarımı yoktur.
-- **Reddit tarzı zincir:** her grubun solunda ince gri dikey çizgi, alt kalemlere kavisli bağlantı; grubun son satırında çizgi açık gri yatay bitiş çubuğuyla (└──) kapanır. Çizgiler yalnızca görseldir, tıklanmaz. Aç/kapat yalnızca kalem numarası altındaki okla.
+- **Reddit tarzı zincir:** her grubun solunda ince gri dikey çizgi, alt kalemlere kavisli bağlantı; grubun son satırında çizgi kıvrımda biter. Çizgiler yalnızca görseldir, tıklanmaz. Aç/kapat yalnızca kalem numarası altındaki okla.
 - Sipariş ürün ağacıyla eşleşmezse tablo eskisi gibi düz liste kalır. Veri değişmez; yalnızca görüntü.
 
 ## Uygulama

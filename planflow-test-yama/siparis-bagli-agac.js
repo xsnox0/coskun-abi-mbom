@@ -50,8 +50,9 @@ const BILESEN = `, __pfAgacGovde = function(__p) {
                 // grubun (yol[k]) son satırı mı: k'dan aşağı her adım son çocuk ve satırın açık alt grubu yok
                 var son = !acikCocuk;
                 for (var m = k; son && m < sv; m++) son = sonCocuk(yol[m], m + 1 < sv ? yol[m + 1] : i);
-                z.push(cizgi(k, son ? "pf-zincir-tam pf-son-satir" : "pf-zincir-tam"));
-                if (son) z.push(cizgi(k, "pf-zincir-son"));
+                // grubun son satırında çizgi kıvrımda biter (alt seviyeye inmez)
+                if (!son) z.push(cizgi(k, "pf-zincir-tam"));
+                else if (k === sv - 1) z.push(cizgi(k, "pf-zincir-yarim"));
             }
             if (sv > 0) z.push(cizgi(sv - 1, "pf-zincir-kavis"));
             if (acikCocuk) z.push(cizgi(sv, "pf-zincir-bas"));
