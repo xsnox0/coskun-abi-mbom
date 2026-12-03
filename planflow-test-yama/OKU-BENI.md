@@ -5,7 +5,7 @@ Tasarım orijinal PlanFlow tablosuyla aynıdır; ek kutu, çubuk ya da renk yokt
 
 - **# kolonu:** ana kalemler 1, 2, 3 · alt kalemler 1.1, 1.2 · daha alttakiler 1.1.1 (düz yazı).
 - **Parça no altında:** "Rev: B" satırının altında gri "SAS: n" (gerçek kalem no).
-- **# kolonunda, kalem numarasının altında:** montaj kalemlerinde yalnızca simge: ⊕ (aç) / ⊖ (kapat, mavi). Üzerine gelince "Bağlı siparişleri aç (n)" ipucu çıkar.
+- **# kolonunda, kalem numarasının altında:** montaj kalemlerinde yalnızca ok simgesi: › (kapalı) / ⌄ (açık, mavi). Üzerine gelince "Bağlı siparişleri aç (n)" ipucu çıkar.
 - **Alt kalemler:** parça no ve tanım her seviyede 32 px içeride; düğme yazısı "Alt İş Emri Ekle". İşlevi normal "İş Emri Ekle" ile aynıdır
   (aynı miktar penceresi, aynı form). Bağlayıcı iş emri aktarımı yoktur.
 - **Reddit tarzı zincir:** her grubun solunda ince gri dikey çizgi, alt kalemlere kavisli bağlantı; çizginin üstüne gelince mavi olur, tıklayınca o grup kapanır.
