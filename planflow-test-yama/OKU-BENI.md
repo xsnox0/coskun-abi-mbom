@@ -63,3 +63,10 @@ GE070101 ve GE070102 ayrı sipariş olarak girilmişti (26Y00244KE, 26Y00235KE).
   o adımın sütununda en üstte "BİRLEŞECEK PARÇALAR · n" bölümünde kart olarak görünür (WO no, parça no · ad, adet · durum).
   Karta tıklayınca o iş emrinin akış tahtası açılır. Veri: Redux workorder.workOrders (boşsa bir kez getAllWorkOrdersRequest).
   Cache: `?v=20261203-agac17`. Yedekler: `*.yedek-20261203-1633`.
+- 2026-12-03 (kullanıcı: "hedefte kaç yazıyorsa o kadar kart olacak"; "birleştirilecek parçalar diye bir kart, tıklayınca parçaları görürüz"):
+  * Yama 7 değişti: sütunda tek kart "N Birleştirilecek Parçalar · toplam X adet · k / N tamamlandı"; tıklayınca liste penceresi (arama,
+    her parça kartı tıklanınca o iş emrinin akış tahtası). Esc / × / dışarı tıklama kapatır. Cache `?v=20261203-agac18`.
+  * test-sunucu.js `hedefKarti()`: yeni açılan her iş emrine (ana ve alt) ilk adımda hedef adedi kadar "üretime hazır" kart.
+    Yedek: `test-sunucu.js.yedek-20261203-1652`.
+  * `scripts/pf_hedef_kartlari.js up|down`: kartı olmayan test iş emirlerine hedef kartı (2 ana + 236 satın alma). Yedek: `test-veri.json.yedek-20261203-1654`.
+    Kullanıcının 16:49'da WO-2026-10344'e eklediği kart korundu, ikinci kart konmadı.

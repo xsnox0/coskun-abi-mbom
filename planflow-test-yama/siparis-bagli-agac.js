@@ -153,25 +153,110 @@ const BIRLESEN = `
                 }), (w.planned_quantity ?? w.quantity ?? 0) + ' adet \\xb7 ' + (w.status || '')]
             })]
         }, w._id)
+          , [pfAcik, pfSetAcik] = (0,
+        t.useState)(!1)
+          , [pfAra, pfSetAra] = (0,
+        t.useState)('')
+          , pfEsc = (0,
+        t.useEffect)( () => {
+            if (!pfAcik) return;
+            const k = e => { 'Escape' === e.key && pfSetAcik(!1) };
+            window.addEventListener('keydown', k);
+            return () => window.removeEventListener('keydown', k)
+        }, [pfAcik])
+          , pfBitti = pfBir.filter(w => 'Tamamland\\u0131' === w.status).length
+          , pfToplam = pfBir.reduce( (a, w) => a + (Number(w.planned_quantity ?? w.quantity ?? 0) || 0), 0)
+          , pfSuzulmus = pfAra.trim() ? pfBir.filter(w => [w.work_order_no, w.product_code, w.product_name].join(' ').toLocaleLowerCase('tr').includes(pfAra.trim().toLocaleLowerCase('tr'))) : pfBir
+          , pfPortal = _r(38).createPortal || _r(38).default?.createPortal
+          , pfListe = pfAcik && pfPortal ? pfPortal((0,
+        T.jsx)("div", {
+            onClick: () => pfSetAcik(!1),
+            style: { position: 'fixed', inset: 0, zIndex: 2147483000, background: 'rgba(15,23,42,.38)', display: 'flex', alignItems: 'center', justifyContent: 'center', padding: 16 },
+            children: (0,
+            T.jsxs)("div", {
+                role: "dialog",
+                "aria-label": "Birle\\u015ftirilecek par\\xe7alar",
+                onClick: e => e.stopPropagation(),
+                style: { background: '#F8FAFC', borderRadius: 14, width: 'min(560px, 94vw)', maxHeight: '82vh', display: 'flex', flexDirection: 'column', boxShadow: '0 24px 60px rgba(15,23,42,.30)', overflow: 'hidden' },
+                children: [(0,
+                T.jsxs)("div", {
+                    style: { display: 'flex', alignItems: 'center', gap: 10, padding: '14px 16px', background: '#fff', borderBottom: '1px solid #E5E7EB' },
+                    children: [(0,
+                    T.jsxs)("div", {
+                        style: { flex: 1, minWidth: 0 },
+                        children: [(0,
+                        T.jsx)("div", {
+                            style: { fontWeight: 700, fontSize: 15, color: '#0F172A' },
+                            children: "Birle\\u015ftirilecek Par\\xe7alar \\xb7 " + pfBir.length
+                        }), (0,
+                        T.jsx)("div", {
+                            style: { fontSize: 11.5, color: '#64748B', marginTop: 2 },
+                            children: (e?.name || 'Ad\\u0131m') + ' #' + de + ' \\xb7 toplam ' + pfToplam + ' adet \\xb7 ' + pfBitti + ' tamamland\\u0131'
+                        })]
+                    }), (0,
+                    T.jsx)("button", {
+                        type: "button",
+                        "aria-label": "Kapat",
+                        onClick: () => pfSetAcik(!1),
+                        style: { border: 0, background: '#F1F5F9', color: '#334155', width: 30, height: 30, borderRadius: 15, fontSize: 18, lineHeight: '30px', cursor: 'pointer' },
+                        children: "\\xd7"
+                    })]
+                }), (0,
+                T.jsx)("div", {
+                    style: { padding: '10px 16px 0' },
+                    children: (0,
+                    T.jsx)("input", {
+                        value: pfAra,
+                        autoFocus: !0,
+                        onChange: e => pfSetAra(e.target.value),
+                        placeholder: "Ara: i\\u015f emri, par\\xe7a no, ad...",
+                        style: { width: '100%', boxSizing: 'border-box', border: '1px solid #E2E8F0', borderRadius: 9, padding: '8px 11px', fontSize: 13, outline: 'none', background: '#fff' }
+                    })
+                }), (0,
+                T.jsx)("div", {
+                    style: { overflowY: 'auto', padding: '10px 16px 14px' },
+                    children: pfSuzulmus.length ? pfSuzulmus.map(pfKart) : (0,
+                    T.jsx)("div", {
+                        style: { color: '#94A3B8', fontStyle: 'italic', fontSize: 12, padding: 10, textAlign: 'center' },
+                        children: "e\\u015fle\\u015fen par\\xe7a yok"
+                    })
+                })]
+            })
+        }), document.body) : null
           , pfBirlesen = pfBir.length ? (0,
         T.jsxs)(o.default, {
             style: W.sectionWrap,
             dataSet: { class: 'col-section col-section-birlesen' },
             children: [(0,
-            T.jsxs)(o.default, {
-                dataSet: { class: 'col-section-header' },
-                accessibilityRole: "header",
-                style: W.sectionHeader,
+            T.jsxs)("div", {
+                role: "button",
+                tabIndex: 0,
+                title: "Birle\\u015ftirilecek par\\xe7alar\\u0131 g\\xf6ster",
+                onClick: () => pfSetAcik(!0),
+                onKeyDown: e => { ('Enter' === e.key || ' ' === e.key) && (e.preventDefault(), pfSetAcik(!0)) },
+                style: { background: '#fff', border: '1px solid #E5E7EB', borderLeft: '3px solid #8B5CF6', borderRadius: 10, padding: '10px 12px', margin: '0 0 8px', cursor: 'pointer', boxShadow: '0 1px 2px rgba(15,23,42,.06)' },
                 children: [(0,
-                T.jsx)(r.default, {
-                    style: [W.sectionLabel, { color: p.BOARD_THEME.text2 }],
-                    children: "B\\u0130RLE\\u015eECEK PAR\\xc7ALAR"
+                T.jsxs)("div", {
+                    style: { display: 'flex', alignItems: 'baseline', gap: 8 },
+                    children: [(0,
+                    T.jsx)("span", {
+                        style: { fontWeight: 800, fontSize: 22, color: '#312E81', fontFamily: 'ui-monospace, SFMono-Regular, Menlo, Consolas, monospace' },
+                        children: pfBir.length
+                    }), (0,
+                    T.jsx)("span", {
+                        style: { fontWeight: 700, fontSize: 12.5, color: '#0F172A' },
+                        children: "Birle\\u015ftirilecek Par\\xe7alar"
+                    }), (0,
+                    T.jsx)("span", {
+                        style: { marginLeft: 'auto', color: '#8B5CF6', fontSize: 16 },
+                        children: "\\u203a"
+                    })]
                 }), (0,
-                T.jsx)(r.default, {
-                    style: W.sectionCount,
-                    children: pfBir.length
+                T.jsx)("div", {
+                    style: { fontSize: 10.5, color: '#64748B', marginTop: 4 },
+                    children: 'toplam ' + pfToplam + ' adet \\xb7 ' + pfBitti + ' / ' + pfBir.length + ' tamamland\\u0131'
                 })]
-            }), pfBir.map(pfKart)]
+            }, 'kart'), pfListe]
         }, 'pf-birlesen') : null`.replace(/\n/g, NL);
 patchRe(4397, /, pfAdimlar = \(0,\s*h\.useAppSelector\)\(e => e\.board\?\.byWoId\?\.\[xe\]\?\.work_order\?\.steps \?\? S\)/,
   (m) => m + BIRLESEN, 'akış tahtası: birleşecek parçalar verisi');
