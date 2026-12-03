@@ -55,7 +55,7 @@ def explode(conn: sqlite3.Connection, code: str, qty: float = 1.0, as_of: str | 
                t.path || l.child_id || '/', t.sort_key || '.' || printf('%06d', l.line_order), l.uom,
                instr(t.path, '/' || l.child_id || '/') > 0
         FROM tree t JOIN lines l ON l.parent_id = t.child_id
-        WHERE t.cycle = 0 AND t.level < {MAX_DEPTH}
+        WHERE t.cycle = 0 AND t.level < {MAX_DEPTH} AND (:maxl IS NULL OR t.level < :maxl)
     )
     SELECT t.level, t.find_no, t.qty_per, t.ext_qty, t.path, t.cycle, t.uom,
            p.code AS parent, c.code AS child, c.description, c.item_type, c.make_buy,
@@ -63,7 +63,7 @@ def explode(conn: sqlite3.Connection, code: str, qty: float = 1.0, as_of: str | 
     FROM tree t JOIN item p ON p.id = t.parent_id JOIN item c ON c.id = t.child_id
     ORDER BY t.sort_key
     """
-    rows = [dict(r) for r in conn.execute(sql, {"code": code, "qty": qty, "as_of": as_of,
+    rows = [dict(r) for r in conn.execute(sql, {"code": code, "qty": qty, "as_of": as_of, "maxl": max_level,
                                                 "released_only": int(released_only)})]
     if any(r["cycle"] for r in rows):
         bad = [r for r in rows if r["cycle"]]

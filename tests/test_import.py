@@ -177,3 +177,18 @@ def test_serial_tracking_assigned(loaded):
     assert st["GE070101001400"] == "serial"     # 1.5 ARROWHEAD
     assert st["GE070101003000"] == "lot"        # 1.1
     assert st["VK50-VH-A"] == "serial"          # 9 SCREW JACK
+
+
+def test_xlsx_source_equivalent_to_csv(conn, root, tmp_path):
+    import openpyxl
+    wb = openpyxl.Workbook()
+    ws = wb.active
+    ws.title = "Sayfa1"
+    for r in csv.reader(open(root / P2, encoding="utf-8")):
+        ws.append([int(x) if x.isdigit() else x for x in r])     # Excel sayıları sayı olarak tutar
+    x = tmp_path / "GE070102.xlsx"
+    wb.save(x)
+    a = import_ebom(conn, str(x), dry_run=True)
+    b = import_ebom(conn, str(root / P2), dry_run=True)
+    key = lambda res: sorted((c.category, c.action, c.code) for c in res.changes if c.category != "SEED")  # noqa: E731
+    assert key(a) == key(b)
