@@ -70,3 +70,6 @@ GE070101 ve GE070102 ayrı sipariş olarak girilmişti (26Y00244KE, 26Y00235KE).
     Yedek: `test-sunucu.js.yedek-20261203-1652`.
   * `scripts/pf_hedef_kartlari.js up|down`: kartı olmayan test iş emirlerine hedef kartı (2 ana + 236 satın alma). Yedek: `test-veri.json.yedek-20261203-1654`.
     Kullanıcının 16:49'da WO-2026-10344'e eklediği kart korundu, ikinci kart konmadı.
+- 2026-12-03 (kullanıcı: "kartın sağ altına bir buton koyalım, tıklayınca orası açılsın"): ayrı "Birleştirilecek Parçalar" kartı kaldırıldı;
+  adımdaki her üretim kartının sağ altında "⧉ N parça" butonu (kart altta 38px uzar), tıklayınca parça listesi penceresi açılır.
+  Adımda hiç üretim kartı yoksa eski tek kart gösterilir. Cache `?v=20261203-agac20`. Yedekler: `*.yedek-20261203-1657`.

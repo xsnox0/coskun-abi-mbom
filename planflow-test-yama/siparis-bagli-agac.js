@@ -120,6 +120,12 @@ const BIRLESEN = `
         h.useAppDispatch)()
           , pfWoIste = (0,
         t.useEffect)( () => {
+            if (!document.getElementById('pf-birlesen-stil')) {
+                const st = document.createElement('style');
+                st.id = 'pf-birlesen-stil';
+                st.textContent = '.pf-kart-sarici [data-class~="card"]{padding-bottom:38px!important}';
+                document.head.appendChild(st)
+            }
             if (!pfWoList.length && !window.__pfWoIstendi) {
                 window.__pfWoIstendi = !0;
                 try { pfDispatch((0, _r(1624).getAllWorkOrdersRequest)()) } catch (e) {}
@@ -256,12 +262,33 @@ const BIRLESEN = `
                     style: { fontSize: 10.5, color: '#64748B', marginTop: 4 },
                     children: 'toplam ' + pfToplam + ' adet \\xb7 ' + pfBitti + ' / ' + pfBir.length + ' tamamland\\u0131'
                 })]
-            }, 'kart'), pfListe]
-        }, 'pf-birlesen') : null`.replace(/\n/g, NL);
+            }, 'kart')]
+        }, 'pf-birlesen') : null
+          , pfButon = (0,
+        T.jsxs)("button", {
+            type: "button",
+            title: "Birle\\u015ftirilecek par\\xe7alar\\u0131 g\\xf6ster (" + pfBir.length + ")",
+            "aria-label": "Birle\\u015ftirilecek par\\xe7alar\\u0131 g\\xf6ster",
+            onPointerDown: e => e.stopPropagation(),
+            onMouseDown: e => e.stopPropagation(),
+            onTouchStart: e => e.stopPropagation(),
+            onClick: e => { e.stopPropagation(), e.preventDefault(), pfSetAcik(!0) },
+            style: { position: 'absolute', right: 9, bottom: 9, zIndex: 3, display: 'inline-flex', alignItems: 'center', gap: 5, border: '1px solid #DDD6FE', background: '#F5F3FF', color: '#5B21B6', borderRadius: 7, padding: '3px 8px', fontSize: 11, fontWeight: 600, lineHeight: '16px', cursor: 'pointer' },
+            children: [(0,
+            T.jsx)("span", {
+                "aria-hidden": "true",
+                style: { fontSize: 12 },
+                children: "\\u29c9"
+            }), pfBir.length + ' par\\xe7a']
+        })`.replace(/\n/g, NL);
 patchRe(4397, /, pfAdimlar = \(0,\s*h\.useAppSelector\)\(e => e\.board\?\.byWoId\?\.\[xe\]\?\.work_order\?\.steps \?\? S\)/,
   (m) => m + BIRLESEN, 'akış tahtası: birleşecek parçalar verisi');
 patchRe(4397, /0 === kr\.length && !ge\)/, '0 === kr.length && !ge && !pfBir.length)', 'akış tahtası: birleşecek varken "kart yok" yazma');
-patchRe(4397, /children: \[u\('TAMAMLANDI', t, 'hazir', 'green'\)/, "children: [pfBirlesen, u('TAMAMLANDI', t, 'hazir', 'green')", 'akış tahtası: birleşecek parçalar bölümü');
+// sütunda üretim kartı varsa: ayrı kart yok, kartların sağ altında "⧉ N parça" butonu; hiç kart yoksa tek "Birleştirilecek Parçalar" kartı
+patchRe(4397, /children: \[u\('TAMAMLANDI', t, 'hazir', 'green'\)/, "children: [pfListe, 0 === e.length ? pfBirlesen : null, u('TAMAMLANDI', t, 'hazir', 'green')", 'akış tahtası: birleşecek parçalar bölümü');
+patchRe(4397, /const c = e => \(0,(\s*)T\.jsx\)\(_\.BoardCard, \{([\s\S]*?)onPartiHighlight: le(\s*)\}, e\._id\)/,
+  (m, w1) => m.replace('const c = e =>', 'const __pfC = e =>') + NL + '                      , c = e => pfBir.length ? (0,' + w1 + 'T.jsxs)("div", { className: "pf-kart-sarici", style: { position: "relative" }, children: [__pfC(e), pfButon] }, e._id) : __pfC(e)',
+  'akış tahtası: kartın sağ altında birleştirilecek parçalar butonu');
 
 fs.writeFileSync(file, s);
 console.log('yazıldı.');
