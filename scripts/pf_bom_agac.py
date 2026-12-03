@@ -24,7 +24,18 @@ JS = r"""
         ".pf-agac-acik .pf-agac-bagli{border-color:#93C5FD;background:#EFF6FF;color:#1D4ED8}",
         ".pf-agac-sayi{min-width:20px;padding:0 6px;border-radius:10px;background:#F3F4F6;color:#6B7280;font-size:11px;text-align:center}",
         ".pf-agac-acik .pf-agac-sayi{background:#DBEAFE;color:#1D4ED8}",
-        ".ovm-table tr.pf-agac-satir .ovm-action-btn{white-space:nowrap}"
+        ".ovm-table tr.pf-agac-satir .ovm-action-btn{white-space:nowrap}",
+        /* Reddit tarzı zincir: x = 14px + seviye*32px + 7px (oklar hizasında) */
+        ".ovm-table tr.pf-agac-satir td:nth-child(2){position:relative}",
+        ".pf-zincir{position:absolute;left:calc(23px + var(--pf-k) * 32px);width:16px;cursor:pointer;z-index:1}",
+        ".pf-zincir::before{content:'';position:absolute;left:7px;top:0;bottom:0;width:2px;border-radius:1px;background:#D1D5DB;transition:background .12s}",
+        ".pf-zincir:hover::before{background:#2563EB}",
+        ".pf-zincir-tam{top:0;bottom:0}",
+        ".pf-zincir-yarim{top:0;height:22px}",
+        ".pf-zincir-bas{top:62px;bottom:0}",
+        ".pf-zincir-kavis{top:0;height:22px;width:26px;pointer-events:none}",
+        ".pf-zincir-kavis::before{display:none}",
+        ".pf-zincir-kavis::after{content:'';position:absolute;left:7px;top:0;height:22px;width:13px;border-left:2px solid #D1D5DB;border-bottom:2px solid #D1D5DB;border-bottom-left-radius:12px;box-sizing:border-box}"
     ].join("\n");
     var st = document.createElement("style"); st.id = "pf-agac-stil"; st.textContent = css;
     (document.head || document.documentElement).appendChild(st);

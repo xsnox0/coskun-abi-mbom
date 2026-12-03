@@ -39,7 +39,26 @@ const BILESEN = `, __pfAgacGovde = function(__p) {
         var M = window.__pfAgacMetin || {}, no = [], cikti = [];
         agac.kokler.forEach(function(k, ki) { (function ata(i, t) { no[i] = t; agac.cocuklar[i].forEach(function(c, ci) { ata(c, t + "." + (ci + 1)) }) })(k, String(ki + 1)) });
         var degis = function(i) { setAcik(function(x) { var y = new Set(x); y.has(i) ? y.delete(i) : y.add(i); return y }) };
-        var yaz = function(i) {
+        // Reddit tarzı zincir çizgileri: her ata seviyesi için dikey çizgi (tıklayınca o grubu kapatır), kendine kavisli bağlantı
+        var sonCocuk = function(p, x) { var cc = agac.cocuklar[p]; return cc[cc.length - 1] === x };
+        var cizgi = function(k, sinif, hedef, ad) {
+            return (0, j.jsx)("span", { className: "pf-zincir " + sinif, style: { "--pf-k": k }, title: ad ? M.kapat + ": " + ad : void 0,
+                onClick: hedef == null ? void 0 : function(ev) { ev.stopPropagation(); degis(hedef) } }, sinif + k);
+        };
+        var zincir = function(i, yol, a) {
+            var sv = yol.length, z = [];
+            for (var k = 0; k < sv; k++) {
+                var p = yol[k], sonraki = k + 1 < sv ? yol[k + 1] : i, ad = items[p] && items[p].part_number;
+                if (k === sv - 1) {
+                    z.push(cizgi(k, sonCocuk(p, i) ? "pf-zincir-yarim" : "pf-zincir-tam", p, ad));
+                    z.push(cizgi(k, "pf-zincir-kavis", null));
+                } else if (!sonCocuk(p, sonraki)) z.push(cizgi(k, "pf-zincir-tam", p, ad));
+            }
+            if (a && agac.cocuklar[i].length) z.push(cizgi(sv, "pf-zincir-bas", i, items[i] && items[i].part_number));
+            return z;
+        };
+        var yaz = function(i, yol) {
+            yol = yol || [];
             var c = agac.cocuklar[i], sv = agac.seviye[i], a = acik.has(i), e = items[i];
             cikti.push(ciz(e, i, {
                 sinif: "pf-agac-satir" + (sv > 0 ? " pf-agac-alt" : "") + (a ? " pf-agac-acik" : ""),
@@ -47,14 +66,14 @@ const BILESEN = `, __pfAgacGovde = function(__p) {
                 no: no[i],
                 alt: sv > 0,
                 altYazi: M.altEkle,
-                alti: (0, j.jsxs)("div", { className: "ovm-rev", children: [M.sas, ": ", e.line_number] }),
+                alti: [(0, j.jsxs)("div", { className: "ovm-rev", children: [M.sas, ": ", e.line_number] }, "sas")].concat(zincir(i, yol, a)),
                 dugme: c.length ? (0, j.jsxs)("button", { type: "button", className: "pf-agac-bagli", onClick: function() { degis(i) },
                     children: [(0, j.jsx)(r.default, { name: a ? "chevron-down" : "chevron-right", size: 16, color: "currentColor" }),
                         (0, j.jsx)("span", { children: a ? M.kapat : M.ac }), (0, j.jsx)("span", { className: "pf-agac-sayi", children: c.length })] }) : null
             }));
-            a && c.forEach(yaz);
+            a && c.forEach(function(x) { yaz(x, yol.concat(i)) });
         };
-        agac.kokler.forEach(yaz);
+        agac.kokler.forEach(function(x) { yaz(x, []) });
         return cikti;
     }`;
 
